@@ -27,8 +27,8 @@
   "key_factors": [
     {
       "type": "positive",
-      "category": "云服务",
-      "title": "Tec-Do and Tencent Cloud Form Strategic Partnership to Help Businesses Unlock Gl"
+      "category": "数字内容",
+      "title": "Tencent Music Entertainment Group (TME) Stock Looks Modestly Undervalued On Cash"
     },
     {
       "type": "positive",
@@ -57,8 +57,8 @@
     },
     {
       "type": "positive",
-      "category": "云服务",
-      "title": "Tencent says new US chip curbs won't hurt cloud revenue, may slow model training"
+      "category": "股市表现",
+      "title": "Michael Burry Says Nvidia's ‘Precarious Normal’ Returns With Jensen Huang Back A"
     },
     {
       "type": "positive",
@@ -70,26 +70,20 @@
   "negative_count": 1,
   "neutral_count": 18,
   "analyzed_news_count": 48,
-  "analyzed_at": "2026-11-29T06:58:13.120810",
+  "analyzed_at": "2026-11-29T12:52:24.207003",
   "categories_distribution": {
-    "云服务": 2,
-    "数字内容": 1,
-    "AI技术": 31,
-    "元宇宙": 5,
+    "数字内容": 2,
+    "AI技术": 30,
+    "元宇宙": 6,
     "金融科技": 1,
     "社交平台": 2,
+    "股市表现": 3,
     "游戏业务": 3,
-    "政策监管": 1,
-    "股市表现": 2
+    "政策监管": 1
   },
   "category_sentiment": {
-    "云服务": {
-      "positive": 2,
-      "negative": 0,
-      "neutral": 0
-    },
     "数字内容": {
-      "positive": 1,
+      "positive": 2,
       "negative": 0,
       "neutral": 0
     },
@@ -112,6 +106,11 @@
       "positive": 1,
       "negative": 0,
       "neutral": 1
+    },
+    "股市表现": {
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0
     },
     "游戏业务": {
       "positive": 0,
