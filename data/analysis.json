@@ -1,28 +1,27 @@
 {
-  "temperature_score": 58.33,
+  "temperature_score": 61.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极7条，消极2条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极1条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
+    "✓ 股市动态: Dow Jones Futures Due After Big Market Rally; Nvidia CEO Jen...",
+    "✓ 综合财经: Saudi-led coalition strikes Houthi targets as the Iran-backe...",
+    "✓ 综合财经: Netflix's gaming strategy is maturing. Will it pay off? ...",
     "✗ 股市动态: Democrats to target tax loophole beloved by US tech billiona...",
-    "✓ 股市动态: Drew Lock No. 15 in Fox Sports' latest QB stock market updat...",
-    "✓ 外汇市场: Harsh winter in Europe could drive energy prices 'even highe...",
-    "✓ 经济数据: K-beauty’s global boom draws investors — but can the growth ...",
-    "✓ 综合财经: AI disruption prompts US law firms to delay private equity d..."
+    "✓ 外汇市场: Harsh winter in Europe could drive energy prices 'even highe..."
   ],
-  "positive_count": 7,
-  "negative_count": 2,
+  "positive_count": 8,
+  "negative_count": 1,
   "neutral_count": 21,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-11-29T12:44:07.974192",
+  "analyzed_at": "2026-11-29T18:32:38.801310",
   "categories_distribution": {
-    "股市动态": 18,
-    "综合财经": 17,
-    "外汇市场": 1,
-    "经济数据": 3,
-    "数字货币": 1,
-    "大宗商品": 1,
-    "国际贸易": 2
+    "股市动态": 17,
+    "综合财经": 19,
+    "国际贸易": 3,
+    "货币政策": 1,
+    "外汇市场": 2,
+    "经济数据": 2
   },
   "ai_provider": "fallback_rules"
 }
