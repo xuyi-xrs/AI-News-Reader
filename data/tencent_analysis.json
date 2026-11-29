@@ -33,17 +33,17 @@
     {
       "type": "positive",
       "category": "数字内容",
-      "title": "Tencent Music Entertainment Group (TME) Stock Looks Modestly Undervalued On Cash"
-    },
-    {
-      "type": "positive",
-      "category": "数字内容",
       "title": "Why Did Tencent Music Entertainment Group (TME) Move Today? - Yahoo Finance"
     },
     {
       "type": "positive",
       "category": "AI技术",
       "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South C"
+    },
+    {
+      "type": "positive",
+      "category": "AI技术",
+      "title": "Tencent (SEHK:700) Stock May Be Reasonable As AI Costs Rise - Yahoo Finance"
     },
     {
       "type": "positive",
@@ -70,11 +70,11 @@
   "negative_count": 1,
   "neutral_count": 18,
   "analyzed_news_count": 48,
-  "analyzed_at": "2026-11-29T00:51:46.730985",
+  "analyzed_at": "2026-11-29T06:58:13.120810",
   "categories_distribution": {
     "云服务": 2,
-    "数字内容": 2,
-    "AI技术": 30,
+    "数字内容": 1,
+    "AI技术": 31,
     "元宇宙": 5,
     "金融科技": 1,
     "社交平台": 2,
@@ -89,12 +89,12 @@
       "neutral": 0
     },
     "数字内容": {
-      "positive": 2,
+      "positive": 1,
       "negative": 0,
       "neutral": 0
     },
     "AI技术": {
-      "positive": 6,
+      "positive": 7,
       "negative": 1,
       "neutral": 12
     },
