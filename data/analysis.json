@@ -1,27 +1,27 @@
 {
-  "temperature_score": 51.67,
+  "temperature_score": 58.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极7条，消极2条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: AI disruption prompts US law firms to delay private equity d...",
-    "✓ 综合财经: EU weighs rollover of pandemic-era debt to secure budget dea...",
-    "✓ 综合财经: Google DeepMind chief says recent leap in AI capabilities is...",
-    "✗ 综合财经: Eli Lilly spends obesity windfall on $34bn dealmaking spree ...",
-    "✗ 外汇市场: Trump-backed World Liberty Financial blames Binance after cr..."
+    "✗ 股市动态: Democrats to target tax loophole beloved by US tech billiona...",
+    "✓ 股市动态: Drew Lock No. 15 in Fox Sports' latest QB stock market updat...",
+    "✓ 外汇市场: Harsh winter in Europe could drive energy prices 'even highe...",
+    "✓ 经济数据: K-beauty’s global boom draws investors — but can the growth ...",
+    "✓ 综合财经: AI disruption prompts US law firms to delay private equity d..."
   ],
-  "positive_count": 6,
-  "negative_count": 5,
-  "neutral_count": 19,
+  "positive_count": 7,
+  "negative_count": 2,
+  "neutral_count": 21,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-11-29T06:47:23.460582",
+  "analyzed_at": "2026-11-29T12:44:07.974192",
   "categories_distribution": {
+    "股市动态": 18,
     "综合财经": 17,
-    "股市动态": 19,
     "外汇市场": 1,
+    "经济数据": 3,
     "数字货币": 1,
     "大宗商品": 1,
-    "经济数据": 2,
     "国际贸易": 2
   },
   "ai_provider": "fallback_rules"
