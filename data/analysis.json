@@ -1,27 +1,27 @@
 {
-  "temperature_score": 61.67,
+  "temperature_score": 58.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极9条，消极2条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极3条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 外汇市场: Spanish rightward shift sets tone for Europe’s election supe...",
-    "✓ 综合财经: Musk's SpaceX denies Post report Iran used Starlink against ...",
-    "✓ 股市动态: Tech Futures Rise; Does Market Rally Have Legs? - Investor's...",
-    "✗ 股市动态: China-U.S. AI gap could widen as Washington cracks down on c...",
-    "✓ 股市动态: Asian Stocks Set to Gain With AI Rebound in Focus: Markets W..."
+    "✓ 股市动态: Tech stocks climb as South Korea readies $15bn backstop fund...",
+    "✓ 股市动态: Asian Stocks, Nasdaq Futures Rise With AI in Focus: Markets ...",
+    "✓ 股市动态: European petrol prices near Iran war lows as refineries cran...",
+    "✗ 外汇市场: China widens lead in clinical trials as west falls behind ...",
+    "✓ 经济数据: Energy sector confronts $675bn bill for ‘just in case’ syste..."
   ],
-  "positive_count": 9,
-  "negative_count": 2,
+  "positive_count": 8,
+  "negative_count": 3,
   "neutral_count": 19,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-11-30T00:39:54.121689",
+  "analyzed_at": "2026-11-30T07:05:29.896609",
   "categories_distribution": {
-    "外汇市场": 3,
-    "综合财经": 19,
-    "股市动态": 17,
+    "经济数据": 3,
+    "股市动态": 18,
+    "综合财经": 17,
     "国际贸易": 3,
     "货币政策": 1,
-    "经济数据": 1
+    "外汇市场": 3
   },
   "ai_provider": "fallback_rules"
 }
