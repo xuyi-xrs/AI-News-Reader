@@ -1,27 +1,27 @@
 {
-  "temperature_score": 65.0,
+  "temperature_score": 50.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极12条，消极3条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 外汇市场: Trump media group dumps bitcoin to fund $1bn debt pay-off...",
-    "✗ 大宗商品: U.S. warns new Chinese rules pose 'heightened risks' for bus...",
-    "✓ 国际贸易: Law firm that beat Trump's 'liberation day' tariffs weighs s...",
-    "✓ 股市动态: US tech stocks rise at end of bruising month...",
-    "✓ 综合财经: Anthropic climbs above $100 for first time since debut as Am..."
+    "✗ 股市动态: How AI became the biggest threat to global finance...",
+    "✗ 股市动态: The mysterious downfall of Shanghai’s party boss ...",
+    "✗ 股市动态: Firm blamed for U.S. air-traffic stoppage last month points ...",
+    "✗ 综合财经: World’s biggest miners suffer $500bn hit as AI boom fades...",
+    "✗ 股市动态: If a Stock Market Crash Is Coming, Warren Buffett Says This ..."
   ],
-  "positive_count": 12,
-  "negative_count": 3,
-  "neutral_count": 15,
+  "positive_count": 6,
+  "negative_count": 6,
+  "neutral_count": 18,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-01T01:00:34.295970",
+  "analyzed_at": "2026-12-01T08:00:44.034550",
   "categories_distribution": {
-    "综合财经": 20,
-    "股市动态": 18,
-    "外汇市场": 2,
-    "大宗商品": 1,
+    "综合财经": 19,
+    "股市动态": 20,
     "国际贸易": 3,
-    "数字货币": 1
+    "数字货币": 1,
+    "外汇市场": 1,
+    "大宗商品": 1
   },
   "ai_provider": "fallback_rules"
 }
