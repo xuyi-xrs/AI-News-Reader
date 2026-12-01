@@ -1,27 +1,26 @@
 {
-  "temperature_score": 50.0,
+  "temperature_score": 53.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 股市动态: How AI became the biggest threat to global finance...",
-    "✗ 股市动态: The mysterious downfall of Shanghai’s party boss ...",
-    "✗ 股市动态: Firm blamed for U.S. air-traffic stoppage last month points ...",
-    "✗ 综合财经: World’s biggest miners suffer $500bn hit as AI boom fades...",
-    "✗ 股市动态: If a Stock Market Crash Is Coming, Warren Buffett Says This ..."
+    "✗ 综合财经: Bidding for commercial real estate weakens, despite ample cr...",
+    "✓ 综合财经: The Devil Wears… 1913 Group? Prada fashion group changes its...",
+    "✗ 股市动态: Why the housing slump hasn’t broken the U.S. economy: the st...",
+    "✓ 综合财经: Ford to end vehicle production in Germany, take up to $2.2 b...",
+    "✗ 综合财经: Gen Z is more likely to bet on sports than invest, poll find..."
   ],
-  "positive_count": 6,
+  "positive_count": 8,
   "negative_count": 6,
-  "neutral_count": 18,
+  "neutral_count": 16,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-01T08:00:44.034550",
+  "analyzed_at": "2026-12-01T13:46:53.539835",
   "categories_distribution": {
     "综合财经": 19,
+    "数字货币": 2,
+    "货币政策": 3,
     "股市动态": 20,
-    "国际贸易": 3,
-    "数字货币": 1,
-    "外汇市场": 1,
-    "大宗商品": 1
+    "经济数据": 1
   },
   "ai_provider": "fallback_rules"
 }
