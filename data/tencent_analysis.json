@@ -1,12 +1,12 @@
 {
-  "temperature_score": 65.0,
+  "temperature_score": 61.7,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
   "investment_advice": {
     "overall_rating": "谨慎看好",
     "risk_level": "中等风险",
     "recommendation": "建议持有",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯整体表现稳健（积极新闻11条，消极新闻2条）。虽然面临一些挑战，但核心业务基本面良好，具备中长期投资价值。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯整体表现稳健（积极新闻9条，消极新闻2条）。虽然面临一些挑战，但核心业务基本面良好，具备中长期投资价值。",
     "key_opportunities": [
       "核心业务保持稳定增长",
       "新业务布局逐步显现成效",
@@ -27,18 +27,18 @@
   "key_factors": [
     {
       "type": "positive",
-      "category": "数字内容",
-      "title": "Tencent Music Entertainment Group (TME) Stock Looks Modestly Undervalued On Cash"
-    },
-    {
-      "type": "negative",
-      "category": "游戏业务",
-      "title": "Hot Five: Monopoly Go surpasses $8bn, Tencent’s earnings fall 11%, and how GTA 6"
+      "category": "云服务",
+      "title": "Tencent Cloud and Maxim's Partner to Advance the \"One Maxim's\" Vision Through Cl"
     },
     {
       "type": "positive",
-      "category": "AI技术",
-      "title": "Tencent Releases Hy3D 3.6 with High-Poly and PBR Upgrades - Unite.AI"
+      "category": "云服务",
+      "title": "Tencent Cloud and The MUI Group to explore collaboration on digital transformati"
+    },
+    {
+      "type": "positive",
+      "category": "数字内容",
+      "title": "Tencent Music Entertainment Group (TME) Stock Looks Modestly Undervalued On Cash"
     },
     {
       "type": "positive",
@@ -47,18 +47,18 @@
     },
     {
       "type": "positive",
-      "category": "AI技术",
-      "title": "Prosus Posts Lower Net Profit on Smaller Gain From Tencent Stock Sales - WSJ"
-    },
-    {
-      "type": "positive",
       "category": "社交平台",
       "title": "Chinese police contacted members of WeChat group after they discussed Melbourne "
     },
     {
       "type": "positive",
-      "category": "综合动态",
-      "title": "Tencent Launches Hy3D 3.6 to Advance Professional 3D Asset Generation - PR Newsw"
+      "category": "云服务",
+      "title": "Tencent says new US chip curbs won't hurt cloud revenue, may slow model training"
+    },
+    {
+      "type": "negative",
+      "category": "投资并购",
+      "title": "Vida Sells Tencent and GRAM at About 10% Loss, Buys Google for Long-Term Investm"
     },
     {
       "type": "negative",
@@ -66,39 +66,40 @@
       "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses"
     }
   ],
-  "positive_count": 11,
+  "positive_count": 9,
   "negative_count": 2,
-  "neutral_count": 17,
+  "neutral_count": 19,
   "analyzed_news_count": 50,
-  "analyzed_at": "2026-12-01T01:23:17.921586",
+  "analyzed_at": "2026-12-01T08:18:25.617233",
   "categories_distribution": {
+    "云服务": 3,
     "数字内容": 1,
-    "AI技术": 33,
-    "游戏业务": 6,
-    "金融科技": 1,
+    "AI技术": 32,
+    "元宇宙": 3,
     "社交平台": 1,
-    "综合动态": 4,
-    "元宇宙": 2,
+    "综合动态": 2,
+    "投资并购": 1,
+    "游戏业务": 5,
     "政策监管": 1,
     "股市表现": 1
   },
   "category_sentiment": {
+    "云服务": {
+      "positive": 3,
+      "negative": 0,
+      "neutral": 0
+    },
     "数字内容": {
       "positive": 1,
       "negative": 0,
       "neutral": 0
     },
     "AI技术": {
-      "positive": 8,
+      "positive": 4,
       "negative": 1,
-      "neutral": 9
+      "neutral": 12
     },
-    "游戏业务": {
-      "positive": 0,
-      "negative": 1,
-      "neutral": 4
-    },
-    "金融科技": {
+    "元宇宙": {
       "positive": 0,
       "negative": 0,
       "neutral": 1
@@ -109,9 +110,19 @@
       "neutral": 0
     },
     "综合动态": {
-      "positive": 1,
+      "positive": 0,
       "negative": 0,
-      "neutral": 3
+      "neutral": 2
+    },
+    "投资并购": {
+      "positive": 0,
+      "negative": 1,
+      "neutral": 0
+    },
+    "游戏业务": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 4
     }
   }
 }
