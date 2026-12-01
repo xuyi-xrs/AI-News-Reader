@@ -1,12 +1,12 @@
 {
-  "temperature_score": 60.0,
+  "temperature_score": 61.7,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
   "investment_advice": {
     "overall_rating": "谨慎看好",
     "risk_level": "中等风险",
     "recommendation": "建议持有",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯整体表现稳健（积极新闻8条，消极新闻2条）。虽然面临一些挑战，但核心业务基本面良好，具备中长期投资价值。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯整体表现稳健（积极新闻10条，消极新闻3条）。虽然面临一些挑战，但核心业务基本面良好，具备中长期投资价值。",
     "key_opportunities": [
       "核心业务保持稳定增长",
       "新业务布局逐步显现成效",
@@ -28,6 +28,11 @@
     {
       "type": "positive",
       "category": "云服务",
+      "title": "Tencent Cloud and Maxim's Partner to Advance the \"One Maxim's\" Vision Through Cl"
+    },
+    {
+      "type": "positive",
+      "category": "云服务",
       "title": "Tencent Cloud and The MUI Group to explore collaboration on digital transformati"
     },
     {
@@ -46,48 +51,47 @@
       "title": "Chinese police contacted members of WeChat group after they discussed Melbourne "
     },
     {
-      "type": "negative",
-      "category": "投资并购",
-      "title": "Vida Sells Tencent and GRAM at About 10% Loss, Buys Google for Long-Term Investm"
-    },
-    {
       "type": "positive",
-      "category": "AI技术",
-      "title": "Canada warns some public websites may go offline after AI cyber threats"
-    },
-    {
-      "type": "positive",
-      "category": "AI技术",
-      "title": "Investors await Huang's hearing with stock futures cautiously higher"
+      "category": "云服务",
+      "title": "Tencent says new US chip curbs won't hurt cloud revenue, may slow model training"
     },
     {
       "type": "negative",
       "category": "AI技术",
-      "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses"
+      "title": "Tencent’s Sales Miss Estimates in Setback for Founder’s AI Push - Bloomberg"
+    },
+    {
+      "type": "negative",
+      "category": "综合动态",
+      "title": "Tencent reportedly plans to cut loss-making units to fund 2027 chip purchases - "
     }
   ],
-  "positive_count": 8,
-  "negative_count": 2,
-  "neutral_count": 20,
-  "analyzed_news_count": 49,
-  "analyzed_at": "2026-12-01T13:57:55.936813",
+  "positive_count": 10,
+  "negative_count": 3,
+  "neutral_count": 17,
+  "analyzed_news_count": 48,
+  "analyzed_at": "2026-12-01T19:51:28.870442",
   "categories_distribution": {
-    "云服务": 1,
+    "云服务": 3,
+    "股市表现": 1,
     "数字内容": 1,
-    "AI技术": 32,
-    "元宇宙": 5,
-    "金融科技": 1,
+    "AI技术": 34,
+    "元宇宙": 4,
     "社交平台": 1,
-    "综合动态": 2,
-    "投资并购": 1,
-    "游戏业务": 4,
+    "综合动态": 1,
+    "游戏业务": 2,
     "政策监管": 1
   },
   "category_sentiment": {
     "云服务": {
-      "positive": 1,
+      "positive": 3,
       "negative": 0,
       "neutral": 0
+    },
+    "股市表现": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1
     },
     "数字内容": {
       "positive": 1,
@@ -96,15 +100,10 @@
     },
     "AI技术": {
       "positive": 5,
-      "negative": 1,
-      "neutral": 12
+      "negative": 2,
+      "neutral": 14
     },
     "元宇宙": {
-      "positive": 0,
-      "negative": 0,
-      "neutral": 2
-    },
-    "金融科技": {
       "positive": 0,
       "negative": 0,
       "neutral": 1
@@ -116,18 +115,13 @@
     },
     "综合动态": {
       "positive": 0,
-      "negative": 0,
-      "neutral": 2
-    },
-    "投资并购": {
-      "positive": 0,
       "negative": 1,
       "neutral": 0
     },
     "游戏业务": {
       "positive": 0,
       "negative": 0,
-      "neutral": 3
+      "neutral": 1
     }
   }
 }
