@@ -1,28 +1,27 @@
 {
-  "temperature_score": 66.67,
+  "temperature_score": 65.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极12条，消极2条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极12条，消极3条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Spain’s conservatives need to hold the line against Vox...",
-    "✓ 综合财经: Anthropic climbs above $100 for first time since debut as Am...",
+    "✓ 外汇市场: Trump media group dumps bitcoin to fund $1bn debt pay-off...",
+    "✗ 大宗商品: U.S. warns new Chinese rules pose 'heightened risks' for bus...",
+    "✓ 国际贸易: Law firm that beat Trump's 'liberation day' tariffs weighs s...",
     "✓ 股市动态: US tech stocks rise at end of bruising month...",
-    "✓ 国际贸易: Nvidia launches new measures to better comply with US export...",
-    "✓ 综合财经: The US financial system needs updating for the AI revolution..."
+    "✓ 综合财经: Anthropic climbs above $100 for first time since debut as Am..."
   ],
   "positive_count": 12,
-  "negative_count": 2,
-  "neutral_count": 16,
+  "negative_count": 3,
+  "neutral_count": 15,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-11-30T18:51:44.563989",
+  "analyzed_at": "2026-12-01T01:00:34.295970",
   "categories_distribution": {
-    "综合财经": 24,
-    "股市动态": 16,
-    "货币政策": 1,
-    "国际贸易": 1,
-    "数字货币": 1,
-    "外汇市场": 1,
-    "大宗商品": 1
+    "综合财经": 20,
+    "股市动态": 18,
+    "外汇市场": 2,
+    "大宗商品": 1,
+    "国际贸易": 3,
+    "数字货币": 1
   },
   "ai_provider": "fallback_rules"
 }
