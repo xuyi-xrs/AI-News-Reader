@@ -1,26 +1,26 @@
 {
-  "temperature_score": 56.67,
+  "temperature_score": 55.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极2条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极3条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 货币政策: Australia's growth slows to more than 1-year low at 1.9% in ...",
-    "✓ 经济数据: Sometimes 8% growth is better than 10%...",
-    "✗ 股市动态: Warren Buffett, investor and philanthropist, 1930-2026...",
-    "✓ 综合财经: Musk's push to acquire Starlink Mobile spectrum faces opposi...",
-    "✓ 股市动态: Discount retailer Poundstretcher up for sale, boss tells sta..."
+    "✓ 大宗商品: Senate Democrats move to curb Iran war funds as oil slips pa...",
+    "✓ 综合财经: From Omaha to ukuleles: What set billionaire Buffett apart f...",
+    "✓ 股市动态: Warren Buffett bet on Japan when few others would. It became...",
+    "✗ 综合财经: Tech Futures Fall: Top Lawmaker Rips Nvidia CEO; Buffett Die...",
+    "✓ 股市动态: How Buffett called Japan’s rally and BYD’s rise..."
   ],
   "positive_count": 6,
-  "negative_count": 2,
-  "neutral_count": 22,
+  "negative_count": 3,
+  "neutral_count": 21,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-02T01:27:56.091657",
+  "analyzed_at": "2026-12-02T07:58:57.852920",
   "categories_distribution": {
-    "大宗商品": 1,
+    "大宗商品": 2,
     "股市动态": 20,
-    "货币政策": 1,
     "综合财经": 20,
-    "经济数据": 3
+    "经济数据": 2,
+    "国际贸易": 1
   },
   "ai_provider": "fallback_rules"
 }
