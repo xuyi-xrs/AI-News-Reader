@@ -1,12 +1,12 @@
 {
-  "temperature_score": 55.0,
+  "temperature_score": 53.3,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
   "investment_advice": {
     "overall_rating": "中性观望",
     "risk_level": "中高风险",
     "recommendation": "建议观望",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻7条，消极新闻4条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻5条，消极新闻3条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
     "key_opportunities": [
       "估值处于相对合理区间",
       "长期基本面仍然稳固"
@@ -26,6 +26,11 @@
   },
   "key_factors": [
     {
+      "type": "negative",
+      "category": "社交平台",
+      "title": "Moodie Davitt WeChat: Key stories from Week 48 as main platform tops 6,500 follo"
+    },
+    {
       "type": "positive",
       "category": "AI技术",
       "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South C"
@@ -34,21 +39,6 @@
       "type": "negative",
       "category": "AI技术",
       "title": "Tencent’s Sales Miss Estimates in Setback for Founder’s AI Push - Bloomberg.com"
-    },
-    {
-      "type": "positive",
-      "category": "综合动态",
-      "title": "Tencent may shift up to half its 2027 Nvidia budget to Chinese chips, kimmonismu"
-    },
-    {
-      "type": "negative",
-      "category": "社交平台",
-      "title": "Moodie Davitt WeChat: Key stories from Week 48 as Moodie Davitt Account tops 6,5"
-    },
-    {
-      "type": "negative",
-      "category": "综合动态",
-      "title": "Tencent, Alibaba, ByteDance shift 2027 budgets amid US chip restrictions - Crypt"
     },
     {
       "type": "positive",
@@ -64,41 +54,51 @@
       "type": "positive",
       "category": "AI技术",
       "title": "Cerebras stock soars 17% on Nvidia AI inference partnership"
+    },
+    {
+      "type": "positive",
+      "category": "AI技术",
+      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light"
+    },
+    {
+      "type": "positive",
+      "category": "AI技术",
+      "title": "Investors await Huang's hearing with stock futures cautiously higher"
     }
   ],
-  "positive_count": 7,
-  "negative_count": 4,
-  "neutral_count": 19,
-  "analyzed_news_count": 50,
-  "analyzed_at": "2026-12-02T13:57:57.944682",
+  "positive_count": 5,
+  "negative_count": 3,
+  "neutral_count": 22,
+  "analyzed_news_count": 47,
+  "analyzed_at": "2026-12-02T19:50:04.388776",
   "categories_distribution": {
-    "AI技术": 32,
-    "元宇宙": 7,
-    "综合动态": 7,
+    "AI技术": 28,
+    "元宇宙": 8,
     "社交平台": 1,
+    "综合动态": 7,
     "游戏业务": 2,
     "政策监管": 1
   },
   "category_sentiment": {
     "AI技术": {
-      "positive": 6,
+      "positive": 5,
       "negative": 2,
-      "neutral": 11
+      "neutral": 12
     },
     "元宇宙": {
       "positive": 0,
       "negative": 0,
       "neutral": 2
     },
-    "综合动态": {
-      "positive": 1,
-      "negative": 1,
-      "neutral": 5
-    },
     "社交平台": {
       "positive": 0,
       "negative": 1,
       "neutral": 0
+    },
+    "综合动态": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 7
     },
     "游戏业务": {
       "positive": 0,
