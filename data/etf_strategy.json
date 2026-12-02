@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02T03:48:03.770792",
+  "updated_at": "2026-12-02T09:00:28.443461",
   "analysis": [
     {
       "code": "159770",
       "name": "机器人ETF",
       "sentiment": {
-        "score": 60,
+        "score": 65,
         "sentiment": "看多",
         "emoji": "📈"
       },
@@ -13,14 +13,14 @@
         "action": "建议持有",
         "action_code": "hold",
         "confidence": 60,
-        "buy_signals": 1,
-        "sell_signals": 1
+        "buy_signals": 2,
+        "sell_signals": 2
       },
       "risks": [
         {
-          "level": "medium",
-          "type": "估值风险",
-          "description": "价格突破布林带上轨，短期涨幅过大，注意回调风险"
+          "level": "low",
+          "type": "常规风险",
+          "description": "当前无明显技术风险，但仍需关注市场整体走势和政策变化"
         }
       ],
       "realtime": {
@@ -28,17 +28,33 @@
         "name": "机器人AI",
         "open": 0.9,
         "pre_close": 0.894,
-        "current": 0.903,
-        "high": 0.911,
+        "current": 0.904,
+        "high": 0.912,
         "low": 0.892,
-        "volume": 118924800,
-        "amount": 107504045.5,
+        "volume": 193894700,
+        "amount": 175393397.1,
         "date": "2026-12-02",
-        "time": "11:30:00",
-        "change": 0.009,
-        "change_percent": 1.01
+        "time": "15:35:00",
+        "change": 0.01,
+        "change_percent": 1.12
       },
-      "indicators": {}
+      "indicators": {
+        "ma5": 0.874,
+        "ma10": 0.849,
+        "ma20": 0.87,
+        "rsi": 50.5,
+        "macd": {
+          "dif": -0.0124,
+          "dea": -0.0099,
+          "macd": -0.005
+        },
+        "bollinger": {
+          "upper": 0.961,
+          "middle": 0.87,
+          "lower": 0.779
+        },
+        "volume_change": -0.78
+      }
     },
     {
       "code": "515860",
@@ -67,15 +83,15 @@
         "name": "科技ETF嘉实",
         "open": 1.7,
         "pre_close": 1.685,
-        "current": 1.7,
-        "high": 1.715,
+        "current": 1.707,
+        "high": 1.719,
         "low": 1.686,
-        "volume": 1855800,
-        "amount": 3153071.0,
+        "volume": 3051300,
+        "amount": 5194996.0,
         "date": "2026-12-02",
-        "time": "11:30:00",
-        "change": 0.015,
-        "change_percent": 0.89
+        "time": "15:00:02",
+        "change": 0.022,
+        "change_percent": 1.31
       },
       "indicators": {}
     }
