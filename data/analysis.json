@@ -1,27 +1,28 @@
 {
-  "temperature_score": 53.33,
+  "temperature_score": 50.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极5条，消极3条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极5条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 经济数据: Macy's posts sixth straight quarter of comparable sales grow...",
-    "✗ 综合财经: ‘I will miss him terribly’: Bill Gates and Jamie Dimon lead ...",
-    "✓ 综合财经: How did Warren Buffett stack up against the world’s mighties...",
-    "✓ 综合财经: Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol...",
-    "✗ 股市动态: Open second bank account in case of cyber shutdown, Britons ..."
+    "✓ 综合财经: LeBron James and other sports superstars remember the lesson...",
+    "✗ 股市动态: The 'VIX' just did something it hasn't done in 40 years...",
+    "✗ 综合财经: Huang jokes about his ouster on stage from GTC DC: ‘I missed...",
+    "✓ 股市动态: Opinion | Americans are jumping to the wrong conclusion abou...",
+    "✗ 综合财经: ‘I will miss him terribly’: Bill Gates and Jamie Dimon lead ..."
   ],
   "positive_count": 5,
-  "negative_count": 3,
-  "neutral_count": 22,
+  "negative_count": 5,
+  "neutral_count": 20,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-02T13:43:43.854745",
+  "analyzed_at": "2026-12-02T19:42:32.891759",
   "categories_distribution": {
-    "经济数据": 3,
-    "股市动态": 19,
-    "综合财经": 17,
+    "综合财经": 21,
+    "数字货币": 1,
+    "大宗商品": 2,
+    "股市动态": 18,
     "国际贸易": 1,
-    "外汇市场": 2,
-    "大宗商品": 3
+    "货币政策": 1,
+    "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
 }
