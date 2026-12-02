@@ -1,25 +1,26 @@
 {
-  "temperature_score": 58.33,
+  "temperature_score": 56.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极3条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极2条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: California accuses Berkshire truck stop unit of inflating pe...",
-    "✓ 股市动态: Discount retailer Poundstretcher up for sale, boss tells sta...",
-    "✗ 股市动态: Amazon releases open-weight AI model as potential China crac...",
-    "✓ 股市动态: Stock Market Midday, Dec. 1: Markets Edge Higher as Stocks A...",
-    "✓ 综合财经: Job openings rose in October to highest level in more than t..."
+    "✗ 货币政策: Australia's growth slows to more than 1-year low at 1.9% in ...",
+    "✓ 经济数据: Sometimes 8% growth is better than 10%...",
+    "✗ 股市动态: Warren Buffett, investor and philanthropist, 1930-2026...",
+    "✓ 综合财经: Musk's push to acquire Starlink Mobile spectrum faces opposi...",
+    "✓ 股市动态: Discount retailer Poundstretcher up for sale, boss tells sta..."
   ],
-  "positive_count": 8,
-  "negative_count": 3,
-  "neutral_count": 19,
+  "positive_count": 6,
+  "negative_count": 2,
+  "neutral_count": 22,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-01T19:40:24.146962",
+  "analyzed_at": "2026-12-02T01:27:56.091657",
   "categories_distribution": {
-    "综合财经": 21,
-    "股市动态": 19,
-    "经济数据": 4,
-    "国际贸易": 1
+    "大宗商品": 1,
+    "股市动态": 20,
+    "货币政策": 1,
+    "综合财经": 20,
+    "经济数据": 3
   },
   "ai_provider": "fallback_rules"
 }
