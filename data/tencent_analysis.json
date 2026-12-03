@@ -1,55 +1,30 @@
 {
-  "temperature_score": 66.7,
+  "temperature_score": 58.3,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
   "investment_advice": {
-    "overall_rating": "谨慎看好",
-    "risk_level": "中等风险",
-    "recommendation": "建议持有",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯整体表现稳健（积极新闻12条，消极新闻2条）。虽然面临一些挑战，但核心业务基本面良好，具备中长期投资价值。",
+    "overall_rating": "中性观望",
+    "risk_level": "中高风险",
+    "recommendation": "建议观望",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻10条，消极新闻5条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
     "key_opportunities": [
-      "核心业务保持稳定增长",
-      "新业务布局逐步显现成效",
-      "技术创新持续推进"
+      "估值处于相对合理区间",
+      "长期基本面仍然稳固"
     ],
     "key_risks": [
-      "行业竞争压力增大",
-      "监管环境存在不确定性",
-      "部分业务增长放缓"
+      "短期业绩压力较大",
+      "监管政策影响持续",
+      "市场竞争加剧",
+      "宏观经济环境不确定"
     ],
     "action_items": [
-      "建议维持当前仓位，观察后续发展",
-      "密切关注政策动向和竞争格局变化",
-      "设置止损点，建议在下跌15%时考虑减仓",
-      "等待更明确的投资信号再做调整"
+      "建议暂时观望，不建议新增仓位",
+      "已持有者可考虑减持至5-10%仓位",
+      "设置严格止损，建议在下跌10%时止损",
+      "等待明确的转机信号再考虑入场"
     ]
   },
   "key_factors": [
-    {
-      "type": "positive",
-      "category": "云服务",
-      "title": "Tencent Cloud, Singapore's Beyondsoft team up on cloud and AI services for enter"
-    },
-    {
-      "type": "positive",
-      "category": "AI技术",
-      "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic supp"
-    },
-    {
-      "type": "positive",
-      "category": "AI技术",
-      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South C"
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "Tencent’s Sales Miss Estimates in Setback for Founder’s AI Push - Bloomberg.com"
-    },
-    {
-      "type": "positive",
-      "category": "云服务",
-      "title": "Tencent says new US chip curbs won't hurt cloud revenue, may slow model training"
-    },
     {
       "type": "positive",
       "category": "AI技术",
@@ -58,45 +33,80 @@
     {
       "type": "positive",
       "category": "AI技术",
-      "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for publi"
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for publ"
     },
     {
       "type": "positive",
       "category": "AI技术",
       "title": "'It used to be against my morals': The young defence entrepreneurs"
+    },
+    {
+      "type": "positive",
+      "category": "云服务",
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast"
+    },
+    {
+      "type": "positive",
+      "category": "AI技术",
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks"
+    },
+    {
+      "type": "positive",
+      "category": "AI技术",
+      "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian "
+    },
+    {
+      "type": "negative",
+      "category": "AI技术",
+      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he "
+    },
+    {
+      "type": "negative",
+      "category": "AI技术",
+      "title": "Tech Now"
     }
   ],
-  "positive_count": 12,
-  "negative_count": 2,
-  "neutral_count": 16,
-  "analyzed_news_count": 47,
-  "analyzed_at": "2026-12-03T08:17:06.023448",
+  "positive_count": 10,
+  "negative_count": 5,
+  "neutral_count": 15,
+  "analyzed_news_count": 32,
+  "analyzed_at": "2026-12-03T13:58:26.922007",
   "categories_distribution": {
-    "云服务": 3,
-    "综合动态": 6,
-    "AI技术": 29,
     "数字内容": 1,
-    "元宇宙": 6,
+    "AI技术": 20,
+    "云服务": 1,
+    "政策监管": 1,
+    "元宇宙": 7,
     "股市表现": 1,
     "游戏业务": 1
   },
   "category_sentiment": {
+    "数字内容": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1
+    },
+    "AI技术": {
+      "positive": 6,
+      "negative": 3,
+      "neutral": 10
+    },
     "云服务": {
-      "positive": 3,
+      "positive": 1,
       "negative": 0,
       "neutral": 0
     },
-    "综合动态": {
-      "positive": 0,
+    "政策监管": {
+      "positive": 1,
       "negative": 0,
-      "neutral": 6
+      "neutral": 0
     },
-    "AI技术": {
-      "positive": 9,
+    "元宇宙": {
+      "positive": 2,
       "negative": 2,
-      "neutral": 9
+      "neutral": 3
     },
-    "数字内容": {
+    "股市表现": {
       "positive": 0,
       "negative": 0,
       "neutral": 1
