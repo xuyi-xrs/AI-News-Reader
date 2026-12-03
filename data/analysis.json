@@ -1,27 +1,26 @@
 {
-  "temperature_score": 51.67,
+  "temperature_score": 50.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极9条，消极9条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 数字货币: Bitcoin plunges 13% as quantum security worries grow...",
-    "✓ 综合财经: Electricity grid operator boss resigns as government backs f...",
-    "✗ 股市动态: Bitcoin tumbles as NSA warning sparks crypto security fears...",
-    "✗ 股市动态: Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's...",
-    "✓ 综合财经: What will happen to Warren Buffett’s $158 billion fortune?..."
+    "✓ 综合财经: Trump to sign permit reform law that speeds up energy projec...",
+    "✗ 数字货币: Bitcoin drops 13% as quantum security worries grow...",
+    "✓ 经济数据: Regulator wants to rein in prediction markets' incentive pro...",
+    "✓ 综合财经: Syrian navy chief and military officers killed in Saudi Arab...",
+    "✗ 综合财经: China seeks to regulate relationships between humans and rob..."
   ],
-  "positive_count": 6,
-  "negative_count": 5,
-  "neutral_count": 19,
+  "positive_count": 9,
+  "negative_count": 9,
+  "neutral_count": 12,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-03T13:48:15.790959",
+  "analyzed_at": "2026-12-03T19:36:05.608122",
   "categories_distribution": {
     "综合财经": 20,
     "数字货币": 3,
-    "股市动态": 18,
-    "国际贸易": 1,
-    "经济数据": 2,
-    "外汇市场": 1
+    "经济数据": 4,
+    "股市动态": 16,
+    "外汇市场": 2
   },
   "ai_provider": "fallback_rules"
 }
