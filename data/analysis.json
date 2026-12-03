@@ -1,27 +1,27 @@
 {
-  "temperature_score": 50.0,
+  "temperature_score": 53.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极5条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极4条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: LeBron James and other sports superstars remember the lesson...",
-    "✗ 股市动态: The 'VIX' just did something it hasn't done in 40 years...",
-    "✗ 综合财经: Huang jokes about his ouster on stage from GTC DC: ‘I missed...",
-    "✓ 股市动态: Opinion | Americans are jumping to the wrong conclusion abou...",
-    "✗ 综合财经: ‘I will miss him terribly’: Bill Gates and Jamie Dimon lead ..."
+    "✓ 综合财经: What we've learned and what we still don't know as Jensen Hu...",
+    "✓ 经济数据: 'It used to be against my morals': The young defence entrepr...",
+    "✓ 综合财经: Made in Chelsea's Jamie Laing: It took me a long time to gai...",
+    "✗ 综合财经: Petrol prices fall 16p in November in biggest monthly drop o...",
+    "✗ 股市动态: Salesforce stock sinks 10% on weak earnings and revenue fore..."
   ],
-  "positive_count": 5,
-  "negative_count": 5,
+  "positive_count": 6,
+  "negative_count": 4,
   "neutral_count": 20,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-02T19:42:32.891759",
+  "analyzed_at": "2026-12-03T01:49:08.092458",
   "categories_distribution": {
-    "综合财经": 21,
-    "数字货币": 1,
-    "大宗商品": 2,
-    "股市动态": 18,
-    "国际贸易": 1,
+    "综合财经": 20,
     "货币政策": 1,
+    "股市动态": 20,
+    "经济数据": 1,
+    "国际贸易": 1,
+    "大宗商品": 1,
     "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
