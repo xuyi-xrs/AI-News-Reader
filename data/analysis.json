@@ -1,28 +1,28 @@
 {
-  "temperature_score": 53.33,
+  "temperature_score": 56.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极4条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极10条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: What we've learned and what we still don't know as Jensen Hu...",
-    "✓ 经济数据: 'It used to be against my morals': The young defence entrepr...",
-    "✓ 综合财经: Made in Chelsea's Jamie Laing: It took me a long time to gai...",
     "✗ 综合财经: Petrol prices fall 16p in November in biggest monthly drop o...",
-    "✗ 股市动态: Salesforce stock sinks 10% on weak earnings and revenue fore..."
+    "✓ 股市动态: U.S. lawmakers set to vote on shutting Chinese automakers ou...",
+    "✗ 综合财经: China plans rules to stop people falling for robots...",
+    "✓ 综合财经: US lawmakers say top Nvidia lawyer contradicted Huang as tec...",
+    "✓ 综合财经: Arm CEO clinches pay deal worth hundreds of millions after N..."
   ],
-  "positive_count": 6,
-  "negative_count": 4,
-  "neutral_count": 20,
+  "positive_count": 10,
+  "negative_count": 6,
+  "neutral_count": 14,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-03T01:49:08.092458",
+  "analyzed_at": "2026-12-03T08:02:28.710384",
   "categories_distribution": {
     "综合财经": 20,
-    "货币政策": 1,
-    "股市动态": 20,
+    "数字货币": 1,
+    "股市动态": 19,
+    "外汇市场": 1,
     "经济数据": 1,
     "国际贸易": 1,
-    "大宗商品": 1,
-    "外汇市场": 1
+    "大宗商品": 1
   },
   "ai_provider": "fallback_rules"
 }
