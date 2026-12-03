@@ -1,12 +1,12 @@
 {
-  "temperature_score": 53.3,
+  "temperature_score": 58.3,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
   "investment_advice": {
     "overall_rating": "中性观望",
     "risk_level": "中高风险",
     "recommendation": "建议观望",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻5条，消极新闻3条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻8条，消极新闻3条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
     "key_opportunities": [
       "估值处于相对合理区间",
       "长期基本面仍然稳固"
@@ -27,83 +27,90 @@
   "key_factors": [
     {
       "type": "negative",
+      "category": "元宇宙",
+      "title": "Nvidia Crackdown Pushes Chinese Big Tech Toward Homegrown Chips; Tencent Reworks"
+    },
+    {
+      "type": "negative",
       "category": "社交平台",
       "title": "Moodie Davitt WeChat: Key stories from Week 48 as main platform tops 6,500 follo"
     },
     {
       "type": "positive",
-      "category": "AI技术",
-      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South C"
+      "category": "综合动态",
+      "title": "Tencent, Alibaba and ByteDance Shift Nvidia Chip Budgets to Chinese Suppliers, S"
     },
     {
-      "type": "negative",
+      "type": "positive",
       "category": "AI技术",
-      "title": "Tencent’s Sales Miss Estimates in Setback for Founder’s AI Push - Bloomberg.com"
+      "title": "What we've learned and what we still don't know as Jensen Huang appears for publ"
+    },
+    {
+      "type": "positive",
+      "category": "AI技术",
+      "title": "'It used to be against my morals': The young defence entrepreneurs"
+    },
+    {
+      "type": "positive",
+      "category": "云服务",
+      "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast"
+    },
+    {
+      "type": "positive",
+      "category": "AI技术",
+      "title": "NSA urges faster encryption upgrades as AI discovery raises security risks"
     },
     {
       "type": "positive",
       "category": "AI技术",
       "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian "
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he "
-    },
-    {
-      "type": "positive",
-      "category": "AI技术",
-      "title": "Cerebras stock soars 17% on Nvidia AI inference partnership"
-    },
-    {
-      "type": "positive",
-      "category": "AI技术",
-      "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light"
-    },
-    {
-      "type": "positive",
-      "category": "AI技术",
-      "title": "Investors await Huang's hearing with stock futures cautiously higher"
     }
   ],
-  "positive_count": 5,
+  "positive_count": 8,
   "negative_count": 3,
-  "neutral_count": 22,
+  "neutral_count": 19,
   "analyzed_news_count": 47,
-  "analyzed_at": "2026-12-02T19:50:04.388776",
+  "analyzed_at": "2026-12-03T02:04:10.917175",
   "categories_distribution": {
-    "AI技术": 28,
+    "综合动态": 9,
     "元宇宙": 8,
+    "AI技术": 25,
     "社交平台": 1,
-    "综合动态": 7,
-    "游戏业务": 2,
-    "政策监管": 1
+    "数字内容": 1,
+    "云服务": 1,
+    "股市表现": 1,
+    "游戏业务": 1
   },
   "category_sentiment": {
-    "AI技术": {
-      "positive": 5,
-      "negative": 2,
-      "neutral": 12
+    "综合动态": {
+      "positive": 1,
+      "negative": 0,
+      "neutral": 8
     },
     "元宇宙": {
       "positive": 0,
-      "negative": 0,
-      "neutral": 2
+      "negative": 1,
+      "neutral": 1
+    },
+    "AI技术": {
+      "positive": 6,
+      "negative": 1,
+      "neutral": 9
     },
     "社交平台": {
       "positive": 0,
       "negative": 1,
       "neutral": 0
     },
-    "综合动态": {
-      "positive": 0,
-      "negative": 0,
-      "neutral": 7
-    },
-    "游戏业务": {
+    "数字内容": {
       "positive": 0,
       "negative": 0,
       "neutral": 1
+    },
+    "云服务": {
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0
     }
   }
 }
