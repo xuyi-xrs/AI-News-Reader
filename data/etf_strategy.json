@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T04:04:57.165015",
+  "updated_at": "2026-12-03T09:10:49.473986",
   "analysis": [
     {
       "code": "159770",
@@ -18,9 +18,9 @@
       },
       "risks": [
         {
-          "level": "medium",
-          "type": "流动性风险",
-          "description": "成交量萎缩69.4%，市场观望情绪浓厚"
+          "level": "low",
+          "type": "常规风险",
+          "description": "当前无明显技术风险，但仍需关注市场整体走势和政策变化"
         }
       ],
       "realtime": {
@@ -28,54 +28,54 @@
         "name": "机器人AI",
         "open": 0.899,
         "pre_close": 0.904,
-        "current": 0.903,
+        "current": 0.897,
         "high": 0.912,
-        "low": 0.898,
-        "volume": 59384596,
-        "amount": 53744095.288,
+        "low": 0.891,
+        "volume": 106553196,
+        "amount": 96073721.188,
         "date": "2026-12-03",
-        "time": "11:30:00",
-        "change": -0.001,
-        "change_percent": -0.11
+        "time": "15:35:00",
+        "change": -0.007,
+        "change_percent": -0.77
       },
       "indicators": {
-        "ma5": 0.897,
+        "ma5": 0.896,
         "ma10": 0.856,
-        "ma20": 0.869,
-        "rsi": 51.92,
+        "ma20": 0.868,
+        "rsi": 51.13,
         "macd": {
-          "dif": -0.0092,
-          "dea": -0.0074,
-          "macd": -0.0037
+          "dif": -0.0097,
+          "dea": -0.0078,
+          "macd": -0.0039
         },
         "bollinger": {
-          "upper": 0.958,
-          "middle": 0.869,
+          "upper": 0.957,
+          "middle": 0.868,
           "lower": 0.78
         },
-        "volume_change": -69.37
+        "volume_change": -45.05
       }
     },
     {
       "code": "515860",
       "name": "信创ETF",
       "sentiment": {
-        "score": 65,
-        "sentiment": "看多",
-        "emoji": "📈"
+        "score": 44,
+        "sentiment": "中性",
+        "emoji": "😐"
       },
       "signal": {
         "action": "建议持有",
         "action_code": "hold",
         "confidence": 60,
-        "buy_signals": 2,
+        "buy_signals": 0,
         "sell_signals": 2
       },
       "risks": [
         {
-          "level": "low",
-          "type": "常规风险",
-          "description": "当前无明显技术风险，但仍需关注市场整体走势和政策变化"
+          "level": "medium",
+          "type": "估值风险",
+          "description": "价格突破布林带上轨，短期涨幅过大，注意回调风险"
         }
       ],
       "realtime": {
@@ -83,33 +83,17 @@
         "name": "科技ETF嘉实",
         "open": 1.75,
         "pre_close": 1.707,
-        "current": 1.708,
+        "current": 1.697,
         "high": 1.75,
-        "low": 1.699,
-        "volume": 2188700,
-        "amount": 3735670.0,
+        "low": 1.692,
+        "volume": 3384900,
+        "amount": 5771655.0,
         "date": "2026-12-03",
-        "time": "11:30:00",
-        "change": 0.001,
-        "change_percent": 0.06
+        "time": "15:00:02",
+        "change": -0.01,
+        "change_percent": -0.59
       },
-      "indicators": {
-        "ma5": 1.697,
-        "ma10": 1.627,
-        "ma20": 1.642,
-        "rsi": 55.46,
-        "macd": {
-          "dif": -0.0181,
-          "dea": -0.0145,
-          "macd": -0.0072
-        },
-        "bollinger": {
-          "upper": 1.767,
-          "middle": 1.642,
-          "lower": 1.517
-        },
-        "volume_change": -28.27
-      }
+      "indicators": {}
     }
   ],
   "ai_analysis": null,
