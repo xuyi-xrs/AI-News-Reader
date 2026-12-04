@@ -1,27 +1,27 @@
 {
-  "temperature_score": 65.0,
+  "temperature_score": 58.3,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
   "investment_advice": {
-    "overall_rating": "谨慎看好",
-    "risk_level": "中等风险",
-    "recommendation": "建议持有",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯整体表现稳健（积极新闻12条，消极新闻3条）。虽然面临一些挑战，但核心业务基本面良好，具备中长期投资价值。",
+    "overall_rating": "中性观望",
+    "risk_level": "中高风险",
+    "recommendation": "建议观望",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻8条，消极新闻3条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
     "key_opportunities": [
-      "核心业务保持稳定增长",
-      "新业务布局逐步显现成效",
-      "技术创新持续推进"
+      "估值处于相对合理区间",
+      "长期基本面仍然稳固"
     ],
     "key_risks": [
-      "行业竞争压力增大",
-      "监管环境存在不确定性",
-      "部分业务增长放缓"
+      "短期业绩压力较大",
+      "监管政策影响持续",
+      "市场竞争加剧",
+      "宏观经济环境不确定"
     ],
     "action_items": [
-      "建议维持当前仓位，观察后续发展",
-      "密切关注政策动向和竞争格局变化",
-      "设置止损点，建议在下跌15%时考虑减仓",
-      "等待更明确的投资信号再做调整"
+      "建议暂时观望，不建议新增仓位",
+      "已持有者可考虑减持至5-10%仓位",
+      "设置严格止损，建议在下跌10%时止损",
+      "等待明确的转机信号再考虑入场"
     ]
   },
   "key_factors": [
@@ -48,17 +48,17 @@
     {
       "type": "positive",
       "category": "AI技术",
-      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South C"
+      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract"
     },
     {
       "type": "negative",
       "category": "AI技术",
-      "title": "Tencent’s Sales Miss Estimates in Setback for Founder’s AI Push - Bloomberg.com"
+      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
     },
     {
-      "type": "positive",
-      "category": "云服务",
-      "title": "Tencent says new US chip curbs won't hurt cloud revenue, may slow model training"
+      "type": "negative",
+      "category": "AI技术",
+      "title": "What Huang said. What senators asked: Visualization"
     },
     {
       "type": "positive",
@@ -66,43 +66,48 @@
       "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a du"
     }
   ],
-  "positive_count": 12,
+  "positive_count": 8,
   "negative_count": 3,
-  "neutral_count": 15,
+  "neutral_count": 19,
   "analyzed_news_count": 48,
-  "analyzed_at": "2026-12-03T19:48:00.377532",
+  "analyzed_at": "2026-12-04T02:02:07.593004",
   "categories_distribution": {
-    "云服务": 5,
-    "股市表现": 3,
-    "综合动态": 3,
+    "云服务": 3,
+    "综合动态": 5,
     "AI技术": 28,
-    "数字内容": 1,
     "元宇宙": 6,
+    "股市表现": 2,
+    "社交平台": 2,
     "政策监管": 1,
     "游戏业务": 1
   },
   "category_sentiment": {
     "云服务": {
-      "positive": 5,
+      "positive": 3,
       "negative": 0,
       "neutral": 0
-    },
-    "股市表现": {
-      "positive": 0,
-      "negative": 0,
-      "neutral": 2
     },
     "综合动态": {
       "positive": 0,
       "negative": 0,
-      "neutral": 3
+      "neutral": 5
     },
     "AI技术": {
-      "positive": 7,
+      "positive": 5,
       "negative": 3,
-      "neutral": 9
+      "neutral": 11
     },
-    "数字内容": {
+    "元宇宙": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1
+    },
+    "股市表现": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1
+    },
+    "社交平台": {
       "positive": 0,
       "negative": 0,
       "neutral": 1
