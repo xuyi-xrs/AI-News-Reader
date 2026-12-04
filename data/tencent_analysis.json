@@ -1,12 +1,12 @@
 {
-  "temperature_score": 55.0,
+  "temperature_score": 53.3,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
   "investment_advice": {
     "overall_rating": "中性观望",
     "risk_level": "中高风险",
     "recommendation": "建议观望",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻7条，消极新闻4条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻8条，消极新闻6条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
     "key_opportunities": [
       "估值处于相对合理区间",
       "长期基本面仍然稳固"
@@ -27,8 +27,13 @@
   "key_factors": [
     {
       "type": "positive",
+      "category": "AI技术",
+      "title": "Tencent: A Strong Margin Of Safety Amid An Expensive AI Race (OTCMKTS:TCEHY) - S"
+    },
+    {
+      "type": "positive",
       "category": "云服务",
-      "title": "Tencent Cloud Enterprise Releases Practical Guide to Building Sovereign AI Cloud"
+      "title": "Tencent Cloud Enterprise and Omdia Jointly Release White Paper on Telco Cloud an"
     },
     {
       "type": "positive",
@@ -38,7 +43,17 @@
     {
       "type": "negative",
       "category": "AI技术",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing"
+      "title": "How cryptography guards what matters most: Visualization"
+    },
+    {
+      "type": "negative",
+      "category": "AI技术",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
+    },
+    {
+      "type": "negative",
+      "category": "AI技术",
+      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack"
     },
     {
       "type": "negative",
@@ -47,55 +62,45 @@
     },
     {
       "type": "positive",
-      "category": "AI技术",
-      "title": "Bitcoin hits two-year low over AI encryption fears"
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "AI, quantum computing and encryption security explained"
-    },
-    {
-      "type": "positive",
-      "category": "AI技术",
-      "title": "Amazon’s open-weight AI debut, Nvidia’s Nemotron update mark U.S. bid to attract"
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "What Huang said. What senators asked: Visualization"
+      "category": "云服务",
+      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures"
     }
   ],
-  "positive_count": 7,
-  "negative_count": 4,
-  "neutral_count": 19,
-  "analyzed_news_count": 50,
-  "analyzed_at": "2026-12-04T13:11:05.068857",
+  "positive_count": 8,
+  "negative_count": 6,
+  "neutral_count": 16,
+  "analyzed_news_count": 49,
+  "analyzed_at": "2026-12-04T18:58:26.778171",
   "categories_distribution": {
-    "云服务": 2,
-    "综合动态": 6,
-    "AI技术": 28,
-    "元宇宙": 8,
+    "AI技术": 29,
+    "股市表现": 2,
+    "云服务": 3,
+    "综合动态": 5,
+    "元宇宙": 5,
     "游戏业务": 2,
     "社交平台": 2,
-    "股市表现": 1,
     "政策监管": 1
   },
   "category_sentiment": {
+    "AI技术": {
+      "positive": 6,
+      "negative": 5,
+      "neutral": 7
+    },
+    "股市表现": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1
+    },
     "云服务": {
-      "positive": 1,
+      "positive": 2,
       "negative": 1,
       "neutral": 0
     },
     "综合动态": {
       "positive": 0,
       "negative": 0,
-      "neutral": 6
-    },
-    "AI技术": {
-      "positive": 6,
-      "negative": 3,
-      "neutral": 10
+      "neutral": 5
     },
     "元宇宙": {
       "positive": 0,
