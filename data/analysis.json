@@ -1,27 +1,26 @@
 {
-  "temperature_score": 46.67,
+  "temperature_score": 41.67,
   "sentiment": "谨慎",
   "sentiment_emoji": "😟",
-  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比9/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
+  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比11/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
   "key_factors": [
-    "✗ 股市动态: Wall Street set to open lower after new AI fears spook inves...",
-    "✗ 综合财经: Jensen Huang says AI chips were smuggled into China in bruis...",
-    "✓ 经济数据: OECD upgrades UK growth outlook but  says inflation risks re...",
-    "✗ 数字货币: Bitcoin flirts with breaking $50,000 mark after 'largest cap...",
-    "✗ 数字货币: Bitcoin sell-off tests Trump Media’s new $200 million loan..."
+    "✗ 股市动态: Government shutdown threat could derail holiday travel...",
+    "✗ 股市动态: Nvidia shares tumble and US markets slide on ongoing AI conc...",
+    "✗ 数字货币: Bitcoin drops below $50,000 for the first time in 2 years on...",
+    "✓ 综合财经: Odds that Jensen Huang departs Nvidia again rise after congr...",
+    "✓ 数字货币: Crypto executives see ‘existential’ risk for bitcoin amid en..."
   ],
-  "positive_count": 7,
-  "negative_count": 9,
-  "neutral_count": 14,
+  "positive_count": 6,
+  "negative_count": 11,
+  "neutral_count": 13,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-04T12:58:54.901667",
+  "analyzed_at": "2026-12-04T18:50:06.944058",
   "categories_distribution": {
-    "外汇市场": 1,
-    "股市动态": 14,
-    "综合财经": 19,
-    "经济数据": 3,
-    "数字货币": 4,
+    "综合财经": 17,
+    "股市动态": 18,
+    "数字货币": 3,
     "货币政策": 3,
+    "经济数据": 3,
     "国际贸易": 1
   },
   "ai_provider": "fallback_rules"
