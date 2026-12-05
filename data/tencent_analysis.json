@@ -1,12 +1,12 @@
 {
-  "temperature_score": 48.3,
-  "sentiment": "谨慎",
-  "sentiment_emoji": "😟",
+  "temperature_score": 50.0,
+  "sentiment": "中性",
+  "sentiment_emoji": "😐",
   "investment_advice": {
     "overall_rating": "中性观望",
     "risk_level": "中高风险",
     "recommendation": "建议观望",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻7条，消极新闻8条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻7条，消极新闻7条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
     "key_opportunities": [
       "估值处于相对合理区间",
       "长期基本面仍然稳固"
@@ -37,6 +37,11 @@
     },
     {
       "type": "positive",
+      "category": "社交平台",
+      "title": "Chinese police contacted members of WeChat group after they discussed Melbourne "
+    },
+    {
+      "type": "positive",
       "category": "云服务",
       "title": "Tencent says new US chip curbs won't hurt cloud revenue, may slow model training"
     },
@@ -44,6 +49,11 @@
       "type": "negative",
       "category": "AI技术",
       "title": "Tencent’s Sales Miss Estimates in Setback for Founder’s AI Push - Bloomberg.com"
+    },
+    {
+      "type": "positive",
+      "category": "AI技术",
+      "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears"
     },
     {
       "type": "negative",
@@ -54,58 +64,52 @@
       "type": "negative",
       "category": "AI技术",
       "title": "How cryptography guards what matters most: Visualization"
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "China has the world’s highest carbon emissions. It’s also the world's biggest ex"
-    },
-    {
-      "type": "negative",
-      "category": "云服务",
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakn"
     }
   ],
   "positive_count": 7,
-  "negative_count": 8,
-  "neutral_count": 15,
+  "negative_count": 7,
+  "neutral_count": 16,
   "analyzed_news_count": 51,
-  "analyzed_at": "2026-12-05T12:52:53.506244",
+  "analyzed_at": "2026-12-05T18:45:09.213623",
   "categories_distribution": {
     "云服务": 4,
-    "综合动态": 4,
+    "综合动态": 3,
     "AI技术": 33,
+    "元宇宙": 5,
     "游戏业务": 3,
-    "元宇宙": 4,
-    "股市表现": 1,
-    "社交平台": 1,
+    "社交平台": 2,
     "政策监管": 1
   },
   "category_sentiment": {
     "云服务": {
-      "positive": 3,
+      "positive": 2,
       "negative": 1,
       "neutral": 0
     },
     "综合动态": {
       "positive": 0,
       "negative": 0,
-      "neutral": 4
+      "neutral": 3
     },
     "AI技术": {
       "positive": 4,
-      "negative": 7,
-      "neutral": 9
+      "negative": 6,
+      "neutral": 10
+    },
+    "元宇宙": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 2
     },
     "游戏业务": {
       "positive": 0,
       "negative": 0,
       "neutral": 1
     },
-    "元宇宙": {
-      "positive": 0,
+    "社交平台": {
+      "positive": 1,
       "negative": 0,
-      "neutral": 1
+      "neutral": 0
     }
   }
 }
