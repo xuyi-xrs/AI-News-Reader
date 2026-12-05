@@ -6,7 +6,7 @@
     "overall_rating": "中性观望",
     "risk_level": "中高风险",
     "recommendation": "建议观望",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻8条，消极新闻6条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻10条，消极新闻8条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
     "key_opportunities": [
       "估值处于相对合理区间",
       "长期基本面仍然稳固"
@@ -33,59 +33,59 @@
     {
       "type": "positive",
       "category": "云服务",
+      "title": "Tencent Cloud Enterprise Releases Practical Guide to Building Sovereign AI Cloud"
+    },
+    {
+      "type": "positive",
+      "category": "云服务",
       "title": "Tencent Cloud Enterprise and Omdia Jointly Release White Paper on Telco Cloud an"
     },
     {
       "type": "positive",
       "category": "AI技术",
-      "title": "Tencent, Alibaba and ByteDance reportedly shift AI chip budgets to domestic supp"
+      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South C"
+    },
+    {
+      "type": "positive",
+      "category": "云服务",
+      "title": "Tencent says new US chip curbs won't hurt cloud revenue, may slow model training"
+    },
+    {
+      "type": "negative",
+      "category": "AI技术",
+      "title": "Tencent’s Sales Miss Estimates in Setback for Founder’s AI Push - Bloomberg.com"
+    },
+    {
+      "type": "negative",
+      "category": "AI技术",
+      "title": "Business leaders warn AI boom could be leaving Black Americans behind"
     },
     {
       "type": "negative",
       "category": "AI技术",
       "title": "How cryptography guards what matters most: Visualization"
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack"
-    },
-    {
-      "type": "negative",
-      "category": "云服务",
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakn"
-    },
-    {
-      "type": "positive",
-      "category": "云服务",
-      "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures"
     }
   ],
-  "positive_count": 8,
-  "negative_count": 6,
-  "neutral_count": 16,
+  "positive_count": 10,
+  "negative_count": 8,
+  "neutral_count": 12,
   "analyzed_news_count": 49,
-  "analyzed_at": "2026-12-04T18:58:26.778171",
+  "analyzed_at": "2026-12-05T01:06:21.903450",
   "categories_distribution": {
-    "AI技术": 29,
+    "AI技术": 31,
     "股市表现": 2,
-    "云服务": 3,
-    "综合动态": 5,
-    "元宇宙": 5,
+    "云服务": 5,
+    "综合动态": 3,
+    "元宇宙": 4,
     "游戏业务": 2,
-    "社交平台": 2,
+    "社交平台": 1,
     "政策监管": 1
   },
   "category_sentiment": {
     "AI技术": {
       "positive": 6,
-      "negative": 5,
-      "neutral": 7
+      "negative": 7,
+      "neutral": 6
     },
     "股市表现": {
       "positive": 0,
@@ -93,14 +93,14 @@
       "neutral": 1
     },
     "云服务": {
-      "positive": 2,
+      "positive": 4,
       "negative": 1,
       "neutral": 0
     },
     "综合动态": {
       "positive": 0,
       "negative": 0,
-      "neutral": 5
+      "neutral": 3
     },
     "元宇宙": {
       "positive": 0,
@@ -108,11 +108,6 @@
       "neutral": 1
     },
     "游戏业务": {
-      "positive": 0,
-      "negative": 0,
-      "neutral": 1
-    },
-    "社交平台": {
       "positive": 0,
       "negative": 0,
       "neutral": 1
