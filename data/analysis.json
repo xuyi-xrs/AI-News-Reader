@@ -1,27 +1,28 @@
 {
-  "temperature_score": 43.33,
-  "sentiment": "谨慎",
-  "sentiment_emoji": "😟",
-  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比10/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
+  "temperature_score": 50.0,
+  "sentiment": "中性",
+  "sentiment_emoji": "😐",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极7条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 股市动态: US pilot rescued after F-16 fighter jet downed near Iran...",
-    "✗ 股市动态: Stock Market Today, Dec. 4: UiPath Falls After Fourth-Quarte...",
-    "✗ 综合财经: Nvidia finds ‘material weaknesses’ in controls over financia...",
-    "✓ 股市动态: Stock Market Today, Dec. 4: Sandisk Rises Despite Goldman Sa...",
-    "✓ 综合财经: TSMC adds $100 billion to Arizona chipmaking buildout ahead ..."
+    "✗ 国际贸易: China has the world’s highest carbon emissions. It’s also th...",
+    "✓ 综合财经: The rise of the populist right is not a mystery...",
+    "✓ 货币政策: S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hik...",
+    "✓ 综合财经: Nvidia filing delay raises new questions for chip group...",
+    "✗ 股市动态: US pilot rescued after F-16 fighter jet downed near Iran..."
   ],
-  "positive_count": 6,
-  "negative_count": 10,
-  "neutral_count": 14,
+  "positive_count": 7,
+  "negative_count": 7,
+  "neutral_count": 16,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-05T00:53:08.230108",
+  "analyzed_at": "2026-12-05T06:51:05.836890",
   "categories_distribution": {
+    "国际贸易": 2,
+    "综合财经": 21,
     "股市动态": 16,
-    "综合财经": 20,
-    "货币政策": 2,
+    "货币政策": 3,
     "大宗商品": 1,
-    "数字货币": 4,
-    "经济数据": 2
+    "数字货币": 1,
+    "经济数据": 1
   },
   "ai_provider": "fallback_rules"
 }
