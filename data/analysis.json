@@ -1,27 +1,25 @@
 {
-  "temperature_score": 53.33,
+  "temperature_score": 56.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极7条，消极3条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 外汇市场: Hormuz disruption has cost Qatar 'billions and billions of d...",
-    "✗ 综合财经: Jensen Huang’s drubbing in Washington has open-source AI dev...",
-    "✗ 股市动态: US pilot rescued after F-16 fighter jet downed near Iran...",
-    "✗ 国际贸易: China has the world’s highest carbon emissions. It’s also th...",
-    "✓ 综合财经: Nvidia filing delay raises new questions for chip group..."
+    "✓ 货币政策: Trump just signed a law to speed up energy projects. What it...",
+    "✓ 货币政策: S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hik...",
+    "✓ 数字货币: Bitcoin trades below $41,000, cut in half in one month from ...",
+    "✗ 股市动态: AI is changing the labor market — even if it’s not killing j...",
+    "✗ 综合财经: Jensen Huang’s drubbing in Washington has open-source AI dev..."
   ],
-  "positive_count": 8,
-  "negative_count": 6,
-  "neutral_count": 16,
+  "positive_count": 7,
+  "negative_count": 3,
+  "neutral_count": 20,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-05T12:45:08.381055",
+  "analyzed_at": "2026-12-05T18:35:56.723458",
   "categories_distribution": {
-    "外汇市场": 1,
-    "综合财经": 20,
-    "股市动态": 5,
-    "国际贸易": 1,
+    "货币政策": 4,
+    "综合财经": 25,
     "数字货币": 1,
-    "货币政策": 1,
+    "股市动态": 14,
     "经济数据": 1
   },
   "ai_provider": "fallback_rules"
