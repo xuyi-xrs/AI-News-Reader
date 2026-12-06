@@ -1,26 +1,25 @@
 {
-  "temperature_score": 55.0,
-  "sentiment": "中性",
-  "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "temperature_score": 48.33,
+  "sentiment": "谨慎",
+  "sentiment_emoji": "😟",
+  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比6/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
   "key_factors": [
-    "✓ 综合财经: Business secretary warns against laws to slow AI development...",
-    "✗ 股市动态: We're Witnessing the Stock Market Do Something for Only the ...",
-    "✓ 综合财经: A Wall Street flame-thrower learns the art of diplomacy ...",
-    "✗ 股市动态: The Stock Market Dropped Into Correction Territory. Investor...",
-    "✓ 股市动态: People who rode the stock rally to early retirement say soar..."
+    "✗ 综合财经: Man City leaders rebuked in full misconduct ruling...",
+    "✗ 股市动态: Senate Democratic leader Schumer to step down in 2028...",
+    "✓ 综合财经: StanChart suffers digital outage while upgrading security sy...",
+    "✗ 股市动态: AI is changing the labor market — even if it’s not killing j...",
+    "✓ 综合财经: Business secretary warns against laws to slow AI development..."
   ],
-  "positive_count": 8,
-  "negative_count": 5,
-  "neutral_count": 17,
+  "positive_count": 5,
+  "negative_count": 6,
+  "neutral_count": 19,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-06T12:43:21.164144",
+  "analyzed_at": "2026-12-06T18:32:17.574891",
   "categories_distribution": {
-    "股市动态": 17,
-    "综合财经": 21,
-    "数字货币": 2,
-    "经济数据": 1,
-    "货币政策": 4
+    "股市动态": 20,
+    "综合财经": 20,
+    "数字货币": 1,
+    "货币政策": 3
   },
   "ai_provider": "fallback_rules"
 }
