@@ -1,12 +1,12 @@
 {
-  "temperature_score": 50.0,
-  "sentiment": "中性",
-  "sentiment_emoji": "😐",
+  "temperature_score": 48.3,
+  "sentiment": "谨慎",
+  "sentiment_emoji": "😟",
   "investment_advice": {
     "overall_rating": "中性观望",
     "risk_level": "中高风险",
     "recommendation": "建议观望",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻7条，消极新闻7条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻7条，消极新闻8条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
     "key_opportunities": [
       "估值处于相对合理区间",
       "长期基本面仍然稳固"
@@ -27,6 +27,16 @@
   "key_factors": [
     {
       "type": "positive",
+      "category": "数字内容",
+      "title": "Tencent Music Entertainment Group (TME) Seasonal returns chart - Yahoo Finance A"
+    },
+    {
+      "type": "positive",
+      "category": "云服务",
+      "title": "Tencent Cloud Partners with Beyondsoft to Deliver End-to-End Cloud and AI Soluti"
+    },
+    {
+      "type": "positive",
       "category": "云服务",
       "title": "Tencent Cloud Partners with Beyondsoft to Deliver End-to-End Cloud and AI Soluti"
     },
@@ -34,11 +44,6 @@
       "type": "positive",
       "category": "AI技术",
       "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South C"
-    },
-    {
-      "type": "positive",
-      "category": "社交平台",
-      "title": "Chinese police contacted members of WeChat group after they discussed Melbourne "
     },
     {
       "type": "positive",
@@ -59,57 +64,58 @@
       "type": "negative",
       "category": "AI技术",
       "title": "Business leaders warn AI boom could be leaving Black Americans behind"
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "How cryptography guards what matters most: Visualization"
     }
   ],
   "positive_count": 7,
-  "negative_count": 7,
-  "neutral_count": 16,
+  "negative_count": 8,
+  "neutral_count": 15,
   "analyzed_news_count": 51,
-  "analyzed_at": "2026-12-05T18:45:09.213623",
+  "analyzed_at": "2026-12-06T00:54:12.500090",
   "categories_distribution": {
+    "数字内容": 1,
     "云服务": 4,
-    "综合动态": 3,
+    "综合动态": 2,
     "AI技术": 33,
+    "游戏业务": 4,
     "元宇宙": 5,
-    "游戏业务": 3,
-    "社交平台": 2,
-    "政策监管": 1
+    "金融科技": 1,
+    "社交平台": 1
   },
   "category_sentiment": {
+    "数字内容": {
+      "positive": 1,
+      "negative": 0,
+      "neutral": 0
+    },
     "云服务": {
-      "positive": 2,
-      "negative": 1,
+      "positive": 3,
+      "negative": 0,
       "neutral": 0
     },
     "综合动态": {
       "positive": 0,
       "negative": 0,
-      "neutral": 3
+      "neutral": 2
     },
     "AI技术": {
-      "positive": 4,
-      "negative": 6,
+      "positive": 3,
+      "negative": 7,
       "neutral": 10
+    },
+    "游戏业务": {
+      "positive": 0,
+      "negative": 1,
+      "neutral": 1
     },
     "元宇宙": {
       "positive": 0,
       "negative": 0,
-      "neutral": 2
+      "neutral": 1
     },
-    "游戏业务": {
+    "金融科技": {
       "positive": 0,
       "negative": 0,
       "neutral": 1
-    },
-    "社交平台": {
-      "positive": 1,
-      "negative": 0,
-      "neutral": 0
     }
   }
 }
