@@ -1,25 +1,25 @@
 {
-  "temperature_score": 56.67,
-  "sentiment": "中性",
-  "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极7条，消极3条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "temperature_score": 48.33,
+  "sentiment": "谨慎",
+  "sentiment_emoji": "😟",
+  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比7/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
   "key_factors": [
-    "✓ 货币政策: Trump just signed a law to speed up energy projects. What it...",
+    "✓ 综合财经: Former Army Maj. Nidal Hasan executed by firing squad at For...",
+    "✗ 综合财经: Apollo settles lawsuit over alleged sweetheart tax deal for ...",
     "✓ 货币政策: S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hik...",
-    "✓ 数字货币: Bitcoin trades below $41,000, cut in half in one month from ...",
-    "✗ 股市动态: AI is changing the labor market — even if it’s not killing j...",
-    "✗ 综合财经: Jensen Huang’s drubbing in Washington has open-source AI dev..."
+    "✗ 数字货币: OpenAI and Anthropic accelerate plans to overhaul encryption...",
+    "✗ 股市动态: Stock Market Turbulence: Here Are the 2 Portfolio Moves I Ma..."
   ],
-  "positive_count": 7,
-  "negative_count": 3,
-  "neutral_count": 20,
+  "positive_count": 6,
+  "negative_count": 7,
+  "neutral_count": 17,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-05T18:35:56.723458",
+  "analyzed_at": "2026-12-06T00:38:01.617902",
   "categories_distribution": {
+    "综合财经": 21,
     "货币政策": 4,
-    "综合财经": 25,
-    "数字货币": 1,
-    "股市动态": 14,
+    "数字货币": 2,
+    "股市动态": 15,
     "经济数据": 1
   },
   "ai_provider": "fallback_rules"
