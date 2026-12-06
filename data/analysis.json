@@ -1,27 +1,26 @@
 {
-  "temperature_score": 50.0,
+  "temperature_score": 55.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: From drugmakers to IVF clinics, cyberattacks put sensitive p...",
-    "✓ 外汇市场: Le Pen to meet Meloni in surprise rapprochement...",
-    "✓ 外汇市场: How the US dollar’s ‘yield supremacy’ shook off the bears...",
-    "✓ 综合财经: Mathematicians must emerge from the stages of AI grief...",
-    "✗ 股市动态: History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also..."
+    "✓ 综合财经: Business secretary warns against laws to slow AI development...",
+    "✗ 股市动态: We're Witnessing the Stock Market Do Something for Only the ...",
+    "✓ 综合财经: A Wall Street flame-thrower learns the art of diplomacy ...",
+    "✗ 股市动态: The Stock Market Dropped Into Correction Territory. Investor...",
+    "✓ 股市动态: People who rode the stock rally to early retirement say soar..."
   ],
   "positive_count": 8,
-  "negative_count": 8,
-  "neutral_count": 14,
+  "negative_count": 5,
+  "neutral_count": 17,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-06T06:50:40.799583",
+  "analyzed_at": "2026-12-06T12:43:21.164144",
   "categories_distribution": {
+    "股市动态": 17,
     "综合财经": 21,
-    "股市动态": 15,
-    "外汇市场": 2,
-    "货币政策": 4,
     "数字货币": 2,
-    "经济数据": 1
+    "经济数据": 1,
+    "货币政策": 4
   },
   "ai_provider": "fallback_rules"
 }
