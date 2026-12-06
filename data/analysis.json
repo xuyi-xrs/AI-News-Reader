@@ -1,25 +1,26 @@
 {
-  "temperature_score": 48.33,
-  "sentiment": "谨慎",
-  "sentiment_emoji": "😟",
-  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比7/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
+  "temperature_score": 50.0,
+  "sentiment": "中性",
+  "sentiment_emoji": "😐",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Former Army Maj. Nidal Hasan executed by firing squad at For...",
-    "✗ 综合财经: Apollo settles lawsuit over alleged sweetheart tax deal for ...",
-    "✓ 货币政策: S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hik...",
-    "✗ 数字货币: OpenAI and Anthropic accelerate plans to overhaul encryption...",
-    "✗ 股市动态: Stock Market Turbulence: Here Are the 2 Portfolio Moves I Ma..."
+    "✓ 综合财经: From drugmakers to IVF clinics, cyberattacks put sensitive p...",
+    "✓ 外汇市场: Le Pen to meet Meloni in surprise rapprochement...",
+    "✓ 外汇市场: How the US dollar’s ‘yield supremacy’ shook off the bears...",
+    "✓ 综合财经: Mathematicians must emerge from the stages of AI grief...",
+    "✗ 股市动态: History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also..."
   ],
-  "positive_count": 6,
-  "negative_count": 7,
-  "neutral_count": 17,
+  "positive_count": 8,
+  "negative_count": 8,
+  "neutral_count": 14,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-06T00:38:01.617902",
+  "analyzed_at": "2026-12-06T06:50:40.799583",
   "categories_distribution": {
     "综合财经": 21,
+    "股市动态": 15,
+    "外汇市场": 2,
     "货币政策": 4,
     "数字货币": 2,
-    "股市动态": 15,
     "经济数据": 1
   },
   "ai_provider": "fallback_rules"

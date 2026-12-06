@@ -1,9 +1,153 @@
 {
-  "updated_at": "2026-12-06T00:38:01.618196",
-  "total_count": 43,
+  "updated_at": "2026-12-06T06:50:40.799692",
+  "total_count": 45,
   "news": [
     {
-      "id": -3836725138112798682,
+      "id": -9187689213772561863,
+      "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+      "description": "A growing list of healthcare cyber breaches this year shows how often sensitive patient records can end up in hackers’ hands, even when operations keep running.",
+      "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+      "source": "CNBC",
+      "published_at": "2026-12-06T06:00:01",
+      "category": "综合财经",
+      "country": "USA",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
+      "fetched_at": "2026-12-06T06:50:37.482726"
+    },
+    {
+      "id": -5995885861361374700,
+      "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+      "description": "The increasing use of technologies like AI, drones and digital twins is changing the engineering profession.",
+      "url": "https://www.cnbc.com/2026/12/06/ai-engineering-jobs-career-work.html",
+      "source": "CNBC",
+      "published_at": "2026-12-06T06:00:01",
+      "category": "综合财经",
+      "country": "USA",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
+      "fetched_at": "2026-12-06T06:50:37.482812"
+    },
+    {
+      "id": -5205849050077144422,
+      "title": "Could Buffett have thrived in a post-American world?",
+      "description": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
+      "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "2026-12-06T05:01:47",
+      "category": "综合财经",
+      "country": "UK",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
+      "fetched_at": "2026-12-06T06:50:38.729281"
+    },
+    {
+      "id": 7215956394672600963,
+      "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+      "description": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
+      "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "2026-12-06T05:00:15",
+      "category": "综合财经",
+      "country": "UK",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
+      "fetched_at": "2026-12-06T06:50:38.729197"
+    },
+    {
+      "id": -4382379444388059563,
+      "title": "Wall Street prepares to pull an all-nighter on stock trading",
+      "description": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "2026-12-06T05:00:15",
+      "category": "股市动态",
+      "country": "UK",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
+      "fetched_at": "2026-12-06T06:50:38.729521"
+    },
+    {
+      "id": -5787116072355292523,
+      "title": "Le Pen to meet Meloni in surprise rapprochement",
+      "description": "Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe",
+      "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "2026-12-06T05:00:15",
+      "category": "外汇市场",
+      "country": "UK",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
+      "fetched_at": "2026-12-06T06:50:38.729677"
+    },
+    {
+      "id": -7999779603241341198,
+      "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+      "description": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge",
+      "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "2026-12-06T05:00:07",
+      "category": "外汇市场",
+      "country": "UK",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
+      "fetched_at": "2026-12-06T06:50:38.729599"
+    },
+    {
+      "id": -2599275895147664165,
+      "title": "Mathematicians must emerge from the stages of AI grief",
+      "description": "As we move to a world where the tech is first with the proofs, we must remember that moments of disruption are when you should enter a field",
+      "url": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+      "source": "Financial Times",
+      "published_at": "2026-12-06T05:00:06",
+      "category": "综合财经",
+      "country": "UK",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:38.729363"
+    },
+    {
+      "id": 8673100237909359670,
+      "title": "Chipmakers seek to reduce dependence on Nvidia",
+      "description": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+      "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "source": "Financial Times",
+      "published_at": "2026-12-06T05:00:06",
+      "category": "综合财经",
+      "country": "UK",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
+      "fetched_at": "2026-12-06T06:50:38.729446"
+    },
+    {
+      "id": 3334273624640273664,
+      "title": "Reunite with North Korea? The ministry with an impossible job",
+      "description": "As ties with its historic foe remain frozen, Seoul is being forced to confront the idea of a permanently divided peninsula",
+      "url": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
+      "source": "Financial Times",
+      "published_at": "2026-12-06T03:53:24",
+      "category": "综合财经",
+      "country": "UK",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:38.729755"
+    },
+    {
+      "id": 2161817714737202822,
+      "title": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus - Investor's Business Daily",
+      "description": "Futures: Bitcoin, Nvidia, Fed Hike, 23-Hour Trading In Focus  Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+      "source": "Google News",
+      "published_at": "2026-12-06T03:47:00",
+      "category": "货币政策",
+      "country": "Global",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:32.130591"
+    },
+    {
+      "id": 2051434906566215796,
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad. - The Motley Fool",
+      "description": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.  The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaC1NTGFMd1RyYkhGbVlKTmZHeUJEaFA3QnhyZGstT0xjZjlCTTRJUTBNS2VYZDVHTkxyamdPQTQwbFgyNXhLSS1XclJZUE5xcG1iTUM3SXA4XzJuYmhIYmFlZXVGaTFac0RQSW5qOW5adEZubzQ5blV1MHRrRGsxRm1RYmVnS3pYNU5Bekk5YnFzLUJOVjExMWJBUzRCUkNSTk5sYWZ0bldndkdRQkJqaVlNcXFxYkswSGp4Z3hzU05wUGVRRl9XMkttN0k5dll4WkhsSmdub1JfaFRTU3B2VjhZY1JIMzllRzBYUHVmZVEyTGJ6T01qVl9oY09Rd2x0RjdyNG1MV2hIejRmcGJ0OTdQTjBqR2M?oc=5",
+      "source": "Google News",
+      "published_at": "2026-12-06T00:30:00",
+      "category": "股市动态",
+      "country": "Global",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
+      "fetched_at": "2026-12-06T06:50:32.132840"
+    },
+    {
+      "id": 7489268660896520727,
       "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
       "description": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
       "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
@@ -11,47 +155,11 @@
       "published_at": "2026-12-05T21:33:46",
       "category": "综合财经",
       "country": "USA",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
-      "fetched_at": "2026-12-06T00:37:58.065057"
-    },
-    {
-      "id": 7785327664087450113,
-      "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
-      "description": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
-      "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "published_at": "2026-12-05T21:31:08",
-      "category": "综合财经",
-      "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:59.414602"
-    },
-    {
-      "id": -8434232986806439737,
-      "title": "US military executes Fort Hood murderer by firing squad",
-      "description": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
-      "url": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "published_at": "2026-12-05T21:07:45",
-      "category": "综合财经",
-      "country": "UK",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:59.414704"
+      "fetched_at": "2026-12-06T06:50:37.482990"
     },
     {
-      "id": 3454961421318997046,
-      "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike - Investor's Business Daily",
-      "description": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike  Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
-      "source": "Google News",
-      "published_at": "2026-12-05T20:31:00",
-      "category": "货币政策",
-      "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:52.649393"
-    },
-    {
-      "id": -6095325463638239863,
+      "id": -5527518383747491459,
       "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
       "description": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
       "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
@@ -59,11 +167,11 @@
       "published_at": "2026-12-05T19:33:59",
       "category": "数字货币",
       "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
-      "fetched_at": "2026-12-06T00:37:59.414293"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
+      "fetched_at": "2026-12-06T06:50:38.729001"
     },
     {
-      "id": 7595644380881633691,
+      "id": 7836468231598282420,
       "title": "Stock Market Turbulence: Here Are the 2 Portfolio Moves I Make Every Time the Market Falls - The Motley Fool",
       "description": "Stock Market Turbulence: Here Are the 2 Portfolio Moves I Make Every Time the Market Falls  The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYzk1ckNBclBzQjU5T0pWcXZpYkE0UFMtOEhqY3REZ2dKOEpSdjRWQ09WQVVmS256ZlVLWUNNRVV1cmhiby15c3FyWHJyd1BMbE1idEVjMHhVemhCUjE0c3pDSU9ESkRmc3RwX1ZBOTVTRW9VTW55bUFZT3RicklFc1pYMXJVdVFlbHl4LW9tMFdCUXV2YWtKVjV6OHQ3OGljcmdCdlpXa2tiZDBUaV9EYUxfRmhtbFNpR2JDdjNJX3l4NlFDZTFHV3BtLXg?oc=5",
@@ -71,11 +179,11 @@
       "published_at": "2026-12-05T19:17:02",
       "category": "股市动态",
       "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:52.649508"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
+      "fetched_at": "2026-12-06T06:50:32.131973"
     },
     {
-      "id": 3001907274919910967,
+      "id": -73528950655735190,
       "title": "If the Stock Market Crashes, I'm Sticking With This Simple Investing Strategy. - Nasdaq",
       "description": "If the Stock Market Crashes, I'm Sticking With This Simple Investing Strategy.  Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORzgwYmJUUjVNUU4xaTFFZGxLZXVFZXhkWUM4bUpfNUVVYnozZWxBMElMWWlOaDZ3Z3ZIUG9POG5LcS1SNzFzaGZVUHU1cWU2R1c5dkhoYS14UHBPZzRpMnlSSkU5Qi13cGdoVkwybnZVUk5rdF8wTDhSVjJSSnQ1bDFMYzAtYTJLc0RNVzZjQVY3SnJLUC1IWA?oc=5",
@@ -83,11 +191,11 @@
       "published_at": "2026-12-05T19:05:00",
       "category": "股市动态",
       "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:52.648996"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:32.130884"
     },
     {
-      "id": 5551165199129636261,
+      "id": -7955903445273920458,
       "title": "If the Stock Market Crashes, I'm Sticking With This Simple Investing Strategy. - The Motley Fool",
       "description": "If the Stock Market Crashes, I'm Sticking With This Simple Investing Strategy.  The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONjJZcDNtTG9LemdfZVJYZFJha1dMREtBeFQxcy0zcWZJSEVWYXVFdmZfUmd0TmJtUlRZX1RkemxFWUpOTGlXaXQ5eUhGcjQ5YXJVTjQ3VzZEdlc4Q3M2LWtIRkMxdjJjRWkyM1lBMmRqWGtRbDlQQUZJMnZBTmRYTHhFc1BLSEw5V2t0RmZCV0R1a1drWEZBRzVLYU5LdDJfNUFsN0doa3EzNWJQUnVZUFc1RmJ0NzlPakE?oc=5",
@@ -95,11 +203,11 @@
       "published_at": "2026-12-05T18:45:02",
       "category": "股市动态",
       "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:52.650079"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
+      "fetched_at": "2026-12-06T06:50:32.131609"
     },
     {
-      "id": 6870121294722376589,
+      "id": -632602508821043087,
       "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
       "description": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
       "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
@@ -108,34 +216,10 @@
       "category": "货币政策",
       "country": "USA",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
-      "fetched_at": "2026-12-06T00:37:58.064999"
+      "fetched_at": "2026-12-06T06:50:37.482905"
     },
     {
-      "id": 7462657191541730405,
-      "title": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market - The Motley Fool",
-      "description": "Fidelity Research Shows: 3 Reasons Why 2027 Could Be a Good Year for the Stock Market  The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdi1kNG5HZTBZbzQ0RWNKak03QmozSU9WTVpZck1fN3E4SWdGejQtbEdvS1NBYUpaczFBTUw5SGk3UHdUVTBacU5KY3k1V0hBbEtqTjY4dlctRGhkRGxMV280c3BCYUo3X2JGSGlMT3U2YzF3VE9MenJUcTZTUzViOE1DNHh2d0wyU3RnY2NacXZ0VWJwc1lBd1BfVlVTUVFQOGJuR0pKMTBBNDNSWTZWQi1uRVFDRlNMaU11OFVwWTdjZU13SkE?oc=5",
-      "source": "Google News",
-      "published_at": "2026-12-05T16:45:02",
-      "category": "股市动态",
-      "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
-      "fetched_at": "2026-12-06T00:37:52.650180"
-    },
-    {
-      "id": 4840975289456584218,
-      "title": "Eric Trump joins New York hedge fund targeting ‘special situations’ ",
-      "description": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
-      "url": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "published_at": "2026-12-05T15:37:42",
-      "category": "综合财经",
-      "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:59.414655"
-    },
-    {
-      "id": -5292106301890730094,
+      "id": 1997495181216656512,
       "title": "Bitcoin trades below $41,000, cut in half in one month from AI encryption fears",
       "description": "Bitcoin appears to be facing an existential crisis from the threat of artificial intelligence cracking its encryption and it's not letting up over the weekend.",
       "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
@@ -143,23 +227,11 @@
       "published_at": "2026-12-05T15:23:35",
       "category": "数字货币",
       "country": "USA",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:58.064863"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:37.482540"
     },
     {
-      "id": -8775783241174679348,
-      "title": "Stock Market Week Ahead: Two Key Challenges For Early December - Investor's Business Daily",
-      "description": "Stock Market Week Ahead: Two Key Challenges For Early December  Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeUhpTWx2V1F5YXFxMFQ3TVVaeGxuRF9abElwbG1hM1RHTXFvaWVlT2ZRaHF3Rm5xY25ZeVNjR040clQtZk9vV2tUSjA3ZDdCOWZ5c0tTUTMwcjNrSEpETVhUa19ZWUp0RXBNMmt5M0FBRFB2eUxBSEdadlc2YW5PTHlETG1fSWJOamt2WXl3NmlXYUNqaGtoQWpvWWlhd0J3Z21NZGtPZndibGczVXZPVHZzR0JVUmtoeDdB?oc=5",
-      "source": "Google News",
-      "published_at": "2026-12-05T15:07:00",
-      "category": "股市动态",
-      "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:52.649966"
-    },
-    {
-      "id": 5879594753168652687,
+      "id": 7282475124816365831,
       "title": "Trump names Michael Waltz as White House press secretary",
       "description": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
       "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
@@ -168,10 +240,10 @@
       "category": "综合财经",
       "country": "USA",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:58.065173"
+      "fetched_at": "2026-12-06T06:50:37.483153"
     },
     {
-      "id": 5878632180473277037,
+      "id": -4081482025907596664,
       "title": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
       "description": "The State Department is opening a passport agency in Kansas City on Dec. 14, the first of six new ones planned through 2028.",
       "url": "https://www.cnbc.com/2026/12/05/state-department-new-passport-agencies.html",
@@ -179,35 +251,11 @@
       "published_at": "2026-12-05T13:35:01",
       "category": "综合财经",
       "country": "USA",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
-      "fetched_at": "2026-12-06T00:37:58.065343"
-    },
-    {
-      "id": 814175725241944294,
-      "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
-      "description": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
-      "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
-      "source": "CNBC",
-      "published_at": "2026-12-05T13:06:29",
-      "category": "综合财经",
-      "country": "USA",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
-      "fetched_at": "2026-12-06T00:37:58.065396"
+      "fetched_at": "2026-12-06T06:50:37.483320"
     },
     {
-      "id": -3338346275739585495,
-      "title": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-      "description": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-      "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "published_at": "2026-12-05T12:00:09",
-      "category": "综合财经",
-      "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:59.414372"
-    },
-    {
-      "id": -1833360360031052724,
+      "id": 8394299354252831269,
       "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
       "description": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
       "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
@@ -215,11 +263,11 @@
       "published_at": "2026-12-05T12:00:01",
       "category": "综合财经",
       "country": "USA",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:58.064787"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:37.482437"
     },
     {
-      "id": 3664914842736480434,
+      "id": -2537500397961484090,
       "title": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
       "description": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
       "url": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
@@ -228,34 +276,10 @@
       "category": "综合财经",
       "country": "UK",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:59.414535"
+      "fetched_at": "2026-12-06T06:50:38.729106"
     },
     {
-      "id": -8520374802038015607,
-      "title": "An Unlikely Catalyst Threatens to Upend President Donald Trump's Economy and the AI-Driven Bull Market - The Motley Fool",
-      "description": "An Unlikely Catalyst Threatens to Upend President Donald Trump's Economy and the AI-Driven Bull Market  The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm1jLTRVLU9uLVMxaExSNV9zYXg2d1VESlVvVEV6dl9OaHM1cmRJVTRLYVM4aV9McF92eGkwLVRmWHpVMUJhSlNMU1RVS000VlZfalVCejJpYXFUU2VjQkhnQlQ3emRmeEN6Rno0ZFlvNjdDOVpyZUNBa1dWSkxFRHJpV3gzaElNSy1yaDFob004N0o0SVNSem45R3pHVmlvcnhLb0dRWUt3RThJNkxaLXIzXzk0eGZPM3JMQnU5elRKNDR3ajVidg?oc=5",
-      "source": "Google News",
-      "published_at": "2026-12-05T09:06:02",
-      "category": "股市动态",
-      "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
-      "fetched_at": "2026-12-06T00:37:52.650732"
-    },
-    {
-      "id": -2968776535485103333,
-      "title": "23-hour stock trading starts Dec. 6. What changes for investors? - Yahoo Finance",
-      "description": "23-hour stock trading starts Dec. 6. What changes for investors?  Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSS16SzlrVlBKWUZyS041M2lfc1NrZzFwdmVwbEJrWHBFMlY4MzVmWGNNTUFxcFBpcjRVQ3lrYVdubjRkY09ISEZiZ3hYYjRqZDNmb1hMMUp6WDg4dzJ4Nmx6S0dPRG5iRW10bktTaHNRY05oNDNFdDEzOXN1RUpGOThZWGZwN1RWU21pcUV5WV9RZllZbGlOQ1JXUTNyMk5hZjY2RnpZNFpGeW1SQm5oWnJUVTFWaDZtb0htZDF2dFVoVUdCN0xWc2p4VGZ0Nkk?oc=5",
-      "source": "Google News",
-      "published_at": "2026-12-05T06:25:00",
-      "category": "股市动态",
-      "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
-      "fetched_at": "2026-12-06T00:37:52.650383"
-    },
-    {
-      "id": 5788789500660542607,
+      "id": -7924356660526125716,
       "title": "23-hour-per-day stock trading starts tomorrow - Morning Brew",
       "description": "23-hour-per-day stock trading starts tomorrow  Morning Brew",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeldmamxpcUhySWFRS1NEaWh5WWRlQ2p3QjFEZmE3NjU4OWF5eTBQamxPS2IyUGI5MTNGMzlVMmV6cGl5cjcxMWxUd0Y3bEFHaXB5RFRHaGFEc1hTbEltVmh6UWJaZ1hoMmtFLTNBOGtKZTFPQ3EyTlgweXBhRHF3ZUk1REdUOXdF?oc=5",
@@ -263,35 +287,11 @@
       "published_at": "2026-12-05T06:01:00",
       "category": "股市动态",
       "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
-      "fetched_at": "2026-12-06T00:37:52.649261"
-    },
-    {
-      "id": 2419175316749037097,
-      "title": "Suffer more to savour more",
-      "description": "The case for winter and other hardships",
-      "url": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
-      "source": "Financial Times",
-      "published_at": "2026-12-05T05:00:57",
-      "category": "综合财经",
-      "country": "UK",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:59.414480"
+      "fetched_at": "2026-12-06T06:50:32.131076"
     },
     {
-      "id": 6020502893151353735,
-      "title": "Warren Buffett and the triumph of the casino",
-      "description": "Value still matters in an era of frothy technology stocks and social media hype",
-      "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-      "source": "Financial Times",
-      "published_at": "2026-12-05T05:00:56",
-      "category": "股市动态",
-      "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:59.414427"
-    },
-    {
-      "id": -4899596242692528064,
+      "id": -7381039208496995753,
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "description": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
@@ -299,11 +299,11 @@
       "published_at": "2026-12-05T02:34:15",
       "category": "综合财经",
       "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
-      "fetched_at": "2026-12-06T00:37:56.944235"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
+      "fetched_at": "2026-12-06T06:50:36.353442"
     },
     {
-      "id": -3585415054021030765,
+      "id": 4839321152531581890,
       "title": "The biggest revelations of Jensen Huang's week in Washington",
       "description": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
@@ -312,10 +312,10 @@
       "category": "综合财经",
       "country": "UK",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:56.944719"
+      "fetched_at": "2026-12-06T06:50:36.354073"
     },
     {
-      "id": 4264193123349622418,
+      "id": -7172898530032335373,
       "title": "The Path: A mother's fight to treat Angelman Syndrome",
       "description": "Allyson Berent joins Becky Quick on The Path to discuss her push to expand access to an experimental treatment for Angelman that helped her daughter.",
       "url": "https://www.cnbc.com/2026/12/04/the-path-a-mothers-fight-to-treat-angelman-syndrome.html",
@@ -324,22 +324,10 @@
       "category": "综合财经",
       "country": "USA",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
-      "fetched_at": "2026-12-06T00:37:58.065114"
+      "fetched_at": "2026-12-06T06:50:37.483072"
     },
     {
-      "id": 461318250181094814,
-      "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-      "description": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC.",
-      "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-      "source": "CNBC",
-      "published_at": "2026-12-05T00:09:30",
-      "category": "综合财经",
-      "country": "USA",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:58.065288"
-    },
-    {
-      "id": -3061172375600185583,
+      "id": 2958709875957346115,
       "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
       "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
       "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
@@ -347,11 +335,11 @@
       "published_at": "2026-12-04T22:49:18",
       "category": "综合财经",
       "country": "USA",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:58.065229"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:37.483235"
     },
     {
-      "id": -8278013532115472302,
+      "id": -108010468966179001,
       "title": "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily",
       "description": "Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live)  Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1JVRVB2MEtlV1hCblhmWHpkQ2tpRHdHZE5uaEVfdUZwakduaU92NmFfWTItQ1FSXzJ4NmhtZFMtWDlJT0ZLampvVUZtbXpESkI5YmVCSW01cGZsYUtNVkJPR0xXTTRpaFBSOGpHb3NQeUcyWFd2Tlp6Zll1SUtaVk9zQXFRSl9XcVJfX0NMZ0xkNFFzSE9BSVBxbTA1R3VjT3Q1NVpQcklLcE5GMGJWSnZJV2V1UEc2?oc=5",
@@ -360,10 +348,10 @@
       "category": "综合财经",
       "country": "Global",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:52.650283"
+      "fetched_at": "2026-12-06T06:50:32.131782"
     },
     {
-      "id": -8061615541853844713,
+      "id": 3151052904392237170,
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "description": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
@@ -371,11 +359,11 @@
       "published_at": "2026-12-04T21:14:42",
       "category": "股市动态",
       "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:56.944147"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:36.353340"
     },
     {
-      "id": 5964488185424714668,
+      "id": 3959423512290598765,
       "title": "Chancellor confirms £1.2bn miners' pension cash move",
       "description": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
       "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
@@ -383,11 +371,11 @@
       "published_at": "2026-12-04T20:51:29",
       "category": "综合财经",
       "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
-      "fetched_at": "2026-12-06T00:37:56.944597"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
+      "fetched_at": "2026-12-06T06:50:36.353918"
     },
     {
-      "id": 2673012523990154981,
+      "id": 6300399507851366576,
       "title": "State pension and child maintenance sites back online after cyber-attack",
       "description": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
       "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
@@ -396,10 +384,10 @@
       "category": "综合财经",
       "country": "UK",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:56.944510"
+      "fetched_at": "2026-12-06T06:50:36.353822"
     },
     {
-      "id": -5893657052755295049,
+      "id": 1850553291952713121,
       "title": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns - The Guardian",
       "description": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns  The Guardian",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
@@ -407,11 +395,11 @@
       "published_at": "2026-12-04T19:14:00",
       "category": "股市动态",
       "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:52.649647"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
+      "fetched_at": "2026-12-06T06:50:32.131267"
     },
     {
-      "id": 8698973740749640774,
+      "id": 1482968610739310297,
       "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
       "description": "Economists had expected the economy to add 90,000 in the month.",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
@@ -419,11 +407,11 @@
       "published_at": "2026-12-04T14:59:42",
       "category": "货币政策",
       "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
-      "fetched_at": "2026-12-06T00:37:56.944294"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:36.353518"
     },
     {
-      "id": -377527882107945024,
+      "id": 1902602012836816554,
       "title": "Wall Street to launch all-night share trading",
       "description": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
       "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
@@ -432,10 +420,10 @@
       "category": "股市动态",
       "country": "UK",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
-      "fetched_at": "2026-12-06T00:37:56.944353"
+      "fetched_at": "2026-12-06T06:50:36.353593"
     },
     {
-      "id": 5156743878889419512,
+      "id": -8987364817115964469,
       "title": "OECD upgrades UK growth outlook but  says inflation risks remain",
       "description": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
       "url": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
@@ -443,11 +431,23 @@
       "published_at": "2026-12-04T12:17:21",
       "category": "经济数据",
       "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
-      "fetched_at": "2026-12-06T00:37:56.944402"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
+      "fetched_at": "2026-12-06T06:50:36.353667"
     },
     {
-      "id": 6808858575016898425,
+      "id": 3121680995404528183,
+      "title": "Blockbuster IPOs Threaten to Flood the Market With Stock - WSJ",
+      "description": "Blockbuster IPOs Threaten to Flood the Market With Stock  WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOUZoZXYwcUtUTXJXaUxxM3FTRnNuMDVPYnVkSVNYUDJfNlBNSXR1eUZTZndwcERqTFpJS1ZkZWhfQzdieHdsZERPMzhPbWU3Q1Vud2pGcnBtY1hBRmdoejVPOG9TajNNTXVVR2dmS3dfdVgyUlA5T1BKaTRNYUstSl9ueldKZnBQSU9uNldvOTR6V1k2SHdoblgxcFpOMHJnZ3c?oc=5",
+      "source": "Google News",
+      "published_at": "2026-12-04T10:30:00",
+      "category": "股市动态",
+      "country": "Global",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
+      "fetched_at": "2026-12-06T06:50:32.132662"
+    },
+    {
+      "id": 83921275911654478,
       "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
       "description": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound  Reuters",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
@@ -455,11 +455,11 @@
       "published_at": "2026-12-04T10:02:00",
       "category": "货币政策",
       "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:52.649756"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:32.131441"
     },
     {
-      "id": -8118667387937024607,
+      "id": 37556594696963675,
       "title": "Why people see totally different social media comments",
       "description": "Why do Facebook and Instagram show different comments to different people and does it matter?",
       "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
@@ -467,11 +467,11 @@
       "published_at": "2026-12-04T00:14:54",
       "category": "综合财经",
       "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
-      "fetched_at": "2026-12-06T00:37:56.944455"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
+      "fetched_at": "2026-12-06T06:50:36.353744"
     },
     {
-      "id": -5219886939040877239,
+      "id": 480433577136520058,
       "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
       "description": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
       "url": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
@@ -479,11 +479,23 @@
       "published_at": "2026-12-04T00:09:49",
       "category": "综合财经",
       "country": "UK",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/c114dc3c-72a6-44d4-93a8-b97d0608ad58/image_1761210122_4_1.png",
-      "fetched_at": "2026-12-06T00:37:56.944665"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:36.353997"
     },
     {
-      "id": 3066792488556547094,
+      "id": 5396732392208585058,
+      "title": "Wall Street Is Preparing for a Stock Market That Never Sleeps - Yahoo Finance",
+      "description": "Wall Street Is Preparing for a Stock Market That Never Sleeps  Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMldsb3Mxck4zWDIxZnNlZWdERHZHdnlqbV9ZaEZEVTdhVzdKejFtTDFHWW9LVUlOVmFwYTBFTlZGYm1iUVNxZ1lGTnBQMVB2QVJ4LTdCMDN0eHRzOE9nTklOVzFQaW1UUXNXRUVFUUVJaGhJa2Z3czZqSDRlQUxfR2NQVW9zQ0dpZ2dQSW50Znl6VHVhZ3M2UmJFM2dfa2Zh?oc=5",
+      "source": "Google News",
+      "published_at": "2026-12-03T22:00:21",
+      "category": "股市动态",
+      "country": "Global",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
+      "fetched_at": "2026-12-06T06:50:32.132139"
+    },
+    {
+      "id": -6153846150221618479,
       "title": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion - Yahoo Finance",
       "description": "If a Stock Market Crash Is Coming -- and Even if It's Not -- Warren Buffett's Successor Is Sitting on $352 Billion  Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ25tT3ZWdGstNTg0UFhsSHNtVWpXNzhHU2NuWVhmeXBEQWpzVDJaWmp5ZTVkR3lYdnFBOUNqRi16dzh3WUt2R2ZiZF9aZjM4X0drZ0YtQ3ByaDBEdU0zZ3JOejRWeTVyVE9qMDU3X2Nnem5qOHZhaHVjTVktRk9IWEV1SHFwRlM4bGg5QVVHZFF0b0pCc01sNUFNUQ?oc=5",
@@ -491,11 +503,23 @@
       "published_at": "2026-12-03T13:37:01",
       "category": "股市动态",
       "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:52.650489"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:32.132317"
     },
     {
-      "id": 258012033978424735,
+      "id": 5502158902514509725,
+      "title": "Why are exchanges moving to 23-hour-a-day trading? - Marketplace.org",
+      "description": "Why are exchanges moving to 23-hour-a-day trading?  Marketplace.org",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNE9WMVJIQ2MteUVmYnhjSWQzMjltM3dteHZMTXFfWGlQOU5wLWFUSGZDdXBtVndLLWc5OUVtaFZDOUdibGItVWptbDlLdGFsdFhyTmM3TjlhamJSUUE5d1o1SEVuRnlvNktYekNVUWpIZEJGMEtrQ3REcGs1VDR6QjQ4Wk5GNHFIeGtmcWdB?oc=5",
+      "source": "Google News",
+      "published_at": "2026-12-02T21:45:15",
+      "category": "股市动态",
+      "country": "Global",
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
+      "fetched_at": "2026-12-06T06:50:32.133202"
+    },
+    {
+      "id": -5185197667790869086,
       "title": "China’s communists have too much faith in the stock market - The Economist",
       "description": "China’s communists have too much faith in the stock market  The Economist",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXcwQTZONGlCYlpoT1JxYU5aZThMb3lXSzhPQ1c0d21jUE0yUkhvbThuVW11WC1Tei02alRYa2lHRk1fSVQxNXpjblc1QTRjekxjbXE1ekdvQ0VzZm56VlRKWXAyWUNqVTdHeEhhNDQxU0kwbC1hRHNzZlRNVVc5dW05QW9XeTVGUWVBVGliTjJmMjRyZzJpYzZrcW9KWlZRMF9QMnpJa1VFMThSTWJzM05nTHp0ZjA?oc=5",
@@ -504,10 +528,10 @@
       "category": "股市动态",
       "country": "Global",
       "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/e21eb98a-5751-440c-8dc6-b04471809fc8/image_1761210124_7_1.png",
-      "fetched_at": "2026-12-06T00:37:52.650618"
+      "fetched_at": "2026-12-06T06:50:32.133034"
     },
     {
-      "id": -4576500130421458210,
+      "id": -4571186153852129751,
       "title": "What's behind the recent stock market swings, and what's coming next? - NPR",
       "description": "What's behind the recent stock market swings, and what's coming next?  NPR",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSmtYYWEzWGdMaFpIMHVZaXEzYUVyOVFSTDZCYjN0RFFBNEdmbF9wOFJyWENSc1duLVlvcFhpTTN4OW1LMlIzTG44T2djN05fbnhNUHg2N0dXdEVxd0NzRXhWNGVXclQ1cVRJSEI1MmctZnpMUXBXMlE1MlZKOEEtTnc4cTRVc1BoYUp4MkhqOUdqZ3p1WDRnQUNWQmJGWlJib1kyNjFPY2NPeWNLVVpB?oc=5",
@@ -515,8 +539,8 @@
       "published_at": "2026-11-29T13:31:17",
       "category": "股市动态",
       "country": "Global",
-      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/5f2cdbe0-ff90-4dd6-847d-f845db12d841/image_1761210122_6_1.jpg",
-      "fetched_at": "2026-12-06T00:37:52.649859"
+      "image_url": "https://zhiyan-ai-agent-with-1258344702.cos.ap-guangzhou.tencentcos.cn/with/d73313bb-1da1-4247-8ca6-de693c674018/image_1761210124_5_1.png",
+      "fetched_at": "2026-12-06T06:50:32.132487"
     }
   ]
 }
