@@ -1,27 +1,24 @@
 {
-  "temperature_score": 58.33,
+  "temperature_score": 50.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极9条，消极4条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极4条，消极4条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 国际贸易: China has the world’s highest carbon emissions. It’s also th...",
+    "✗ 股市动态: Nvidia shares fall 4% in pre-market trading after delay to q...",
+    "✓ 综合财经: Accenture fires Americas chief over relationship with employ...",
     "✓ 股市动态: Wall Street begins 23-hour trading...",
-    "✓ 综合财经: Republicans should lift the debt ceiling while they still ca...",
-    "✓ 股市动态: UK will finally scrap paper shares next year in digital tran...",
-    "✓ 大宗商品: Russia’s A7 payments group met senior Ghanaians over gold-fo..."
+    "✗ 综合财经: China tested space weapon that can intercept missiles from o...",
+    "✗ 数字货币: Binance co-CEO dismisses imminent quantum risk, says bitcoin..."
   ],
-  "positive_count": 9,
+  "positive_count": 4,
   "negative_count": 4,
-  "neutral_count": 17,
+  "neutral_count": 22,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-07T07:08:24.485640",
+  "analyzed_at": "2026-12-07T12:52:30.256206",
   "categories_distribution": {
-    "国际贸易": 1,
     "股市动态": 22,
-    "综合财经": 17,
-    "货币政策": 2,
-    "外汇市场": 1,
-    "大宗商品": 1
+    "综合财经": 22,
+    "数字货币": 1
   },
   "ai_provider": "fallback_rules"
 }
