@@ -1,25 +1,27 @@
 {
-  "temperature_score": 46.67,
-  "sentiment": "谨慎",
-  "sentiment_emoji": "😟",
-  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比7/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
+  "temperature_score": 58.33,
+  "sentiment": "中性",
+  "sentiment_emoji": "😐",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极9条，消极4条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Will more budget airlines go bankrupt and ticket prices go u...",
-    "✗ 综合财经: Dodging rounds and ditching impulse buys – three ways to sav...",
-    "✓ 货币政策: Stock Futures Edge Higher Ahead of Historic 23-Hour Trading ...",
-    "✗ 股市动态: Crashed US F-16 was mistakenly shot down by American aircraf...",
-    "✗ 综合财经: The powerful figures and detail behind Man City deception - ..."
+    "✗ 国际贸易: China has the world’s highest carbon emissions. It’s also th...",
+    "✓ 股市动态: Wall Street begins 23-hour trading...",
+    "✓ 综合财经: Republicans should lift the debt ceiling while they still ca...",
+    "✓ 股市动态: UK will finally scrap paper shares next year in digital tran...",
+    "✓ 大宗商品: Russia’s A7 payments group met senior Ghanaians over gold-fo..."
   ],
-  "positive_count": 5,
-  "negative_count": 7,
-  "neutral_count": 18,
+  "positive_count": 9,
+  "negative_count": 4,
+  "neutral_count": 17,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-07T00:38:14.587640",
+  "analyzed_at": "2026-12-07T07:08:24.485640",
   "categories_distribution": {
-    "综合财经": 23,
+    "国际贸易": 1,
+    "股市动态": 22,
+    "综合财经": 17,
     "货币政策": 2,
-    "股市动态": 19,
-    "数字货币": 1
+    "外汇市场": 1,
+    "大宗商品": 1
   },
   "ai_provider": "fallback_rules"
 }
