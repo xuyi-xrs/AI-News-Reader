@@ -6,7 +6,7 @@
     "overall_rating": "谨慎看空",
     "risk_level": "高风险",
     "recommendation": "建议减持",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较大挑战（消极新闻7条，占比23.3%）。多项负面因素叠加，市场情绪悲观，建议谨慎对待，适度降低仓位。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较大挑战（消极新闻6条，占比20.0%）。多项负面因素叠加，市场情绪悲观，建议谨慎对待，适度降低仓位。",
     "key_opportunities": [
       "估值可能已经反映部分负面因素",
       "危机中可能孕育转机"
@@ -28,16 +28,6 @@
   "key_factors": [
     {
       "type": "positive",
-      "category": "云服务",
-      "title": "Tencent Cloud Enterprise and Omdia Jointly Release White Paper on Telco Cloud an"
-    },
-    {
-      "type": "negative",
-      "category": "股市表现",
-      "title": "Weekly Recap: Tencent shares fall on chip shift and lower spend forecast - Tradi"
-    },
-    {
-      "type": "positive",
       "category": "AI技术",
       "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South C"
     },
@@ -49,7 +39,7 @@
     {
       "type": "negative",
       "category": "AI技术",
-      "title": "Business leaders warn AI boom could be leaving Black Americans behind"
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing"
     },
     {
       "type": "negative",
@@ -65,21 +55,29 @@
       "type": "negative",
       "category": "游戏业务",
       "title": "Hits, misses and hidden gems - the games that made 2026"
+    },
+    {
+      "type": "negative",
+      "category": "AI技术",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning"
+    },
+    {
+      "type": "negative",
+      "category": "AI技术",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns"
     }
   ],
-  "positive_count": 3,
-  "negative_count": 7,
-  "neutral_count": 20,
+  "positive_count": 2,
+  "negative_count": 6,
+  "neutral_count": 22,
   "analyzed_news_count": 51,
-  "analyzed_at": "2026-12-07T13:04:17.877731",
+  "analyzed_at": "2026-12-07T19:00:19.864959",
   "categories_distribution": {
     "游戏业务": 5,
-    "云服务": 1,
-    "AI技术": 30,
-    "数字内容": 1,
-    "元宇宙": 7,
+    "AI技术": 31,
     "股市表现": 3,
-    "综合动态": 4
+    "元宇宙": 7,
+    "综合动态": 5
   },
   "category_sentiment": {
     "游戏业务": {
@@ -87,17 +85,12 @@
       "negative": 1,
       "neutral": 2
     },
-    "云服务": {
-      "positive": 1,
-      "negative": 0,
-      "neutral": 0
-    },
     "AI技术": {
       "positive": 2,
       "negative": 5,
-      "neutral": 11
+      "neutral": 12
     },
-    "数字内容": {
+    "股市表现": {
       "positive": 0,
       "negative": 0,
       "neutral": 1
@@ -107,15 +100,10 @@
       "negative": 0,
       "neutral": 2
     },
-    "股市表现": {
-      "positive": 0,
-      "negative": 1,
-      "neutral": 0
-    },
     "综合动态": {
       "positive": 0,
       "negative": 0,
-      "neutral": 4
+      "neutral": 5
     }
   }
 }
