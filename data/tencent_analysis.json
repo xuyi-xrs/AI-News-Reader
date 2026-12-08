@@ -1,12 +1,12 @@
 {
-  "temperature_score": 36.7,
+  "temperature_score": 41.7,
   "sentiment": "谨慎",
   "sentiment_emoji": "😟",
   "investment_advice": {
     "overall_rating": "谨慎看空",
     "risk_level": "高风险",
     "recommendation": "建议减持",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较大挑战（消极新闻10条，占比33.3%）。多项负面因素叠加，市场情绪悲观，建议谨慎对待，适度降低仓位。",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较大挑战（消极新闻7条，占比23.3%）。多项负面因素叠加，市场情绪悲观，建议谨慎对待，适度降低仓位。",
     "key_opportunities": [
       "估值可能已经反映部分负面因素",
       "危机中可能孕育转机"
@@ -34,12 +34,7 @@
     {
       "type": "negative",
       "category": "AI技术",
-      "title": "Tencent lifts restrictions on employees using external AI models after backlash "
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "Tencent’s Sales Miss Estimates in Setback for Founder’s AI Push - Bloomberg.com"
+      "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety r"
     },
     {
       "type": "positive",
@@ -65,18 +60,23 @@
       "type": "negative",
       "category": "游戏业务",
       "title": "Hits, misses and hidden gems - the games that made 2026"
+    },
+    {
+      "type": "negative",
+      "category": "AI技术",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning"
     }
   ],
   "positive_count": 2,
-  "negative_count": 10,
-  "neutral_count": 18,
-  "analyzed_news_count": 49,
-  "analyzed_at": "2026-12-08T07:06:53.197287",
+  "negative_count": 7,
+  "neutral_count": 21,
+  "analyzed_news_count": 48,
+  "analyzed_at": "2026-12-08T13:08:11.550640",
   "categories_distribution": {
-    "云服务": 1,
-    "AI技术": 24,
-    "股市表现": 4,
-    "元宇宙": 9,
+    "云服务": 3,
+    "AI技术": 22,
+    "股市表现": 5,
+    "元宇宙": 7,
     "游戏业务": 3,
     "社交平台": 3,
     "综合动态": 4,
@@ -86,22 +86,22 @@
     "云服务": {
       "positive": 1,
       "negative": 0,
-      "neutral": 0
+      "neutral": 2
     },
     "AI技术": {
       "positive": 0,
-      "negative": 6,
-      "neutral": 9
+      "negative": 4,
+      "neutral": 11
     },
     "股市表现": {
       "positive": 1,
-      "negative": 0,
+      "negative": 1,
       "neutral": 1
     },
     "元宇宙": {
       "positive": 0,
-      "negative": 1,
-      "neutral": 2
+      "negative": 0,
+      "neutral": 1
     },
     "游戏业务": {
       "positive": 0,
@@ -117,11 +117,6 @@
       "positive": 0,
       "negative": 0,
       "neutral": 4
-    },
-    "金融科技": {
-      "positive": 0,
-      "negative": 1,
-      "neutral": 0
     }
   }
 }
