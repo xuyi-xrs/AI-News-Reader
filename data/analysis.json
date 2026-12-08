@@ -1,27 +1,27 @@
 {
-  "temperature_score": 58.33,
-  "sentiment": "中性",
-  "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极6条，消极1条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "temperature_score": 48.33,
+  "sentiment": "谨慎",
+  "sentiment_emoji": "😟",
+  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比6/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
   "key_factors": [
-    "✓ 股市动态: The 3 Biggest Stock Market Surprises of 2026, and What They ...",
-    "✓ 国际贸易: India to release bulk whisky held in trade tariff row...",
-    "✓ 股市动态: Trafigura to hand $8bn to traders as profits hit record ...",
-    "✗ 股市动态: Trump threatens to pull overseas troops, cut Ukraine aid if ...",
-    "✓ 综合财经: Who killed the teen Saturday job?..."
+    "✗ 股市动态: If the Stock Market Crashes in 2027, This Vanguard ETF Could...",
+    "✗ 综合财经: NSA says foreign actors are ‘actively targeting’ leading US ...",
+    "✗ 股市动态: If the Stock Market Crashes in 2027, This Vanguard ETF Could...",
+    "✓ 货币政策: US says Super Micro executive conspired with Megaspeed to sm...",
+    "✓ 综合财经: Bessent says 'Iran is in a depression' as U.S. ratchets up e..."
   ],
-  "positive_count": 6,
-  "negative_count": 1,
-  "neutral_count": 23,
+  "positive_count": 5,
+  "negative_count": 6,
+  "neutral_count": 19,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-08T12:57:22.479630",
+  "analyzed_at": "2026-12-08T18:44:34.826377",
   "categories_distribution": {
-    "股市动态": 17,
-    "货币政策": 4,
-    "综合财经": 17,
-    "经济数据": 4,
-    "国际贸易": 1,
-    "大宗商品": 1
+    "数字货币": 2,
+    "综合财经": 21,
+    "股市动态": 13,
+    "货币政策": 6,
+    "经济数据": 1,
+    "国际贸易": 2
   },
   "ai_provider": "fallback_rules"
 }
