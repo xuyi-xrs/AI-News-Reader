@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-08T02:36:52.039748",
+  "updated_at": "2026-12-08T04:35:55.055579",
   "analysis": [
     {
       "code": "159770",
       "name": "机器人ETF",
       "sentiment": {
-        "score": 60,
+        "score": 67,
         "sentiment": "看多",
         "emoji": "📈"
       },
@@ -13,7 +13,7 @@
         "action": "建议持有",
         "action_code": "hold",
         "confidence": 60,
-        "buy_signals": 1,
+        "buy_signals": 2,
         "sell_signals": 1
       },
       "risks": [
@@ -28,15 +28,15 @@
         "name": "机器人AI",
         "open": 0.848,
         "pre_close": 0.848,
-        "current": 0.858,
-        "high": 0.86,
+        "current": 0.881,
+        "high": 0.881,
         "low": 0.841,
-        "volume": 47563700,
-        "amount": 40452501.8,
+        "volume": 91668400,
+        "amount": 78860135.6,
         "date": "2026-12-08",
-        "time": "10:36:33",
-        "change": 0.01,
-        "change_percent": 1.18
+        "time": "11:30:00",
+        "change": 0.033,
+        "change_percent": 3.89
       },
       "indicators": {}
     },
@@ -44,7 +44,7 @@
       "code": "515860",
       "name": "信创ETF",
       "sentiment": {
-        "score": 60,
+        "score": 67,
         "sentiment": "看多",
         "emoji": "📈"
       },
@@ -52,14 +52,14 @@
         "action": "建议持有",
         "action_code": "hold",
         "confidence": 60,
-        "buy_signals": 1,
-        "sell_signals": 2
+        "buy_signals": 2,
+        "sell_signals": 1
       },
       "risks": [
         {
           "level": "medium",
-          "type": "流动性风险",
-          "description": "成交量萎缩56.0%，市场观望情绪浓厚"
+          "type": "估值风险",
+          "description": "价格突破布林带上轨，短期涨幅过大，注意回调风险"
         }
       ],
       "realtime": {
@@ -67,33 +67,17 @@
         "name": "科技ETF嘉实",
         "open": 1.624,
         "pre_close": 1.631,
-        "current": 1.636,
-        "high": 1.647,
+        "current": 1.664,
+        "high": 1.664,
         "low": 1.619,
-        "volume": 524400,
-        "amount": 857467.0,
+        "volume": 929600,
+        "amount": 1527934.0,
         "date": "2026-12-08",
-        "time": "10:36:41",
-        "change": 0.005,
-        "change_percent": 0.31
+        "time": "11:30:00",
+        "change": 0.033,
+        "change_percent": 2.02
       },
-      "indicators": {
-        "ma5": 1.664,
-        "ma10": 1.645,
-        "ma20": 1.635,
-        "rsi": 52.28,
-        "macd": {
-          "dif": -0.0067,
-          "dea": -0.0054,
-          "macd": -0.0027
-        },
-        "bollinger": {
-          "upper": 1.754,
-          "middle": 1.635,
-          "lower": 1.516
-        },
-        "volume_change": -55.98
-      }
+      "indicators": {}
     }
   ],
   "ai_analysis": null,
