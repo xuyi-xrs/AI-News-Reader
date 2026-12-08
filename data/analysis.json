@@ -1,26 +1,28 @@
 {
-  "temperature_score": 51.67,
+  "temperature_score": 50.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极5条，消极4条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极7条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Major 401(k) provider faces multiday outage: How to protect ...",
-    "✓ 综合财经: AI encryption warnings prompt ‘panic and confusion’ in corpo...",
-    "✗ 股市动态: Stock Market Today, Dec. 7: Nvidia Falls After Delayed 10-Q ...",
-    "✗ 股市动态: Bitcoin is bottoming. Here's how Mike Khouw is playing it...",
-    "✗ 股市动态: Nvidia shares fall further as Huang's affair delays financia..."
+    "✗ 股市动态: Retail giant Woolworths websites down after new suspected cy...",
+    "✗ 数字货币: Bitcoin slump is testing its 'Tinkerbell effect,' says Deuts...",
+    "✓ 综合财经: Who killed the teen Saturday job?...",
+    "✓ 股市动态: EU clothes industry faces ‘silent crisis’ as Chinese imports...",
+    "✓ 综合财经: Indian carrier SpiceJet's auditor quits, flights grounded as..."
   ],
-  "positive_count": 5,
-  "negative_count": 4,
-  "neutral_count": 21,
+  "positive_count": 7,
+  "negative_count": 7,
+  "neutral_count": 16,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-08T00:46:33.481595",
+  "analyzed_at": "2026-12-08T06:56:21.852403",
   "categories_distribution": {
-    "综合财经": 20,
     "股市动态": 21,
+    "综合财经": 16,
+    "数字货币": 2,
+    "大宗商品": 1,
+    "经济数据": 2,
     "国际贸易": 1,
-    "货币政策": 2,
-    "大宗商品": 1
+    "货币政策": 1
   },
   "ai_provider": "fallback_rules"
 }
