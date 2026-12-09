@@ -1,35 +1,49 @@
 {
-  "temperature_score": 41.7,
+  "temperature_score": 46.7,
   "sentiment": "谨慎",
   "sentiment_emoji": "😟",
   "investment_advice": {
-    "overall_rating": "谨慎看空",
-    "risk_level": "高风险",
-    "recommendation": "建议减持",
-    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较大挑战（消极新闻7条，占比23.3%）。多项负面因素叠加，市场情绪悲观，建议谨慎对待，适度降低仓位。",
+    "overall_rating": "中性观望",
+    "risk_level": "中高风险",
+    "recommendation": "建议观望",
+    "detailed_analysis": "基于最新30条新闻分析，腾讯当前面临较多不确定性（积极新闻4条，消极新闻6条）。市场情绪偏谨慎，建议保持观望态度，等待更清晰的方向信号。",
     "key_opportunities": [
-      "估值可能已经反映部分负面因素",
-      "危机中可能孕育转机"
+      "估值处于相对合理区间",
+      "长期基本面仍然稳固"
     ],
     "key_risks": [
-      "监管压力持续加大",
-      "核心业务增长受阻",
-      "市场份额流失风险",
-      "投资者信心不足",
-      "股价可能继续承压"
+      "短期业绩压力较大",
+      "监管政策影响持续",
+      "市场竞争加剧",
+      "宏观经济环境不确定"
     ],
     "action_items": [
-      "建议减持至3-5%以下仓位或清仓",
-      "避免抄底，等待明确的底部信号",
-      "关注政策面和基本面的重大变化",
-      "可考虑转向其他更稳健的投资标的"
+      "建议暂时观望，不建议新增仓位",
+      "已持有者可考虑减持至5-10%仓位",
+      "设置严格止损，建议在下跌10%时止损",
+      "等待明确的转机信号再考虑入场"
     ]
   },
   "key_factors": [
     {
       "type": "positive",
       "category": "云服务",
-      "title": "Tencent Cloud, Singapore's Nexusguard team up on AI-driven cybersecurity service"
+      "title": "Tencent Cloud, Nexusguard Partner to Advance AI-Driven Cybersecurity Services Ac"
+    },
+    {
+      "type": "positive",
+      "category": "数字内容",
+      "title": "Could Tencent Music Entertainment Group (TME) Be a Hidden Gem Among Value Stocks"
+    },
+    {
+      "type": "positive",
+      "category": "云服务",
+      "title": "YQ: Revenue surged and profitability continued as AI applications expanded and T"
+    },
+    {
+      "type": "positive",
+      "category": "AI技术",
+      "title": "China’s Tencent makes AI drug discovery breakthrough with Nature paper - South C"
     },
     {
       "type": "negative",
@@ -37,9 +51,9 @@
       "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety r"
     },
     {
-      "type": "positive",
-      "category": "股市表现",
-      "title": "Why is Tencent stock rallying today? - Investing.com"
+      "type": "negative",
+      "category": "AI技术",
+      "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling"
     },
     {
       "type": "negative",
@@ -50,54 +64,44 @@
       "type": "negative",
       "category": "社交平台",
       "title": "Social media to be banned for under-16s from May"
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing"
-    },
-    {
-      "type": "negative",
-      "category": "游戏业务",
-      "title": "Hits, misses and hidden gems - the games that made 2026"
-    },
-    {
-      "type": "negative",
-      "category": "AI技术",
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning"
     }
   ],
-  "positive_count": 2,
-  "negative_count": 7,
-  "neutral_count": 21,
-  "analyzed_news_count": 48,
-  "analyzed_at": "2026-12-08T18:54:19.464337",
+  "positive_count": 4,
+  "negative_count": 6,
+  "neutral_count": 20,
+  "analyzed_news_count": 49,
+  "analyzed_at": "2026-12-09T01:08:20.544405",
   "categories_distribution": {
     "云服务": 3,
-    "AI技术": 21,
+    "数字内容": 2,
+    "AI技术": 24,
     "股市表现": 4,
-    "元宇宙": 8,
+    "元宇宙": 7,
     "游戏业务": 3,
-    "社交平台": 4,
-    "综合动态": 3,
-    "数字内容": 1,
+    "综合动态": 2,
+    "社交平台": 3,
     "金融科技": 1
   },
   "category_sentiment": {
     "云服务": {
-      "positive": 1,
+      "positive": 2,
       "negative": 0,
-      "neutral": 2
+      "neutral": 1
     },
-    "AI技术": {
-      "positive": 0,
-      "negative": 4,
-      "neutral": 10
-    },
-    "股市表现": {
+    "数字内容": {
       "positive": 1,
       "negative": 0,
       "neutral": 1
+    },
+    "AI技术": {
+      "positive": 1,
+      "negative": 3,
+      "neutral": 11
+    },
+    "股市表现": {
+      "positive": 0,
+      "negative": 0,
+      "neutral": 2
     },
     "元宇宙": {
       "positive": 0,
@@ -109,20 +113,15 @@
       "negative": 1,
       "neutral": 1
     },
-    "社交平台": {
-      "positive": 0,
-      "negative": 2,
-      "neutral": 1
-    },
     "综合动态": {
       "positive": 0,
       "negative": 0,
-      "neutral": 3
+      "neutral": 2
     },
-    "数字内容": {
+    "社交平台": {
       "positive": 0,
-      "negative": 0,
-      "neutral": 1
+      "negative": 2,
+      "neutral": 0
     }
   }
 }
