@@ -1,26 +1,28 @@
 {
-  "temperature_score": 51.67,
+  "temperature_score": 56.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极9条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极9条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 股市动态: Samsung shares fall after $14.5 billion Modexus buyout deal ...",
-    "✓ 综合财经: Millions of people will get a £10 Christmas bonus - who gets...",
-    "✓ 综合财经: A resurgence for the soap that grows on trees...",
-    "✗ 股市动态: GM CEO Mary Barra downplays retirement, says she has no imme...",
-    "✗ 股市动态: Congress scrambles to avoid government shutdown looming days..."
+    "✓ 综合财经: Anthropic restricts new AI models over hacking fears as cybe...",
+    "✗ 股市动态: Houthi strike on Riyadh tower injures 13 as U.S. doubles dow...",
+    "✓ 综合财经: US budget watchdog chief warns of reckoning over ballooning ...",
+    "✓ 货币政策: Investors bet on higher interest rates into 2029...",
+    "✓ 经济数据: Beijing’s bid to control the South China Sea..."
   ],
   "positive_count": 9,
-  "negative_count": 8,
-  "neutral_count": 13,
+  "negative_count": 5,
+  "neutral_count": 16,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-09T00:52:32.902917",
+  "analyzed_at": "2026-12-09T07:26:19.841166",
   "categories_distribution": {
-    "股市动态": 19,
-    "综合财经": 18,
-    "数字货币": 1,
-    "国际贸易": 2,
-    "货币政策": 4
+    "综合财经": 16,
+    "股市动态": 18,
+    "大宗商品": 1,
+    "国际贸易": 1,
+    "外汇市场": 1,
+    "货币政策": 6,
+    "经济数据": 2
   },
   "ai_provider": "fallback_rules"
 }
