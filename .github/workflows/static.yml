@@ -9,6 +9,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: read # 新增权限，确保工作流能读取自身的工件列表[reference:2]
 
 concurrency:
   group: "pages"
@@ -23,12 +24,17 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
       - name: Setup Pages
         uses: actions/configure-pages@v4
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: '.'  # 注意这里，默认是根目录
+          # ⚠️ 关键：请根据你的实际文件位置修改 path
+          # 如果网页文件在根目录，用 '.'；如果在 docs 文件夹，用 './docs'
+          path: '.' 
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
