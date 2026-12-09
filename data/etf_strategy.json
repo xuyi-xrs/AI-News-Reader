@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-08T07:53:54.223617",
+  "updated_at": "2026-12-09T02:38:21.550398",
   "analysis": [
     {
       "code": "159770",
       "name": "机器人ETF",
       "sentiment": {
-        "score": 67,
-        "sentiment": "看多",
-        "emoji": "📈"
+        "score": 44,
+        "sentiment": "中性",
+        "emoji": "😐"
       },
       "signal": {
         "action": "建议持有",
         "action_code": "hold",
         "confidence": 60,
-        "buy_signals": 2,
-        "sell_signals": 1
+        "buy_signals": 0,
+        "sell_signals": 2
       },
       "risks": [
         {
@@ -26,17 +26,17 @@
       "realtime": {
         "code": "159770",
         "name": "机器人AI",
-        "open": 0.848,
-        "pre_close": 0.848,
+        "open": 0.873,
+        "pre_close": 0.882,
         "current": 0.882,
-        "high": 0.886,
-        "low": 0.841,
-        "volume": 151627300,
-        "amount": 131612437.7,
-        "date": "2026-12-08",
-        "time": "15:35:00",
-        "change": 0.034,
-        "change_percent": 4.01
+        "high": 0.898,
+        "low": 0.872,
+        "volume": 105925500,
+        "amount": 94025967.5,
+        "date": "2026-12-09",
+        "time": "10:38:03",
+        "change": 0.0,
+        "change_percent": 0.0
       },
       "indicators": {}
     },
@@ -44,16 +44,16 @@
       "code": "515860",
       "name": "信创ETF",
       "sentiment": {
-        "score": 60,
-        "sentiment": "看多",
-        "emoji": "📈"
+        "score": 44,
+        "sentiment": "中性",
+        "emoji": "😐"
       },
       "signal": {
         "action": "建议持有",
         "action_code": "hold",
         "confidence": 60,
-        "buy_signals": 1,
-        "sell_signals": 1
+        "buy_signals": 0,
+        "sell_signals": 2
       },
       "risks": [
         {
@@ -65,17 +65,17 @@
       "realtime": {
         "code": "515860",
         "name": "科技ETF嘉实",
-        "open": 1.624,
-        "pre_close": 1.631,
-        "current": 1.663,
-        "high": 1.678,
-        "low": 1.619,
-        "volume": 1539400,
-        "amount": 2542423.0,
-        "date": "2026-12-08",
-        "time": "15:00:02",
-        "change": 0.032,
-        "change_percent": 1.96
+        "open": 1.646,
+        "pre_close": 1.663,
+        "current": 1.64,
+        "high": 1.657,
+        "low": 1.64,
+        "volume": 1784600,
+        "amount": 2942572.0,
+        "date": "2026-12-09",
+        "time": "10:38:11",
+        "change": -0.023,
+        "change_percent": -1.38
       },
       "indicators": {}
     }
