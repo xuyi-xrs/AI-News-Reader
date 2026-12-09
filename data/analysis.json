@@ -1,27 +1,26 @@
 {
-  "temperature_score": 48.33,
-  "sentiment": "谨慎",
-  "sentiment_emoji": "😟",
-  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比6/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
+  "temperature_score": 51.67,
+  "sentiment": "中性",
+  "sentiment_emoji": "😐",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极9条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 股市动态: If the Stock Market Crashes in 2027, This Vanguard ETF Could...",
-    "✗ 综合财经: NSA says foreign actors are ‘actively targeting’ leading US ...",
-    "✗ 股市动态: If the Stock Market Crashes in 2027, This Vanguard ETF Could...",
-    "✓ 货币政策: US says Super Micro executive conspired with Megaspeed to sm...",
-    "✓ 综合财经: Bessent says 'Iran is in a depression' as U.S. ratchets up e..."
+    "✗ 股市动态: Samsung shares fall after $14.5 billion Modexus buyout deal ...",
+    "✓ 综合财经: Millions of people will get a £10 Christmas bonus - who gets...",
+    "✓ 综合财经: A resurgence for the soap that grows on trees...",
+    "✗ 股市动态: GM CEO Mary Barra downplays retirement, says she has no imme...",
+    "✗ 股市动态: Congress scrambles to avoid government shutdown looming days..."
   ],
-  "positive_count": 5,
-  "negative_count": 6,
-  "neutral_count": 19,
+  "positive_count": 9,
+  "negative_count": 8,
+  "neutral_count": 13,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-08T18:44:34.826377",
+  "analyzed_at": "2026-12-09T00:52:32.902917",
   "categories_distribution": {
-    "数字货币": 2,
-    "综合财经": 21,
-    "股市动态": 13,
-    "货币政策": 6,
-    "经济数据": 1,
-    "国际贸易": 2
+    "股市动态": 19,
+    "综合财经": 18,
+    "数字货币": 1,
+    "国际贸易": 2,
+    "货币政策": 4
   },
   "ai_provider": "fallback_rules"
 }
