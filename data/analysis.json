@@ -1,28 +1,27 @@
 {
-  "temperature_score": 50.0,
-  "sentiment": "中性",
-  "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极8条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "temperature_score": 33.33,
+  "sentiment": "谨慎",
+  "sentiment_emoji": "😟",
+  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比11/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
   "key_factors": [
-    "✗ 股市动态: US government shutdown looms as Senate holds out for sweepin...",
-    "✗ 股市动态: Senate stumbles on funding proposal, as shutdown looms...",
-    "✗ 国际贸易: More teetotallers, more trade wars - the woes facing Califor...",
-    "✗ 综合财经: Nvidia says it was subpoenaed over Megaspeed in delayed fina...",
-    "✓ 股市动态: House advances bill to curb congressional stock trading, wit..."
+    "✓ 国际贸易: Chip export control bills in peril as House fails to advance...",
+    "✗ 综合财经: Huang says Nvidia will overhaul chip sales model amid smuggl...",
+    "✗ 货币政策: Trump blames Fed’s ‘INSANE’ rates policy for stock market sl...",
+    "✗ 货币政策: Trump criticizes Fed's interest rate policy, blames it for s...",
+    "✗ 货币政策: Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets ..."
   ],
-  "positive_count": 8,
-  "negative_count": 8,
-  "neutral_count": 14,
+  "positive_count": 1,
+  "negative_count": 11,
+  "neutral_count": 18,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-10T01:57:21.907651",
+  "analyzed_at": "2026-12-10T21:37:07.747720",
   "categories_distribution": {
-    "综合财经": 11,
-    "货币政策": 12,
-    "股市动态": 16,
-    "经济数据": 1,
-    "国际贸易": 2,
-    "外汇市场": 1,
-    "大宗商品": 2
+    "国际贸易": 3,
+    "综合财经": 17,
+    "股市动态": 12,
+    "货币政策": 8,
+    "经济数据": 4,
+    "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
 }
