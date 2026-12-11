@@ -1,26 +1,26 @@
 {
-  "temperature_score": 33.33,
+  "temperature_score": 45.0,
   "sentiment": "谨慎",
   "sentiment_emoji": "😟",
-  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比11/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
+  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比9/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
   "key_factors": [
-    "✓ 国际贸易: Chip export control bills in peril as House fails to advance...",
-    "✗ 综合财经: Huang says Nvidia will overhaul chip sales model amid smuggl...",
-    "✗ 货币政策: Trump blames Fed’s ‘INSANE’ rates policy for stock market sl...",
-    "✗ 货币政策: Trump criticizes Fed's interest rate policy, blames it for s...",
-    "✗ 货币政策: Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets ..."
+    "✓ 股市动态: Last-mile delivery companies gain ground as retailers divers...",
+    "✗ 股市动态: Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wra...",
+    "✗ 大宗商品: Oil sinks to four-month low on Iran peace hopes...",
+    "✗ 综合财经: Huang testimony angers US lawmakers despite vow to overhaul ...",
+    "✗ 大宗商品: Oil prices fall 4% as political shifts in the U.S. and Israe..."
   ],
-  "positive_count": 1,
-  "negative_count": 11,
-  "neutral_count": 18,
+  "positive_count": 6,
+  "negative_count": 9,
+  "neutral_count": 15,
   "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-10T21:37:07.747720",
+  "analyzed_at": "2026-12-11T12:46:22.954967",
   "categories_distribution": {
-    "国际贸易": 3,
-    "综合财经": 17,
-    "股市动态": 12,
-    "货币政策": 8,
-    "经济数据": 4,
+    "综合财经": 18,
+    "货币政策": 4,
+    "股市动态": 17,
+    "大宗商品": 2,
+    "经济数据": 3,
     "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
