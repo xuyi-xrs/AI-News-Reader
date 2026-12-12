@@ -42,6 +42,9 @@ RSS_FEEDS = [
     # --- 新增：国内权威财经/科技源 ---
     {'url': 'https://rss.sina.com.cn/finance/roll.xml', 'source': '新浪财经', 'country': 'China'},
     {'url': 'https://36kr.com/feed', 'source': '36氪', 'country': 'China'}
+    {'url': 'https://rsshub.app/cls/telegraph', 'source': '财联社电报', 'country': 'China'},
+    {'url': 'https://rsshub.app/wallstreetcn/live', 'source': '华尔街见闻', 'country': 'China'},
+    {'url': 'https://rsshub.app/eastmoney/report/stock', 'source': '东方财富研报', 'country': 'China'},
 ]
 
 def fetch_from_google_news_tencent() -> List[Dict]:
@@ -59,7 +62,7 @@ def fetch_from_google_news_tencent() -> List[Dict]:
             root = ET.fromstring(response.content)
             items = root.findall('.//item') # 使用 .// 防止命名空间问题
             
-            for item in items[:15]:
+            for item in items[:50]:
                 try:
                     title = item.find('title').text if item.find('title') is not None else ''
                     description = item.find('description').text if item.find('description') is not None else ''
@@ -112,7 +115,7 @@ def fetch_from_rss(feed_url: str, source: str, country: str) -> List[Dict]:
             root = ET.fromstring(response.content)
             items = root.findall('.//item')
             
-            for item in items[:20]:
+            for item in items[:50]:
                 try:
                     title = item.find('title').text if item.find('title') is not None else ''
                     description = item.find('description').text if item.find('description') is not None else ''
@@ -277,7 +280,7 @@ def analyze_tencent_investment(news_list: List[Dict]) -> Dict:
 def _ai_tencent_analysis(analyzer, news_list: List[Dict]) -> Dict:
     """使用 AI 进行腾讯投资分析"""
     news_summary = []
-    for i, news in enumerate(news_list[:30], 1):
+    for i, news in enumerate(news_list[:100], 1):
         news_summary.append(
             f"{i}. [{news.get('category', '')}] {news.get('title', '')}\n"
             f"来源: {news.get('source', '')}\n"
