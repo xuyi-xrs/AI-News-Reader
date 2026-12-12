@@ -1,27 +1,27 @@
 {
-  "temperature_score": 65.83,
+  "temperature_score": 66.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极24条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极24条，消极4条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
+    "✓ 综合财经: Mechanics warn social media DIY car repairs can be dangerous...",
+    "✓ 外汇市场: Europe is betting on homegrown energy startups to power its ...",
+    "✓ 综合财经: A pro-business mayor is shaking up France’s presidential rac...",
     "✗ 股市动态: US Senate averts shutdown by passing short-term funding bill...",
-    "✗ 股市动态: Senate passes funding bill, averting government shutdown wit...",
-    "✓ 综合财经: Supreme Court to weigh dispute over Trump-appointed prosecut...",
-    "✓ 综合财经: Netflix outbids Amazon, Fox-Univision for U.S. rights to 203...",
-    "✓ 股市动态: Since 2009, even Buffett didn’t beat the stock market - The ..."
+    "✗ 股市动态: Senate passes funding bill, averting government shutdown wit..."
   ],
   "positive_count": 24,
-  "negative_count": 5,
-  "neutral_count": 31,
+  "negative_count": 4,
+  "neutral_count": 32,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-12T06:32:15.127201",
+  "analyzed_at": "2026-12-12T08:59:46.819114",
   "categories_distribution": {
     "综合财经": 58,
+    "外汇市场": 5,
     "股市动态": 55,
-    "外汇市场": 4,
-    "经济数据": 7,
+    "经济数据": 9,
     "大宗商品": 3,
-    "货币政策": 10,
+    "货币政策": 8,
     "国际贸易": 1
   },
   "ai_provider": "fallback_rules"
