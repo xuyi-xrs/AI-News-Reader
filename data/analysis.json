@@ -1,27 +1,28 @@
 {
-  "temperature_score": 45.0,
-  "sentiment": "谨慎",
-  "sentiment_emoji": "😟",
-  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比9/30），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
+  "temperature_score": 59.17,
+  "sentiment": "中性",
+  "sentiment_emoji": "😐",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极19条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 股市动态: Last-mile delivery companies gain ground as retailers divers...",
-    "✗ 股市动态: Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wra...",
-    "✗ 大宗商品: Oil sinks to four-month low on Iran peace hopes...",
-    "✗ 综合财经: Huang testimony angers US lawmakers despite vow to overhaul ...",
-    "✗ 大宗商品: Oil prices fall 4% as political shifts in the U.S. and Israe..."
+    "✗ 股市动态: US Senate averts shutdown by passing short-term funding bill...",
+    "✗ 股市动态: Senate passes funding bill, averting government shutdown wit...",
+    "✓ 综合财经: Supreme Court to weigh dispute over Trump-appointed prosecut...",
+    "✓ 综合财经: Netflix outbids Amazon, Fox-Univision for U.S. rights to 203...",
+    "✓ 综合财经: Trump’s role in Huang return draws increased scrutiny as Nvi..."
   ],
-  "positive_count": 6,
-  "negative_count": 9,
-  "neutral_count": 15,
-  "analyzed_news_count": 30,
-  "analyzed_at": "2026-12-11T12:46:22.954967",
+  "positive_count": 19,
+  "negative_count": 8,
+  "neutral_count": 33,
+  "analyzed_news_count": 60,
+  "analyzed_at": "2026-12-12T04:36:02.565733",
   "categories_distribution": {
-    "综合财经": 18,
-    "货币政策": 4,
-    "股市动态": 17,
-    "大宗商品": 2,
-    "经济数据": 3,
-    "外汇市场": 1
+    "股市动态": 11,
+    "综合财经": 58,
+    "外汇市场": 4,
+    "大宗商品": 4,
+    "货币政策": 5,
+    "经济数据": 6,
+    "国际贸易": 1
   },
   "ai_provider": "fallback_rules"
 }
