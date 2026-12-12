@@ -51,7 +51,7 @@ def fetch_from_rss(feed_url: str, source: str, country: str) -> List[Dict]:
             # 查找所有item标签
             items = root.findall('.//item')
             
-            for item in items[:10]:  # 每个源取10条
+            for item in items[:50]:  # 每个源取50条
                 try:
                     title = item.find('title').text if item.find('title') is not None else ''
                     description = item.find('description').text if item.find('description') is not None else ''
@@ -114,7 +114,7 @@ def fetch_from_google_news() -> List[Dict]:
             root = ET.fromstring(response.content)
             items = root.findall('.//item')
             
-            for item in items[:15]:  # 取15条
+            for item in items[:50]:  # 取50条
                 try:
                     title = item.find('title').text if item.find('title') is not None else ''
                     description = item.find('description').text if item.find('description') is not None else ''
@@ -177,7 +177,7 @@ def fetch_from_yahoo_finance() -> List[Dict]:
             root = ET.fromstring(response.content)
             items = root.findall('.//item')
             
-            for item in items[:10]:
+            for item in items[:50]:
                 try:
                     title = item.find('title').text if item.find('title') is not None else ''
                     description = item.find('description').text if item.find('description') is not None else ''
@@ -345,7 +345,7 @@ def _fallback_analysis(news_list: List[Dict]) -> Dict:
     neutral_count = 0
     key_factors = []
     
-    for news in news_list[:30]:  # 分析最新30条
+    for news in news_list[:60]:  # 分析最新60条
         text = (news.get('title', '') + ' ' + news.get('description', '')).lower()
         
         pos_score = sum(1 for word in positive_keywords if word in text)
