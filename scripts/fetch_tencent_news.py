@@ -285,41 +285,42 @@ def _ai_tencent_analysis(analyzer, news_list: List[Dict]) -> Dict:
         )
     news_text = "\n".join(news_summary)
     
-    prompt = f"""你是一位专业的股票分析师，专注于腾讯控股（00700.HK）的投资分析。请基于以下最新的腾讯相关新闻，进行深入分析并给出详细的投资建议。
-【腾讯相关新闻】
-{news_text}
-【分析要求】
-请从以下维度进行专业分析：
-1. 投资温度评分（0-100分）
-2. 市场情绪（乐观/中性/谨慎）
-3. 投资评级（强烈看好/谨慎看好/中性观望/谨慎看空）
-4. 风险等级（低风险/中等风险/中高风险/高风险）
-5. 具体操作建议（建议增持/建议持有/建议观望/建议减持）
-6. 详细投资分析（至少300字）
-7. 关键投资机会（列出5-8个）
-8. 主要投资风险（列出3-5个）
-9. 具体行动建议（包含仓位配置、止盈止损点位等，列出5-7条）
-【输出格式】
-请严格按照以下JSON格式输出：
-```json
-{{
-    "temperature_score": 75.8,
-    "sentiment": "乐观",
-    "sentiment_emoji": "😊",
-    "investment_advice": {{
-        "overall_rating": "强烈看好",
-        "risk_level": "中等风险",
-        "recommendation": "建议增持",
-        "detailed_analysis": "详细分析文本，至少300字...",
-        "key_opportunities": ["机会1", "机会2"],
-        "key_risks": ["风险1", "风险2"],
-        "action_items": ["行动1", "行动2"]
-    }},
-    "key_factors": [
-        {{"type": "positive", "category": "游戏业务", "title": "标题..."}},
-        {{"type": "negative", "category": "政策监管", "title": "标题..."}}
-    ],
-    "positive_count": 10,
-    "negative_count": 2,
-    "neutral_count": 0
-}}
+    prompt = (
+        "你是一位专业的股票分析师，专注于腾讯控股（00700.HK）的投资分析。请基于以下最新的腾讯相关新闻，进行深入分析并给出详细的投资建议。\n"
+        "【腾讯相关新闻】\n"
+        f"{news_text}\n"
+        "【分析要求】\n"
+        "请从以下维度进行专业分析：\n"
+        "1. 投资温度评分（0-100分）\n"
+        "2. 市场情绪（乐观/中性/谨慎）\n"
+        "3. 投资评级（强烈看好/谨慎看好/中性观望/谨慎看空）\n"
+        "4. 风险等级（低风险/中等风险/中高风险/高风险）\n"
+        "5. 具体操作建议（建议增持/建议持有/建议观望/建议减持）\n"
+        "6. 详细投资分析（至少300字）\n"
+        "7. 关键投资机会（列出5-8个）\n"
+        "8. 主要投资风险（列出3-5个）\n"
+        "9. 具体行动建议（包含仓位配置、止盈止损点位等，列出5-7条）\n"
+        "【输出格式】\n"
+        "请严格按照以下JSON格式输出，不要包含任何其他多余的解释文字：\n"
+        "{\n"
+        "    \"temperature_score\": 75.8,\n"
+        "    \"sentiment\": \"乐观\",\n"
+        "    \"sentiment_emoji\": \"😊\",\n"
+        "    \"investment_advice\": {\n"
+        "        \"overall_rating\": \"强烈看好\",\n"
+        "        \"risk_level\": \"中等风险\",\n"
+        "        \"recommendation\": \"建议增持\",\n"
+        "        \"detailed_analysis\": \"详细分析文本，至少300字...\",\n"
+        "        \"key_opportunities\": [\"机会1\", \"机会2\"],\n"
+        "        \"key_risks\": [\"风险1\", \"风险2\"],\n"
+        "        \"action_items\": [\"行动1\", \"行动2\"]\n"
+        "    },\n"
+        "    \"key_factors\": [\n"
+        "        {\"type\": \"positive\", \"category\": \"游戏业务\", \"title\": \"标题...\"},\n"
+        "        {\"type\": \"negative\", \"category\": \"政策监管\", \"title\": \"标题...\"}\n"
+        "    ],\n"
+        "    \"positive_count\": 10,\n"
+        "    \"negative_count\": 2,\n"
+        "    \"neutral_count\": 0\n"
+        "}\n"
+    )
