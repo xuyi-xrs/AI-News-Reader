@@ -1,28 +1,28 @@
 {
-  "temperature_score": 55.0,
-  "sentiment": "中性",
-  "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极13条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "temperature_score": 45.83,
+  "sentiment": "谨慎",
+  "sentiment_emoji": "😟",
+  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比9/60），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
   "key_factors": [
-    "✗ 国际贸易: Canada and India sign deal to cut or lower 95% of tariffs...",
-    "✗ 股市动态: Trump signs funding bill to avoid government shutdown...",
-    "✗ 货币政策: Stock selloff is 'a feature, not a bug' of rate hikes as the...",
-    "✓ 货币政策: 'Not crawl under your desk' situation, but Janus Henderson I...",
-    "✗ 综合财经: Buffett's death may leave Berkshire Hathaway more vulnerable..."
+    "✗ 货币政策: Wall Street Sell-Off : Stock Market Drops Sharply Amid Stick...",
+    "✓ 综合财经: Serbia steps up security as it seeks cause of arms factory e...",
+    "✓ 综合财经: Vance calls on all Fortune 100 CEOs to support Trump Account...",
+    "✗ 股市动态: US Stock Market This Week: Can Oracle and Micron Earnings St...",
+    "✗ 综合财经: Anthropic CEO Amodei says AI technology is 'unpredictable' a..."
   ],
-  "positive_count": 13,
-  "negative_count": 7,
-  "neutral_count": 40,
+  "positive_count": 4,
+  "negative_count": 9,
+  "neutral_count": 47,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-13T03:31:53.080230",
+  "analyzed_at": "2026-12-13T20:36:45.650709",
   "categories_distribution": {
-    "股市动态": 47,
-    "综合财经": 62,
-    "国际贸易": 4,
-    "货币政策": 12,
-    "大宗商品": 3,
+    "货币政策": 8,
+    "综合财经": 68,
+    "股市动态": 48,
     "经济数据": 6,
-    "外汇市场": 4
+    "国际贸易": 5,
+    "大宗商品": 2,
+    "外汇市场": 3
   },
   "ai_provider": "fallback_rules"
 }
