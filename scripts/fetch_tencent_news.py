@@ -41,7 +41,7 @@ RSS_FEEDS = [
     
     # --- 新增：国内权威财经/科技源 ---
     {'url': 'https://rss.sina.com.cn/finance/roll.xml', 'source': '新浪财经', 'country': 'China'},
-    {'url': 'https://36kr.com/feed', 'source': '36氪', 'country': 'China'}
+    {'url': 'https://36kr.com/feed', 'source': '36氪', 'country': 'China'},
     {'url': 'https://rsshub.app/cls/telegraph', 'source': '财联社电报', 'country': 'China'},
     {'url': 'https://rsshub.app/wallstreetcn/live', 'source': '华尔街见闻', 'country': 'China'},
     {'url': 'https://rsshub.app/eastmoney/report/stock', 'source': '东方财富研报', 'country': 'China'},
