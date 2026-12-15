@@ -1,28 +1,28 @@
 {
-  "temperature_score": 67.5,
+  "temperature_score": 52.5,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极25条，消极4条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极15条，消极12条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 经济数据: Are US Large-Cap Growth Stocks Going Out of Style? - Morning...",
-    "✓ 综合财经: The 'Big Short 2'? Why this hedge fund sees echoes of the do...",
-    "✓ 经济数据: India’s retail inflation jumps to 6.17% in November, undersh...",
-    "✗ 股市动态: A rare Wall Street bear predicts negative stock returns in 2...",
-    "✗ 综合财经: BP agrees $3.6 billion deal to end more than 60 years of Nor..."
+    "✓ 经济数据: Pay growth fails to outstrip price rises for first time in m...",
+    "✗ 经济数据: China’s investment on course for biggest annual drop...",
+    "✓ 股市动态: Asian Tech Stocks May Get Support From Oracle Beat: Markets ...",
+    "✓ 股市动态: Nvidia shares erase all gains since Jensen Huang returned as...",
+    "✗ 综合财经: Chinese borrowing costs sink to record lows as investors bet..."
   ],
-  "positive_count": 25,
-  "negative_count": 4,
-  "neutral_count": 31,
+  "positive_count": 15,
+  "negative_count": 12,
+  "neutral_count": 33,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-14T11:32:00.883316",
+  "analyzed_at": "2026-12-15T09:07:08.234221",
   "categories_distribution": {
-    "大宗商品": 3,
-    "股市动态": 54,
-    "经济数据": 8,
-    "综合财经": 63,
-    "货币政策": 4,
-    "国际贸易": 5,
-    "外汇市场": 3
+    "国际贸易": 8,
+    "经济数据": 7,
+    "股市动态": 58,
+    "综合财经": 58,
+    "外汇市场": 3,
+    "货币政策": 1,
+    "大宗商品": 2
   },
   "ai_provider": "fallback_rules"
 }
