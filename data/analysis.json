@@ -1,29 +1,29 @@
 {
-  "temperature_score": 59.17,
+  "temperature_score": 56.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极18条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极16条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Rory McIlroy to design 2031 Ryder Cup golf course in Spain ...",
-    "✓ 综合财经: Supreme Court to hear appeal of $83M verdict against Trump i...",
-    "✓ 经济数据: No boom, no bust: GM, Ford lose U.S. share as Cox forecasts ...",
-    "✗ 综合财经: WNBA MVP A'ja Wilson says the league needs a ‘player-first’ ...",
-    "✓ 综合财经: Google launches its most powerful cyber AI model as rival la..."
+    "✗ 货币政策: Dr. Oz missed ethics deadline, sold hospital bonds on day of...",
+    "✗ 股市动态: Uber snaps record losing streak as robotaxi pressure drags o...",
+    "✗ 股市动态: Banks’ record losing streak plunges sector into bear market....",
+    "✓ 股市动态: Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, E...",
+    "✗ 股市动态: Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clea..."
   ],
-  "positive_count": 18,
-  "negative_count": 7,
-  "neutral_count": 35,
+  "positive_count": 16,
+  "negative_count": 8,
+  "neutral_count": 36,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-16T16:28:56.537039",
+  "analyzed_at": "2026-12-16T23:38:24.621057",
   "categories_distribution": {
-    "综合财经": 56,
-    "外汇市场": 6,
-    "经济数据": 10,
-    "股市动态": 50,
-    "货币政策": 8,
-    "国际贸易": 6,
+    "股市动态": 54,
+    "综合财经": 62,
+    "货币政策": 4,
+    "国际贸易": 5,
     "数字货币": 1,
-    "大宗商品": 1
+    "大宗商品": 2,
+    "外汇市场": 4,
+    "经济数据": 8
   },
   "ai_provider": "fallback_rules"
 }
