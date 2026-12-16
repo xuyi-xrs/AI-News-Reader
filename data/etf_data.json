@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T20:45:16.119816",
+  "updated_at": "2026-12-16T12:46:07.625672",
   "etfs": [
     {
       "code": "159770",
@@ -8,29 +8,19 @@
       "realtime": {
         "code": "159770",
         "name": "机器人AI",
-        "open": 0.894,
-        "pre_close": 0.9,
-        "current": 0.912,
-        "high": 0.923,
-        "low": 0.892,
-        "volume": 200078600,
-        "amount": 182228562.1,
-        "date": "2026-12-15",
-        "time": "16:29:45",
-        "change": 0.012,
-        "change_percent": 1.33
+        "open": 0.906,
+        "pre_close": 0.912,
+        "current": 0.935,
+        "high": 0.947,
+        "low": 0.905,
+        "volume": 244081800,
+        "amount": 226998346.1,
+        "date": "2026-12-16",
+        "time": "15:35:00",
+        "change": 0.023,
+        "change_percent": 2.52
       },
       "historical": [
-        {
-          "date": "2026-12-02",
-          "open": 0.9,
-          "close": 0.904,
-          "high": 0.912,
-          "low": 0.892,
-          "volume": 1938947,
-          "amount": 175393397.1,
-          "change_percent": 1.12
-        },
         {
           "date": "2026-12-03",
           "open": 0.899,
@@ -120,27 +110,37 @@
           "volume": 2000786,
           "amount": 182228562.1,
           "change_percent": 1.33
+        },
+        {
+          "date": "2026-12-16",
+          "open": 0.906,
+          "close": 0.935,
+          "high": 0.947,
+          "low": 0.905,
+          "volume": 2440818,
+          "amount": 226998346.1,
+          "change_percent": 2.52
         }
       ],
       "indicators": {
-        "ma5": 0.897,
-        "ma10": 0.889,
-        "ma20": 0.865,
-        "rsi": 67.19,
+        "ma5": 0.906,
+        "ma10": 0.892,
+        "ma20": 0.87,
+        "rsi": 73.29,
         "macd": {
-          "dif": 0.0073,
-          "dea": 0.0059,
-          "macd": 0.0029
+          "dif": 0.0123,
+          "dea": 0.0098,
+          "macd": 0.0049
         },
         "bollinger": {
-          "upper": 0.944,
-          "middle": 0.865,
-          "lower": 0.786
+          "upper": 0.953,
+          "middle": 0.87,
+          "lower": 0.787
         },
-        "volume_change": 42.35
+        "volume_change": 21.99
       },
       "news": [],
-      "updated_at": "2026-12-15T20:45:08.389362"
+      "updated_at": "2026-12-16T12:45:58.192394"
     },
     {
       "code": "515860",
@@ -149,29 +149,19 @@
       "realtime": {
         "code": "515860",
         "name": "科技ETF嘉实",
-        "open": 1.64,
-        "pre_close": 1.651,
-        "current": 1.656,
-        "high": 1.666,
-        "low": 1.637,
-        "volume": 1407200,
-        "amount": 2327294.0,
-        "date": "2026-12-15",
-        "time": "15:00:02",
-        "change": 0.005,
-        "change_percent": 0.3
+        "open": 1.638,
+        "pre_close": 1.656,
+        "current": 1.672,
+        "high": 1.689,
+        "low": 1.635,
+        "volume": 5300800,
+        "amount": 8817109.0,
+        "date": "2026-12-16",
+        "time": "15:00:00",
+        "change": 0.016,
+        "change_percent": 0.97
       },
       "historical": [
-        {
-          "date": "2026-12-02",
-          "open": 1.7,
-          "close": 1.707,
-          "high": 1.719,
-          "low": 1.686,
-          "volume": 30513,
-          "amount": 5194996.0,
-          "change_percent": 1.31
-        },
         {
           "date": "2026-12-03",
           "open": 1.75,
@@ -261,27 +251,37 @@
           "volume": 14072,
           "amount": 2327294.0,
           "change_percent": 0.3
+        },
+        {
+          "date": "2026-12-16",
+          "open": 1.638,
+          "close": 1.672,
+          "high": 1.689,
+          "low": 1.635,
+          "volume": 53008,
+          "amount": 8817109.0,
+          "change_percent": 0.97
         }
       ],
       "indicators": {
-        "ma5": 1.654,
-        "ma10": 1.661,
-        "ma20": 1.635,
-        "rsi": 64.88,
+        "ma5": 1.658,
+        "ma10": 1.658,
+        "ma20": 1.638,
+        "rsi": 67.3,
         "macd": {
-          "dif": 0.0032,
-          "dea": 0.0025,
-          "macd": 0.0013
+          "dif": 0.0069,
+          "dea": 0.0055,
+          "macd": 0.0028
         },
         "bollinger": {
-          "upper": 1.741,
-          "middle": 1.635,
-          "lower": 1.528
+          "upper": 1.745,
+          "middle": 1.638,
+          "lower": 1.53
         },
-        "volume_change": -28.2
+        "volume_change": 276.69
       },
       "news": [],
-      "updated_at": "2026-12-15T20:45:16.119666"
+      "updated_at": "2026-12-16T12:46:07.625585"
     }
   ]
 }
