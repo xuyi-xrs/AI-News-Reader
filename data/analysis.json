@@ -1,27 +1,28 @@
 {
-  "temperature_score": 52.5,
+  "temperature_score": 59.17,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极18条，消极15条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极18条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Privately Held Start-Ups Like OpenAI Are Making Investors Ri...",
-    "✓ 国际贸易: Investors hunt for bonds poised to benefit from 2027 rate cu...",
-    "✓ 综合财经: Bootleggers sell access to Anthropic’s Claude in China...",
-    "✗ 股市动态: Nvidia stock halves from October’s record high...",
-    "✗ 货币政策: Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap..."
+    "✓ 综合财经: Rory McIlroy to design 2031 Ryder Cup golf course in Spain ...",
+    "✓ 综合财经: Supreme Court to hear appeal of $83M verdict against Trump i...",
+    "✓ 经济数据: No boom, no bust: GM, Ford lose U.S. share as Cox forecasts ...",
+    "✗ 综合财经: WNBA MVP A'ja Wilson says the league needs a ‘player-first’ ...",
+    "✓ 综合财经: Google launches its most powerful cyber AI model as rival la..."
   ],
   "positive_count": 18,
-  "negative_count": 15,
-  "neutral_count": 27,
+  "negative_count": 7,
+  "neutral_count": 35,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-16T05:23:34.885070",
+  "analyzed_at": "2026-12-16T16:28:56.537039",
   "categories_distribution": {
-    "综合财经": 53,
-    "外汇市场": 5,
-    "国际贸易": 8,
-    "股市动态": 53,
+    "综合财经": 56,
+    "外汇市场": 6,
+    "经济数据": 10,
+    "股市动态": 50,
     "货币政策": 8,
-    "经济数据": 9,
+    "国际贸易": 6,
+    "数字货币": 1,
     "大宗商品": 1
   },
   "ai_provider": "fallback_rules"
