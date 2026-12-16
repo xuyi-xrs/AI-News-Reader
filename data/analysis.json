@@ -2,27 +2,27 @@
   "temperature_score": 52.5,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极15条，消极12条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极18条，消极15条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 经济数据: Pay growth fails to outstrip price rises for first time in m...",
-    "✗ 经济数据: China’s investment on course for biggest annual drop...",
-    "✓ 股市动态: Asian Tech Stocks May Get Support From Oracle Beat: Markets ...",
-    "✓ 股市动态: Nvidia shares erase all gains since Jensen Huang returned as...",
-    "✗ 综合财经: Chinese borrowing costs sink to record lows as investors bet..."
+    "✓ 综合财经: Privately Held Start-Ups Like OpenAI Are Making Investors Ri...",
+    "✓ 国际贸易: Investors hunt for bonds poised to benefit from 2027 rate cu...",
+    "✓ 综合财经: Bootleggers sell access to Anthropic’s Claude in China...",
+    "✗ 股市动态: Nvidia stock halves from October’s record high...",
+    "✗ 货币政策: Asian Stocks Set to Drop as Fed Hike Bets Firm: Markets Wrap..."
   ],
-  "positive_count": 15,
-  "negative_count": 12,
-  "neutral_count": 33,
+  "positive_count": 18,
+  "negative_count": 15,
+  "neutral_count": 27,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-15T09:07:08.234221",
+  "analyzed_at": "2026-12-16T05:23:34.885070",
   "categories_distribution": {
+    "综合财经": 53,
+    "外汇市场": 5,
     "国际贸易": 8,
-    "经济数据": 7,
-    "股市动态": 58,
-    "综合财经": 58,
-    "外汇市场": 3,
-    "货币政策": 1,
-    "大宗商品": 2
+    "股市动态": 53,
+    "货币政策": 8,
+    "经济数据": 9,
+    "大宗商品": 1
   },
   "ai_provider": "fallback_rules"
 }
