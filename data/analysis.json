@@ -1,27 +1,28 @@
 {
-  "temperature_score": 60.83,
+  "temperature_score": 61.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极19条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极20条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: My £83 a year pension forecast was a shock - it's never too ...",
-    "✓ 货币政策: Surprise as interest rates left unchanged by Bank of England...",
-    "✓ 综合财经: TikTok fined €1.9bn and told to stop 'addictive features'...",
-    "✗ 股市动态: Stellantis hits fresh low as China competition bites, invest...",
-    "✗ 外汇市场: TikTok fined $2 billion by EU over ‘harmful’ addictive app d..."
+    "✗ 股市动态: Nike misses earnings and revenue estimates as sales drop in ...",
+    "✓ 股市动态: Constellation Energy Corp. stock rises Thursday, outperforms...",
+    "✓ 经济数据: Micron beats on earnings as revenue more than quadruples...",
+    "✓ 经济数据: Cyberattacks disrupt unemployment claims and payments. Here’...",
+    "✓ 股市动态: Stellantis stock rebounds as automaker ‘firmly denies’ plans..."
   ],
-  "positive_count": 19,
+  "positive_count": 20,
   "negative_count": 6,
-  "neutral_count": 35,
+  "neutral_count": 34,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-17T12:03:50.452364",
+  "analyzed_at": "2026-12-17T21:37:25.319211",
   "categories_distribution": {
-    "综合财经": 60,
-    "货币政策": 7,
-    "股市动态": 56,
-    "外汇市场": 3,
-    "经济数据": 10,
-    "国际贸易": 3
+    "股市动态": 54,
+    "综合财经": 56,
+    "经济数据": 7,
+    "大宗商品": 1,
+    "货币政策": 10,
+    "国际贸易": 6,
+    "外汇市场": 3
   },
   "ai_provider": "fallback_rules"
 }
