@@ -1,29 +1,29 @@
 {
-  "temperature_score": 56.67,
+  "temperature_score": 59.17,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极16条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极18条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
+    "✗ 经济数据: Singapore non-oil exports growth plunges in November, missin...",
+    "✓ 股市动态: Futures Rise Before Lutnick, Micron; Seven Stocks In Buy Are...",
+    "✓ 综合财经: The key questions US Commerce Secretary Lutnick could face o...",
     "✗ 货币政策: Dr. Oz missed ethics deadline, sold hospital bonds on day of...",
-    "✗ 股市动态: Uber snaps record losing streak as robotaxi pressure drags o...",
-    "✗ 股市动态: Banks’ record losing streak plunges sector into bear market....",
-    "✓ 股市动态: Stock Market Today, Dec. 16: Oracle Stock Jumps Nearly 4%, E...",
-    "✗ 股市动态: Stock Market Today, Dec. 16: Rocket Lab Falls After FCC Clea..."
+    "✓ 经济数据: Inside India newsletter: Trump wants a Boeing boom in India...."
   ],
-  "positive_count": 16,
-  "negative_count": 8,
-  "neutral_count": 36,
+  "positive_count": 18,
+  "negative_count": 7,
+  "neutral_count": 35,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-16T23:38:24.621057",
+  "analyzed_at": "2026-12-17T03:52:44.640183",
   "categories_distribution": {
+    "经济数据": 7,
+    "综合财经": 59,
     "股市动态": 54,
-    "综合财经": 62,
-    "货币政策": 4,
-    "国际贸易": 5,
+    "货币政策": 7,
+    "国际贸易": 4,
     "数字货币": 1,
     "大宗商品": 2,
-    "外汇市场": 4,
-    "经济数据": 8
+    "外汇市场": 4
   },
   "ai_provider": "fallback_rules"
 }
