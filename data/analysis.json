@@ -1,29 +1,27 @@
 {
-  "temperature_score": 59.17,
+  "temperature_score": 60.83,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极18条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极19条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 经济数据: Singapore non-oil exports growth plunges in November, missin...",
-    "✓ 股市动态: Futures Rise Before Lutnick, Micron; Seven Stocks In Buy Are...",
-    "✓ 综合财经: The key questions US Commerce Secretary Lutnick could face o...",
-    "✗ 货币政策: Dr. Oz missed ethics deadline, sold hospital bonds on day of...",
-    "✓ 经济数据: Inside India newsletter: Trump wants a Boeing boom in India...."
+    "✓ 综合财经: My £83 a year pension forecast was a shock - it's never too ...",
+    "✓ 货币政策: Surprise as interest rates left unchanged by Bank of England...",
+    "✓ 综合财经: TikTok fined €1.9bn and told to stop 'addictive features'...",
+    "✗ 股市动态: Stellantis hits fresh low as China competition bites, invest...",
+    "✗ 外汇市场: TikTok fined $2 billion by EU over ‘harmful’ addictive app d..."
   ],
-  "positive_count": 18,
-  "negative_count": 7,
+  "positive_count": 19,
+  "negative_count": 6,
   "neutral_count": 35,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-17T03:52:44.640183",
+  "analyzed_at": "2026-12-17T12:03:50.452364",
   "categories_distribution": {
-    "经济数据": 7,
-    "综合财经": 59,
-    "股市动态": 54,
+    "综合财经": 60,
     "货币政策": 7,
-    "国际贸易": 4,
-    "数字货币": 1,
-    "大宗商品": 2,
-    "外汇市场": 4
+    "股市动态": 56,
+    "外汇市场": 3,
+    "经济数据": 10,
+    "国际贸易": 3
   },
   "ai_provider": "fallback_rules"
 }
