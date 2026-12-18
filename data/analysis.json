@@ -1,29 +1,29 @@
 {
-  "temperature_score": 63.33,
+  "temperature_score": 62.5,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极26条，消极10条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极21条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 经济数据: Japan raises rates to fresh 31-year high as core inflation s...",
-    "✓ 数字货币: Crypto thefts soar past $9bn to new high, researchers say...",
-    "✓ 股市动态: Micron's beat-and-raise wasn't enough. What's hitting the st...",
-    "✗ 股市动态: Tech Futures Fall, Micron Tumbles After Big Market Rally - I...",
-    "✓ 股市动态: Renewed Support Predicted For China Stock Market - Nasdaq..."
+    "✓ 大宗商品: Brent oil holds near $90 as Iranian tanker attacks spread be...",
+    "✓ 股市动态: Micron earnings test tech-fueled stock market rally - CNBC...",
+    "✗ 股市动态: EU targets Netflix in crackdown on British loophole ...",
+    "✓ 股市动态: The stock market just staged a monster rally. Don't believe ...",
+    "✓ 综合财经: Flood of console sales for GTA 6 drives up UK retail activit..."
   ],
-  "positive_count": 26,
-  "negative_count": 10,
-  "neutral_count": 24,
+  "positive_count": 21,
+  "negative_count": 6,
+  "neutral_count": 33,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-18T03:09:43.830317",
+  "analyzed_at": "2026-12-18T11:45:40.540351",
   "categories_distribution": {
-    "经济数据": 9,
+    "大宗商品": 3,
+    "股市动态": 53,
+    "综合财经": 55,
+    "货币政策": 10,
+    "经济数据": 10,
     "数字货币": 1,
-    "股市动态": 58,
-    "综合财经": 56,
-    "外汇市场": 3,
-    "货币政策": 6,
-    "大宗商品": 1,
-    "国际贸易": 4
+    "外汇市场": 2,
+    "国际贸易": 3
   },
   "ai_provider": "fallback_rules"
 }
