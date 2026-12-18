@@ -1,28 +1,29 @@
 {
-  "temperature_score": 61.67,
+  "temperature_score": 63.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极20条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极26条，消极10条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 股市动态: Nike misses earnings and revenue estimates as sales drop in ...",
-    "✓ 股市动态: Constellation Energy Corp. stock rises Thursday, outperforms...",
-    "✓ 经济数据: Micron beats on earnings as revenue more than quadruples...",
-    "✓ 经济数据: Cyberattacks disrupt unemployment claims and payments. Here’...",
-    "✓ 股市动态: Stellantis stock rebounds as automaker ‘firmly denies’ plans..."
+    "✓ 经济数据: Japan raises rates to fresh 31-year high as core inflation s...",
+    "✓ 数字货币: Crypto thefts soar past $9bn to new high, researchers say...",
+    "✓ 股市动态: Micron's beat-and-raise wasn't enough. What's hitting the st...",
+    "✗ 股市动态: Tech Futures Fall, Micron Tumbles After Big Market Rally - I...",
+    "✓ 股市动态: Renewed Support Predicted For China Stock Market - Nasdaq..."
   ],
-  "positive_count": 20,
-  "negative_count": 6,
-  "neutral_count": 34,
+  "positive_count": 26,
+  "negative_count": 10,
+  "neutral_count": 24,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-17T21:37:25.319211",
+  "analyzed_at": "2026-12-18T03:09:43.830317",
   "categories_distribution": {
-    "股市动态": 54,
+    "经济数据": 9,
+    "数字货币": 1,
+    "股市动态": 58,
     "综合财经": 56,
-    "经济数据": 7,
+    "外汇市场": 3,
+    "货币政策": 6,
     "大宗商品": 1,
-    "货币政策": 10,
-    "国际贸易": 6,
-    "外汇市场": 3
+    "国际贸易": 4
   },
   "ai_provider": "fallback_rules"
 }
