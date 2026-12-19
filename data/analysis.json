@@ -1,28 +1,27 @@
 {
-  "temperature_score": 64.17,
+  "temperature_score": 58.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极23条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极18条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Germany’s Diehl family enters race for TK Elevator business...",
-    "✓ 经济数据: Late Christmas shopping surge 'essential' says retail associ...",
-    "✓ 股市动态: Could Christmas toys of yesteryear beat the stock market? - ...",
-    "✗ 股市动态: SEC Removes Two US Stock Market Rules, Targets Lower Trading...",
-    "✗ 股市动态: Prediction market odds of Lutnick leaving Commerce fall afte..."
+    "✗ 股市动态: If a Stock Market Crash Is Coming, This Is What the Late War...",
+    "✗ 股市动态: If a Stock Market Crash Is Coming, This Is What the Late War...",
+    "✓ 股市动态: Vance and Rubio pivot away from Trump as 2028 shadow campaig...",
+    "✓ 综合财经: Gen Zers nearing 30 feel ready to grow up. Will the world le...",
+    "✗ 股市动态: Astera Labs: The Market Is Missing Something Big - Seeking A..."
   ],
-  "positive_count": 23,
-  "negative_count": 6,
-  "neutral_count": 31,
+  "positive_count": 18,
+  "negative_count": 8,
+  "neutral_count": 34,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-19T11:13:38.203807",
+  "analyzed_at": "2026-12-19T16:14:45.717326",
   "categories_distribution": {
+    "股市动态": 62,
+    "综合财经": 52,
     "经济数据": 6,
-    "股市动态": 65,
-    "综合财经": 48,
     "国际贸易": 7,
-    "货币政策": 7,
-    "大宗商品": 1,
     "数字货币": 2,
+    "货币政策": 6,
     "外汇市场": 2
   },
   "ai_provider": "fallback_rules"
