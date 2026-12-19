@@ -1,28 +1,28 @@
 {
-  "temperature_score": 65.0,
+  "temperature_score": 68.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极24条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极27条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 股市动态: Micron offers year-end reassurance on AI buildout. But skept...",
-    "✓ 股市动态: Nasdaq Rises Again While Micron Gets Mauled: Stock Market To...",
-    "✓ 股市动态: US stocks extend gains after one-day surge...",
-    "✓ 货币政策: Kevin Warsh’s battle against inflation spells ‘tough love’ f...",
-    "✓ 综合财经: Citi duped by staff to take on client owned by sanctioned ba..."
+    "✓ 经济数据: Late Christmas shopping surge 'essential' says retail associ...",
+    "✗ 股市动态: Prediction market odds of Lutnick leaving Commerce fall afte...",
+    "✓ 股市动态: Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 R...",
+    "✓ 股市动态: HF Sinclair Corp. stock rises Friday, still underperforms ma...",
+    "✓ 股市动态: Anthropic soars 12% to close above $2 trillion market cap fo..."
   ],
-  "positive_count": 24,
-  "negative_count": 6,
-  "neutral_count": 30,
+  "positive_count": 27,
+  "negative_count": 5,
+  "neutral_count": 28,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-18T21:25:56.008372",
+  "analyzed_at": "2026-12-19T03:03:10.138452",
   "categories_distribution": {
-    "股市动态": 63,
-    "货币政策": 9,
+    "股市动态": 65,
     "综合财经": 49,
+    "经济数据": 5,
+    "国际贸易": 6,
+    "货币政策": 8,
     "大宗商品": 1,
     "数字货币": 2,
-    "国际贸易": 5,
-    "经济数据": 5,
     "外汇市场": 2
   },
   "ai_provider": "fallback_rules"
