@@ -1,28 +1,28 @@
 {
-  "temperature_score": 64.17,
+  "temperature_score": 57.5,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极22条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极16条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 股市动态: Champion Homes Is Doing Well In A Tough Market, But An Upgra...",
-    "✓ 股市动态: Wall Street bets on Chinese stock market recovery after brui...",
-    "✗ 股市动态: Worried About a Market Crash in 2027? These Dynamics Could B...",
-    "✓ 股市动态: Vance booed by Republican activists as 2028 shadow campaign ...",
-    "✓ 股市动态: Seahawks star QB rises in Fox Sports' latest QB stock market..."
+    "✗ 综合财经: OpenAI faces harsher demands from lenders as doubts about it...",
+    "✗ 股市动态: If the Stock Market Crashes, Warren Buffett Said This Is the...",
+    "✗ 股市动态: If the Stock Market Crashes, Warren Buffett Said This Is the...",
+    "✗ 股市动态: Campbell's (CPB) Stock Stays Cheap on Earnings After Its 47%...",
+    "✓ 综合财经: Dozens injured in Israel as anti-government protests turn vi..."
   ],
-  "positive_count": 22,
-  "negative_count": 5,
-  "neutral_count": 33,
+  "positive_count": 16,
+  "negative_count": 7,
+  "neutral_count": 37,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-20T02:48:14.172854",
+  "analyzed_at": "2026-12-20T11:22:56.291520",
   "categories_distribution": {
-    "股市动态": 61,
-    "综合财经": 51,
-    "经济数据": 6,
-    "国际贸易": 7,
+    "股市动态": 60,
+    "综合财经": 55,
+    "经济数据": 7,
+    "外汇市场": 3,
+    "国际贸易": 5,
     "数字货币": 2,
-    "货币政策": 6,
-    "外汇市场": 2
+    "货币政策": 6
   },
   "ai_provider": "fallback_rules"
 }
