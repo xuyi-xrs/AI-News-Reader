@@ -1,28 +1,28 @@
 {
-  "temperature_score": 55.83,
+  "temperature_score": 58.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极13条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极16条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 股市动态: The PCE Report Could Disrupt the Stock Market’s Holiday Calm...",
-    "✓ 股市动态: This Week’s Stock Market Rally May Not Last For Very Long - ...",
-    "✓ 货币政策: Dec. 31 is the deadline to sign up for a bigger federal stud...",
-    "✓ 股市动态: Chastened Stock Watchers Sees Rocky Path to Eventual Gains i...",
-    "✓ 经济数据: Running shoes are booming. Wall Street isn't sold..."
+    "✓ 综合财经: Is ‘Doomsday’ a big enough hit to save Disney’s ageing Aveng...",
+    "✓ 股市动态: Why MaxLinear Stock Surged 22.3% This Week - The Motley Fool...",
+    "✓ 货币政策: 3 big things we're watching in the holiday-shortened trading...",
+    "✓ 综合财经: 'Dunesday' shattered domestic box office records but didn't ...",
+    "✓ 综合财经: Record numbers of people fly home for Christmas  ..."
   ],
-  "positive_count": 13,
+  "positive_count": 16,
   "negative_count": 6,
-  "neutral_count": 41,
+  "neutral_count": 38,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-20T16:30:45.510128",
+  "analyzed_at": "2026-12-20T20:54:22.796784",
   "categories_distribution": {
-    "经济数据": 10,
-    "综合财经": 56,
-    "股市动态": 57,
+    "股市动态": 54,
+    "综合财经": 60,
+    "国际贸易": 5,
+    "经济数据": 11,
     "货币政策": 5,
     "外汇市场": 3,
-    "国际贸易": 4,
-    "数字货币": 2
+    "数字货币": 1
   },
   "ai_provider": "fallback_rules"
 }
