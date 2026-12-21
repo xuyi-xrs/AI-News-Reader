@@ -1,59 +1,75 @@
 {
-  "updated_at": "2026-12-18T14:14:43.842672",
+  "updated_at": "2026-12-21T07:41:30.857656",
   "analysis": [
     {
       "code": "159770",
       "name": "机器人ETF",
       "sentiment": {
-        "score": 37,
-        "sentiment": "偏空",
-        "emoji": "😟"
+        "score": 92,
+        "sentiment": "强烈看多",
+        "emoji": "🚀"
       },
       "signal": {
-        "action": "建议持有",
-        "action_code": "hold",
-        "confidence": 60,
-        "buy_signals": 0,
-        "sell_signals": 2
+        "action": "建议买入",
+        "action_code": "buy",
+        "confidence": 75,
+        "buy_signals": 4,
+        "sell_signals": 1
       },
       "risks": [
         {
           "level": "medium",
-          "type": "估值风险",
-          "description": "价格突破布林带上轨，短期涨幅过大，注意回调风险"
+          "type": "情绪过热",
+          "description": "市场情绪过于乐观，需警惕情绪反转带来的风险"
         }
       ],
       "realtime": {
         "code": "159770",
         "name": "机器人AI",
-        "open": 0.94,
-        "pre_close": 0.93,
-        "current": 0.911,
-        "high": 0.945,
-        "low": 0.908,
-        "volume": 172312843,
-        "amount": 158871822.662,
-        "date": "2026-12-18",
+        "open": 0.915,
+        "pre_close": 0.911,
+        "current": 0.943,
+        "high": 0.954,
+        "low": 0.913,
+        "volume": 163972315,
+        "amount": 153701348.029,
+        "date": "2026-12-21",
         "time": "15:35:30",
-        "change": -0.019,
-        "change_percent": -2.04
+        "change": 0.032,
+        "change_percent": 3.51
       },
-      "indicators": {}
+      "indicators": {
+        "ma5": 0.926,
+        "ma10": 0.908,
+        "ma20": 0.886,
+        "rsi": 61.72,
+        "macd": {
+          "dif": 0.0214,
+          "dea": 0.0171,
+          "macd": 0.0086
+        },
+        "bollinger": {
+          "upper": 0.966,
+          "middle": 0.886,
+          "lower": 0.806
+        },
+        "volume_change": -4.84
+      }
     },
     {
       "code": "515860",
       "name": "信创ETF",
       "sentiment": {
-        "score": 44,
-        "sentiment": "中性",
-        "emoji": "😐"
+        "score": 60,
+        "sentiment": "看多",
+        "emoji": "📈"
       },
       "signal": {
         "action": "建议持有",
         "action_code": "hold",
         "confidence": 60,
-        "buy_signals": 0,
-        "sell_signals": 2
+        "buy_signals": 1,
+        "sell_signals": 1
       },
       "risks": [
         {
@@ -65,17 +81,17 @@
       "realtime": {
         "code": "515860",
         "name": "科技ETF嘉实",
-        "open": 1.681,
-        "pre_close": 1.68,
-        "current": 1.662,
-        "high": 1.719,
-        "low": 1.656,
-        "volume": 1503300,
-        "amount": 2517707.0,
-        "date": "2026-12-18",
-        "time": "15:00:01",
-        "change": -0.018,
-        "change_percent": -1.07
+        "open": 1.666,
+        "pre_close": 1.662,
+        "current": 1.674,
+        "high": 1.684,
+        "low": 1.666,
+        "volume": 1848700,
+        "amount": 3098179.0,
+        "date": "2026-12-21",
+        "time": "15:00:02",
+        "change": 0.012,
+        "change_percent": 0.72
       },
       "indicators": {}
     }
@@ -83,8 +99,8 @@
   "ai_analysis": null,
   "summary": {
     "total_etfs": 2,
-    "buy_count": 0,
-    "hold_count": 2,
+    "buy_count": 1,
+    "hold_count": 1,
     "sell_count": 0
   }
 }
