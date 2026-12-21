@@ -1,28 +1,28 @@
 {
-  "temperature_score": 55.83,
+  "temperature_score": 66.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极13条，消极6条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极25条，消极5条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 股市动态: OpenAI shuts down experimental model after agents create an ...",
-    "✓ 股市动态: US Stock Market prediction: S&P 500, Dow Jones, Nasdaq set f...",
-    "✓ 综合财经: Futures Due; 17 New Buys After Big 3-Day Rally - Investor's ...",
-    "✗ 股市动态: If Another Stock Market Crash Arrives, History Says What the...",
-    "✓ 综合财经: Is ‘Doomsday’ a big enough hit to save Disney’s ageing Aveng..."
+    "✓ 国际贸易: China threatens 'measures' against US laws to restrict AI ch...",
+    "✓ 货币政策: US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odd...",
+    "✗ 股市动态: How wealthy investors use stock-market volatility to save on...",
+    "✓ 股市动态: No. 1 Stock Market in 2026 Gets Surprise Lift From Euro Adop...",
+    "✗ 股市动态: Posthaste: What a U.S. stock meltdown could do to Canada’s e..."
   ],
-  "positive_count": 13,
-  "negative_count": 6,
-  "neutral_count": 41,
+  "positive_count": 25,
+  "negative_count": 5,
+  "neutral_count": 30,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-21T03:04:45.387001",
+  "analyzed_at": "2026-12-21T13:48:24.558236",
   "categories_distribution": {
-    "股市动态": 52,
-    "综合财经": 61,
-    "经济数据": 11,
-    "货币政策": 6,
-    "国际贸易": 5,
-    "外汇市场": 3,
-    "数字货币": 1
+    "股市动态": 53,
+    "国际贸易": 3,
+    "货币政策": 8,
+    "经济数据": 12,
+    "综合财经": 59,
+    "数字货币": 1,
+    "外汇市场": 2
   },
   "ai_provider": "fallback_rules"
 }
