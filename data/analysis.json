@@ -1,28 +1,28 @@
 {
-  "temperature_score": 65.83,
+  "temperature_score": 58.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极27条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极22条，消极12条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
     "✓ 股市动态: Congress passes bill to ban prediction market event contract...",
-    "✗ 股市动态: Jim Cramer breaks down the catalysts behind Wall Street’s re...",
-    "✓ 国际贸易: US lawmakers vote for sweeping controls on AI chip exports t...",
-    "✓ 股市动态: Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Mark...",
-    "✗ 国际贸易: US Congress passes AI chip export restrictions in wake of Nv..."
+    "✓ 综合财经: Bank of Korea fights plan to move it out of Seoul...",
+    "✗ 股市动态: Indian stocks reverse all of year’s losses on ‘anti-AI trade...",
+    "✗ 外汇市场: US Congress passes AI chip export restrictions in wake of Nv...",
+    "✓ 综合财经: India looks to increase foreign ownership in public sector b..."
   ],
-  "positive_count": 27,
-  "negative_count": 8,
-  "neutral_count": 25,
+  "positive_count": 22,
+  "negative_count": 12,
+  "neutral_count": 26,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-21T23:54:30.577634",
+  "analyzed_at": "2026-12-22T04:50:06.016731",
   "categories_distribution": {
     "股市动态": 62,
-    "综合财经": 54,
-    "国际贸易": 4,
-    "经济数据": 10,
-    "货币政策": 5,
-    "数字货币": 1,
-    "外汇市场": 2
+    "综合财经": 55,
+    "外汇市场": 3,
+    "国际贸易": 2,
+    "经济数据": 11,
+    "货币政策": 4,
+    "数字货币": 1
   },
   "ai_provider": "fallback_rules"
 }
