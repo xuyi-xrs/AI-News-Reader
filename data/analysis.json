@@ -1,28 +1,27 @@
 {
-  "temperature_score": 55.83,
+  "temperature_score": 50.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极15条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极13条，消极13条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 股市动态: Harley-Davidson Inc. stock rises Tuesday, outperforms market...",
-    "✗ 股市动态: Chip stocks fall on US export curbs ...",
-    "✗ 股市动态: Stock Market Today, Dec. 22: Nvidia Slides After Congress Pa...",
-    "✓ 国际贸易: Trump leaves open whether he’ll sign AI chip export control ...",
-    "✗ 股市动态: Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI..."
+    "✗ 货币政策: Dow Jones Futures: Market Falls From Key Levels As Nvidia, A...",
+    "✓ 综合财经: Trump says 'no immediate plan' for new military action again...",
+    "✗ 股市动态: Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wra...",
+    "✗ 股市动态: Tech Shares May Drag Taiwan Stock Market Lower - Nasdaq...",
+    "✗ 股市动态: Why Flowers Foods Stock Trounced the Market on Tuesday - Yah..."
   ],
-  "positive_count": 15,
-  "negative_count": 8,
-  "neutral_count": 37,
+  "positive_count": 13,
+  "negative_count": 13,
+  "neutral_count": 34,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-22T22:37:37.486228",
+  "analyzed_at": "2026-12-23T03:59:02.401654",
   "categories_distribution": {
-    "股市动态": 57,
-    "国际贸易": 6,
     "货币政策": 4,
-    "综合财经": 62,
-    "经济数据": 6,
-    "外汇市场": 4,
-    "数字货币": 1
+    "综合财经": 61,
+    "股市动态": 60,
+    "经济数据": 5,
+    "国际贸易": 4,
+    "外汇市场": 4
   },
   "ai_provider": "fallback_rules"
 }
