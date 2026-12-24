@@ -1,29 +1,29 @@
 {
-  "temperature_score": 65.83,
+  "temperature_score": 63.33,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极26条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极26条，消极10条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Trump signs farm bill into law, shoring up ag safety net and...",
-    "✓ 股市动态: Aurora Cannabis Inc. stock rises Wednesday, outperforms mark...",
-    "✓ 股市动态: Stock Market Today, Dec. 23: Space Exploration Technologies ...",
-    "✓ 股市动态: Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sent...",
-    "✓ 大宗商品: Stake in Golden State Warriors parent company being sold at ..."
+    "✓ 综合财经: South Korea's 'divorce of the century' closes as court confi...",
+    "✗ 货币政策: Indian shares may open lower as US inflation data reinforces...",
+    "✗ 股市动态: Thai Stock Market May Reverse Wednesday's Losses - Nasdaq...",
+    "✓ 股市动态: Dow Jones Futures Rise: Stocks Rally On China Trade Truce; A...",
+    "✗ 综合财经: China’s robot takeover..."
   ],
   "positive_count": 26,
-  "negative_count": 7,
-  "neutral_count": 27,
+  "negative_count": 10,
+  "neutral_count": 24,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-23T22:29:59.239116",
+  "analyzed_at": "2026-12-24T04:03:47.748032",
   "categories_distribution": {
-    "综合财经": 56,
-    "股市动态": 53,
-    "国际贸易": 5,
-    "大宗商品": 2,
-    "经济数据": 9,
-    "货币政策": 8,
+    "综合财经": 53,
+    "货币政策": 6,
+    "股市动态": 59,
+    "经济数据": 10,
+    "国际贸易": 6,
+    "大宗商品": 1,
     "数字货币": 3,
-    "外汇市场": 2
+    "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
 }
