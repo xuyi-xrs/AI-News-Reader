@@ -1,29 +1,29 @@
 {
-  "temperature_score": 55.83,
+  "temperature_score": 50.83,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极14条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极12条，消极11条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 综合财经: Russia launches missile strikes on Ukraine as ceasefire ends...",
-    "✓ 股市动态: Stock Market Today: Santa Rally Starts With a Trade Truce, b...",
-    "✓ 股市动态: The big stock market surprise of 2026 is not what you think ...",
-    "✗ 股市动态: Alphabet Stock Is Down About 27% From Its Record. Here's Whe...",
-    "✓ 股市动态: Economy And Stock Market Outlook For 2027 (Upgrade) - Seekin..."
+    "✗ 综合财经: If a Recession Is Coming, History Says This Is the Single Be...",
+    "✓ 股市动态: Coinbase CEO Brian Armstrong Takes On Stock Exchanges With T...",
+    "✓ 股市动态: Why USA Rare Earth Stock Surged 19.7% This Week - The Motley...",
+    "✗ 股市动态: Boxing Day sales footfall down 11% year on year...",
+    "✗ 综合财经: Watch: Are Boxing Day sales as popular as they used to be?..."
   ],
-  "positive_count": 14,
-  "negative_count": 7,
-  "neutral_count": 39,
+  "positive_count": 12,
+  "negative_count": 11,
+  "neutral_count": 37,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-26T12:06:38.165323",
+  "analyzed_at": "2026-12-26T21:13:28.644565",
   "categories_distribution": {
+    "综合财经": 55,
     "股市动态": 59,
-    "货币政策": 7,
-    "综合财经": 53,
+    "货币政策": 6,
     "经济数据": 7,
     "外汇市场": 2,
     "国际贸易": 6,
     "大宗商品": 3,
-    "数字货币": 2
+    "数字货币": 1
   },
   "ai_provider": "fallback_rules"
 }
