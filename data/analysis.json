@@ -1,29 +1,29 @@
 {
-  "temperature_score": 50.83,
+  "temperature_score": 55.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极11条，消极10条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极13条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Forget humanoids for routine factory work, says Japanese rob...",
-    "✗ 股市动态: Stocks Have Plunged in December. Here's What Long-Term Inves...",
-    "✗ 货币政策: The bond market is warning China’s economy is in ‘freefall’ ...",
-    "✗ 综合财经: If a Recession Is Coming, History Says This Is the Single Be...",
-    "✓ 股市动态: Coinbase CEO Brian Armstrong Takes On Stock Exchanges With T..."
+    "✓ 股市动态: The stock market's biggest 2027 trap could be hiding behind ...",
+    "✓ 综合财经: Israel kills Hizbollah commander as protests flare against E...",
+    "✓ 货币政策: Federal Reserve takes its fight against inflation into 2027 ...",
+    "✓ 综合财经: The woman who went from bankruptcy to helping others with mo...",
+    "✓ 股市动态: China securities group urges coordinated support to stabiliz..."
   ],
-  "positive_count": 11,
-  "negative_count": 10,
-  "neutral_count": 39,
+  "positive_count": 13,
+  "negative_count": 7,
+  "neutral_count": 40,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-27T03:23:06.641376",
+  "analyzed_at": "2026-12-27T12:20:36.171646",
   "categories_distribution": {
+    "股市动态": 59,
     "综合财经": 56,
-    "股市动态": 56,
     "货币政策": 7,
     "经济数据": 6,
-    "外汇市场": 2,
     "国际贸易": 6,
     "大宗商品": 3,
-    "数字货币": 1
+    "数字货币": 1,
+    "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
 }
