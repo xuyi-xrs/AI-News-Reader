@@ -1,29 +1,29 @@
 {
-  "temperature_score": 56.67,
+  "temperature_score": 60.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极17条，消极9条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极19条，消极7条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 股市动态: If a Stock Market Crash Hits in 2027, These Healthcare Stock...",
+    "✓ 综合财经: Trump says U.S. launched a ‘precision strike’ against Cuba...",
+    "✗ 股市动态: US Stock Market Today: S&P 500, Dow In Red Amid Cuba Tension...",
     "✗ 货币政策: The Federal Reserve is the 'most dangerous enemy' of the U.S...",
-    "✓ 经济数据: Japan’s megabanks are betting billions on India’s credit boo...",
-    "✓ 股市动态: Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets ...",
-    "✓ 综合财经: Asia’s year in review: Who had it best — and who had it wors..."
+    "✗ 股市动态: If the Stock Market Sinks in 2027, Here's the 1 Move I'm Mak...",
+    "✗ 综合财经: Trump to speak after US strike on Cuba..."
   ],
-  "positive_count": 17,
-  "negative_count": 9,
+  "positive_count": 19,
+  "negative_count": 7,
   "neutral_count": 34,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-28T03:52:30.582286",
+  "analyzed_at": "2026-12-28T15:05:06.966978",
   "categories_distribution": {
-    "综合财经": 51,
-    "股市动态": 61,
-    "货币政策": 5,
-    "经济数据": 5,
-    "国际贸易": 9,
-    "大宗商品": 4,
-    "数字货币": 1,
-    "外汇市场": 1
+    "综合财经": 57,
+    "股市动态": 57,
+    "货币政策": 4,
+    "国际贸易": 10,
+    "经济数据": 6,
+    "外汇市场": 2,
+    "大宗商品": 1,
+    "数字货币": 1
   },
   "ai_provider": "fallback_rules"
 }
