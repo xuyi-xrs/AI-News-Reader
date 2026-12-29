@@ -1,29 +1,29 @@
 {
-  "temperature_score": 46.67,
+  "temperature_score": 48.33,
   "sentiment": "谨慎",
   "sentiment_emoji": "😟",
-  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比15/60），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
+  "analysis_text": "当前全球经济新闻偏向消极（消极新闻占比10/60），市场存在较多不确定性。建议降低风险敞口，增加防御性资产配置，如债券、黄金等避险资产。",
   "key_factors": [
-    "✗ 股市动态: Chinese stock markets hit by ‘absolutely brutal’ tech sell-o...",
-    "✓ 股市动态: Upland Software, Inc. Common Stock Begins Trading on the OTC...",
-    "✓ 大宗商品: The Iran war tested crypto. Here's how Dubai and bitcoin far...",
-    "✗ 综合财经: Cuba’s president leads anti-US rallies in Havana...",
-    "✗ 股市动态: Stock Market Today, Dec. 28: UWM Holdings Rises but Remains ..."
+    "✓ 综合财经: Starbucks to test new food items in 2027 as turnaround gains...",
+    "✗ 股市动态: Kraft Heinz: High Yield With A Turnaround The Market Is Miss...",
+    "✗ 股市动态: S&P 500 and Nasdaq-100: Tech Weakness Tests Stock Market Buy...",
+    "✓ 货币政策: Treasury yields rise, leaving 10-year yield above 5%, as inv...",
+    "✓ 综合财经: World leaders intensify condemnation of US strikes on Cuba ..."
   ],
-  "positive_count": 11,
-  "negative_count": 15,
-  "neutral_count": 34,
+  "positive_count": 8,
+  "negative_count": 10,
+  "neutral_count": 42,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-29T01:22:00.887713",
+  "analyzed_at": "2026-12-29T14:12:27.581183",
   "categories_distribution": {
-    "综合财经": 52,
-    "股市动态": 62,
-    "大宗商品": 2,
+    "股市动态": 56,
+    "综合财经": 54,
+    "货币政策": 7,
     "经济数据": 6,
-    "货币政策": 4,
-    "国际贸易": 9,
-    "外汇市场": 2,
-    "数字货币": 1
+    "大宗商品": 3,
+    "国际贸易": 10,
+    "数字货币": 1,
+    "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
 }
