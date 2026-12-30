@@ -1,26 +1,27 @@
 {
-  "temperature_score": 56.67,
+  "temperature_score": 51.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极16条，消极8条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极13条，消极11条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 货币政策: Bombshell court ruling takes down one of crypto’s hottest tr...",
-    "✗ 综合财经: Trump's Cuba strikes raise stakes for Rubio in 2028...",
-    "✗ 股市动态: Gucci owner shares fall after its boss said they 'milk' big ...",
-    "✓ 股市动态: Dow Jones Futures Rise, No. 1 Cybersecurity Group Keeps Runn...",
-    "✗ 股市动态: Joby Stock Could Fall Further If The Market Turns - Yahoo Fi..."
+    "✗ 股市动态: Stock Market Today, Dec. 30: Opendoor Slides as Rate Concern...",
+    "✓ 综合财经: Snap agrees to pay up to $500 million in settlement with sta...",
+    "✗ 货币政策: Asian Stock Set to Drop After Hawkish Fed Minutes: Markets W...",
+    "✗ 股市动态: Stock Market Today, Dec. 30: Grab Falls to 12-Month Low on H...",
+    "✗ 货币政策: US stock market today: Dow Jones and S&P 500 declined as Fed..."
   ],
-  "positive_count": 16,
-  "negative_count": 8,
+  "positive_count": 13,
+  "negative_count": 11,
   "neutral_count": 36,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-30T13:23:40.048623",
+  "analyzed_at": "2026-12-30T23:05:20.099424",
   "categories_distribution": {
-    "货币政策": 7,
-    "综合财经": 55,
-    "股市动态": 62,
-    "国际贸易": 9,
+    "股市动态": 56,
+    "综合财经": 59,
+    "货币政策": 11,
     "经济数据": 4,
+    "大宗商品": 2,
+    "国际贸易": 6,
     "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
