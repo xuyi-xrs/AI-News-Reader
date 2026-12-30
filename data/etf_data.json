@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:42:38.811952",
+  "updated_at": "2026-12-30T08:21:29.693759",
   "etfs": [
     {
       "code": "159770",
@@ -8,139 +8,22 @@
       "realtime": {
         "code": "159770",
         "name": "机器人AI",
-        "open": 0.916,
-        "pre_close": 0.916,
-        "current": 0.923,
-        "high": 0.936,
-        "low": 0.91,
-        "volume": 160846419,
-        "amount": 148230295.682,
-        "date": "2026-12-29",
+        "open": 0.922,
+        "pre_close": 0.923,
+        "current": 0.9,
+        "high": 0.922,
+        "low": 0.893,
+        "volume": 142776570,
+        "amount": 128937349.63,
+        "date": "2026-12-30",
         "time": "15:35:30",
-        "change": 0.007,
-        "change_percent": 0.76
+        "change": -0.023,
+        "change_percent": -2.49
       },
-      "historical": [
-        {
-          "date": "2026-12-16",
-          "open": 0.906,
-          "close": 0.935,
-          "high": 0.947,
-          "low": 0.905,
-          "volume": 2440818,
-          "amount": 226998346.1,
-          "change_percent": 2.52
-        },
-        {
-          "date": "2026-12-17",
-          "open": 0.935,
-          "close": 0.93,
-          "high": 0.957,
-          "low": 0.93,
-          "volume": 1744651,
-          "amount": 164369266.56,
-          "change_percent": -0.53
-        },
-        {
-          "date": "2026-12-18",
-          "open": 0.94,
-          "close": 0.911,
-          "high": 0.945,
-          "low": 0.908,
-          "volume": 1723128,
-          "amount": 158871822.662,
-          "change_percent": -2.04
-        },
-        {
-          "date": "2026-12-21",
-          "open": 0.915,
-          "close": 0.943,
-          "high": 0.954,
-          "low": 0.913,
-          "volume": 1639723,
-          "amount": 153701348.029,
-          "change_percent": 3.51
-        },
-        {
-          "date": "2026-12-22",
-          "open": 0.941,
-          "close": 0.937,
-          "high": 0.959,
-          "low": 0.934,
-          "volume": 1618780,
-          "amount": 153288386.8,
-          "change_percent": -0.64
-        },
-        {
-          "date": "2026-12-23",
-          "open": 0.93,
-          "close": 0.91,
-          "high": 0.938,
-          "low": 0.905,
-          "volume": 1319684,
-          "amount": 121457532.0,
-          "change_percent": -2.88
-        },
-        {
-          "date": "2026-12-24",
-          "open": 0.915,
-          "close": 0.956,
-          "high": 0.967,
-          "low": 0.914,
-          "volume": 2690048,
-          "amount": 255111530.366,
-          "change_percent": 5.05
-        },
-        {
-          "date": "2026-12-25",
-          "open": 0.952,
-          "close": 0.932,
-          "high": 0.96,
-          "low": 0.927,
-          "volume": 1782537,
-          "amount": 167776035.944,
-          "change_percent": -2.51
-        },
-        {
-          "date": "2026-12-28",
-          "open": 0.923,
-          "close": 0.916,
-          "high": 0.931,
-          "low": 0.908,
-          "volume": 1637445,
-          "amount": 150894714.9,
-          "change_percent": -1.72
-        },
-        {
-          "date": "2026-12-29",
-          "open": 0.916,
-          "close": 0.923,
-          "high": 0.936,
-          "low": 0.91,
-          "volume": 1608464,
-          "amount": 148230295.682,
-          "change_percent": 0.76
-        }
-      ],
-      "indicators": {
-        "ma5": 0.927,
-        "ma10": 0.929,
-        "ma20": 0.909,
-        "rsi": 58.01,
-        "macd": {
-          "dif": 0.0264,
-          "dea": 0.0211,
-          "macd": 0.0105
-        },
-        "bollinger": {
-          "upper": 0.96,
-          "middle": 0.909,
-          "lower": 0.857
-        },
-        "volume_change": -1.77
-      },
+      "historical": [],
+      "indicators": {},
       "news": [],
-      "updated_at": "2026-12-29T08:42:31.972320"
+      "updated_at": "2026-12-30T08:21:23.164338"
     },
     {
       "code": "515860",
@@ -149,139 +32,22 @@
       "realtime": {
         "code": "515860",
         "name": "科技ETF嘉实",
-        "open": 1.553,
-        "pre_close": 1.544,
-        "current": 1.553,
-        "high": 1.572,
-        "low": 1.548,
-        "volume": 1999700,
-        "amount": 3114575.0,
-        "date": "2026-12-29",
-        "time": "15:00:01",
-        "change": 0.009,
-        "change_percent": 0.58
+        "open": 1.55,
+        "pre_close": 1.553,
+        "current": 1.547,
+        "high": 1.56,
+        "low": 1.529,
+        "volume": 4461100,
+        "amount": 6893220.0,
+        "date": "2026-12-30",
+        "time": "15:00:02",
+        "change": -0.006,
+        "change_percent": -0.39
       },
-      "historical": [
-        {
-          "date": "2026-12-16",
-          "open": 1.638,
-          "close": 1.672,
-          "high": 1.689,
-          "low": 1.635,
-          "volume": 53008,
-          "amount": 8817109.0,
-          "change_percent": 0.97
-        },
-        {
-          "date": "2026-12-17",
-          "open": 1.67,
-          "close": 1.68,
-          "high": 1.707,
-          "low": 1.67,
-          "volume": 15476,
-          "amount": 2617226.0,
-          "change_percent": 0.48
-        },
-        {
-          "date": "2026-12-18",
-          "open": 1.681,
-          "close": 1.662,
-          "high": 1.719,
-          "low": 1.656,
-          "volume": 15033,
-          "amount": 2517707.0,
-          "change_percent": -1.07
-        },
-        {
-          "date": "2026-12-21",
-          "open": 1.666,
-          "close": 1.674,
-          "high": 1.684,
-          "low": 1.666,
-          "volume": 18487,
-          "amount": 3098179.0,
-          "change_percent": 0.72
-        },
-        {
-          "date": "2026-12-22",
-          "open": 1.661,
-          "close": 1.611,
-          "high": 1.675,
-          "low": 1.611,
-          "volume": 12501,
-          "amount": 2044503.0,
-          "change_percent": -3.76
-        },
-        {
-          "date": "2026-12-23",
-          "open": 1.611,
-          "close": 1.569,
-          "high": 1.612,
-          "low": 1.565,
-          "volume": 14409,
-          "amount": 2303701.0,
-          "change_percent": -2.61
-        },
-        {
-          "date": "2026-12-24",
-          "open": 1.569,
-          "close": 1.579,
-          "high": 1.59,
-          "low": 1.569,
-          "volume": 22939,
-          "amount": 3618616.0,
-          "change_percent": 0.64
-        },
-        {
-          "date": "2026-12-25",
-          "open": 1.613,
-          "close": 1.541,
-          "high": 1.613,
-          "low": 1.54,
-          "volume": 31503,
-          "amount": 4911240.0,
-          "change_percent": -2.41
-        },
-        {
-          "date": "2026-12-28",
-          "open": 1.54,
-          "close": 1.544,
-          "high": 1.56,
-          "low": 1.528,
-          "volume": 42288,
-          "amount": 6536868.0,
-          "change_percent": 0.19
-        },
-        {
-          "date": "2026-12-29",
-          "open": 1.553,
-          "close": 1.553,
-          "high": 1.572,
-          "low": 1.548,
-          "volume": 19997,
-          "amount": 3114575.0,
-          "change_percent": 0.58
-        }
-      ],
-      "indicators": {
-        "ma5": 1.557,
-        "ma10": 1.609,
-        "ma20": 1.635,
-        "rsi": 30.92,
-        "macd": {
-          "dif": -0.0183,
-          "dea": -0.0146,
-          "macd": -0.0073
-        },
-        "bollinger": {
-          "upper": 1.734,
-          "middle": 1.635,
-          "lower": 1.536
-        },
-        "volume_change": -52.71
-      },
+      "historical": [],
+      "indicators": {},
       "news": [],
-      "updated_at": "2026-12-29T08:42:38.811817"
+      "updated_at": "2026-12-30T08:21:29.693620"
     }
   ]
 }

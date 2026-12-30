@@ -1,127 +1,90 @@
 {
-  "updated_at": "2026-12-29T08:42:38.947937",
+  "updated_at": "2026-12-30T08:21:29.802586",
   "analysis": [
     {
       "code": "159770",
       "name": "机器人ETF",
       "sentiment": {
-        "score": 75,
-        "sentiment": "强烈看多",
-        "emoji": "🚀"
+        "score": 37,
+        "sentiment": "偏空",
+        "emoji": "😟"
       },
       "signal": {
-        "action": "建议买入",
-        "action_code": "buy",
-        "confidence": 75,
-        "buy_signals": 4,
-        "sell_signals": 0
+        "action": "建议持有",
+        "action_code": "hold",
+        "confidence": 60,
+        "buy_signals": 0,
+        "sell_signals": 2
       },
       "risks": [
         {
-          "level": "low",
-          "type": "常规风险",
-          "description": "当前无明显技术风险，但仍需关注市场整体走势和政策变化"
+          "level": "medium",
+          "type": "估值风险",
+          "description": "价格突破布林带上轨，短期涨幅过大，注意回调风险"
         }
       ],
       "realtime": {
         "code": "159770",
         "name": "机器人AI",
-        "open": 0.916,
-        "pre_close": 0.916,
-        "current": 0.923,
-        "high": 0.936,
-        "low": 0.91,
-        "volume": 160846419,
-        "amount": 148230295.682,
-        "date": "2026-12-29",
+        "open": 0.922,
+        "pre_close": 0.923,
+        "current": 0.9,
+        "high": 0.922,
+        "low": 0.893,
+        "volume": 142776570,
+        "amount": 128937349.63,
+        "date": "2026-12-30",
         "time": "15:35:30",
-        "change": 0.007,
-        "change_percent": 0.76
+        "change": -0.023,
+        "change_percent": -2.49
       },
-      "indicators": {
-        "ma5": 0.927,
-        "ma10": 0.929,
-        "ma20": 0.909,
-        "rsi": 58.01,
-        "macd": {
-          "dif": 0.0264,
-          "dea": 0.0211,
-          "macd": 0.0105
-        },
-        "bollinger": {
-          "upper": 0.96,
-          "middle": 0.909,
-          "lower": 0.857
-        },
-        "volume_change": -1.77
-      }
+      "indicators": {}
     },
     {
       "code": "515860",
       "name": "信创ETF",
       "sentiment": {
-        "score": 45,
+        "score": 44,
         "sentiment": "中性",
         "emoji": "😐"
       },
       "signal": {
-        "action": "建议减仓",
-        "action_code": "reduce",
-        "confidence": 70,
-        "buy_signals": 1,
-        "sell_signals": 3
+        "action": "建议持有",
+        "action_code": "hold",
+        "confidence": 60,
+        "buy_signals": 0,
+        "sell_signals": 2
       },
       "risks": [
         {
-          "level": "high",
-          "type": "趋势风险",
-          "description": "均线呈空头排列，下跌趋势明显，不建议抄底"
-        },
-        {
           "level": "medium",
-          "type": "流动性风险",
-          "description": "成交量萎缩52.7%，市场观望情绪浓厚"
+          "type": "估值风险",
+          "description": "价格突破布林带上轨，短期涨幅过大，注意回调风险"
         }
       ],
       "realtime": {
         "code": "515860",
         "name": "科技ETF嘉实",
-        "open": 1.553,
-        "pre_close": 1.544,
-        "current": 1.553,
-        "high": 1.572,
-        "low": 1.548,
-        "volume": 1999700,
-        "amount": 3114575.0,
-        "date": "2026-12-29",
-        "time": "15:00:01",
-        "change": 0.009,
-        "change_percent": 0.58
+        "open": 1.55,
+        "pre_close": 1.553,
+        "current": 1.547,
+        "high": 1.56,
+        "low": 1.529,
+        "volume": 4461100,
+        "amount": 6893220.0,
+        "date": "2026-12-30",
+        "time": "15:00:02",
+        "change": -0.006,
+        "change_percent": -0.39
       },
-      "indicators": {
-        "ma5": 1.557,
-        "ma10": 1.609,
-        "ma20": 1.635,
-        "rsi": 30.92,
-        "macd": {
-          "dif": -0.0183,
-          "dea": -0.0146,
-          "macd": -0.0073
-        },
-        "bollinger": {
-          "upper": 1.734,
-          "middle": 1.635,
-          "lower": 1.536
-        },
-        "volume_change": -52.71
-      }
+      "indicators": {}
     }
   ],
   "ai_analysis": null,
   "summary": {
     "total_etfs": 2,
-    "buy_count": 1,
-    "hold_count": 0,
-    "sell_count": 1
+    "buy_count": 0,
+    "hold_count": 2,
+    "sell_count": 0
   }
 }
