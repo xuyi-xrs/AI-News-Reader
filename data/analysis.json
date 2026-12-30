@@ -1,27 +1,27 @@
 {
-  "temperature_score": 50.83,
+  "temperature_score": 55.0,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极12条，消极11条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极15条，消极9条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✗ 股市动态: FuelCell Energy Inc. stock falls Tuesday, underperforms mark...",
-    "✗ 股市动态: Asian Stocks Set to Drop as AI Concerns Resurface: Markets W...",
-    "✓ 股市动态: Stock Market Today, Dec. 29: Rigetti Rises on Deployment of ...",
-    "✓ 股市动态: Trump suggests stock market motive behind his military strik...",
-    "✓ 综合财经: Top luxury customers ‘must have some kind of illness’, Kerin..."
+    "✓ 股市动态: Futures Rise; Five Stocks Near Buy Points - Investor's Busin...",
+    "✓ 综合财经: Google says cutting-edge AI code stolen in Christmas hack...",
+    "✓ 股市动态: Trump Touts Potential 15% Stock Market Rally After US Strike...",
+    "✓ 综合财经: Trump says US in ‘extremely good talks’ with Cuba...",
+    "✗ 经济数据: Will inflation come down in 2027? Why Americans and Wall Str..."
   ],
-  "positive_count": 12,
-  "negative_count": 11,
-  "neutral_count": 37,
+  "positive_count": 15,
+  "negative_count": 9,
+  "neutral_count": 36,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-29T22:56:20.116655",
+  "analyzed_at": "2026-12-30T04:06:31.400659",
   "categories_distribution": {
-    "股市动态": 61,
-    "综合财经": 53,
-    "国际贸易": 10,
+    "股市动态": 59,
+    "综合财经": 55,
     "经济数据": 8,
     "货币政策": 7,
     "大宗商品": 1,
+    "国际贸易": 8,
     "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
