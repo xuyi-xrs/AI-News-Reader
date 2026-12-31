@@ -2,28 +2,28 @@
   "temperature_score": 51.67,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极15条，消极13条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极14条，消极12条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 股市动态: Dow Jones Futures: Market Rally Undercuts Support; SpaceX Fa...",
-    "✗ 数字货币: Crypto hack losses more than tripled to a record high in 202...",
-    "✗ 股市动态: Asian Stocks Decline, Brent Rallies on Iran Report: Markets ...",
-    "✓ 股市动态: Australian supermarket giant Woolworths says cyber-attack co...",
-    "✗ 股市动态: If a Stock Market Crash Does Hit in 2027, History Says How T..."
+    "✓ 股市动态: Trump’s ‘Surprise’ Copper Tariff: 8 Key Items Shaping the St...",
+    "✓ 大宗商品: Copper prices surge as Trump puts 15% tariff on refined prod...",
+    "✓ 股市动态: US Stock Market Today: S&P 500 Futures Slip As Higher Yields...",
+    "✗ 股市动态: Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?...",
+    "✗ 股市动态: Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?..."
   ],
-  "positive_count": 15,
-  "negative_count": 13,
-  "neutral_count": 32,
+  "positive_count": 14,
+  "negative_count": 12,
+  "neutral_count": 34,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-31T04:17:28.417083",
+  "analyzed_at": "2026-12-31T13:39:54.322225",
   "categories_distribution": {
-    "股市动态": 56,
+    "股市动态": 55,
+    "综合财经": 56,
+    "大宗商品": 4,
+    "货币政策": 8,
+    "经济数据": 5,
+    "外汇市场": 2,
     "数字货币": 1,
-    "经济数据": 4,
-    "综合财经": 58,
-    "货币政策": 10,
-    "大宗商品": 2,
-    "国际贸易": 6,
-    "外汇市场": 1
+    "国际贸易": 6
   },
   "ai_provider": "fallback_rules"
 }
