@@ -1,29 +1,29 @@
 {
-  "temperature_score": 51.67,
+  "temperature_score": 59.17,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极14条，消极12条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极20条，消极9条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 股市动态: Trump’s ‘Surprise’ Copper Tariff: 8 Key Items Shaping the St...",
-    "✓ 大宗商品: Copper prices surge as Trump puts 15% tariff on refined prod...",
-    "✓ 股市动态: US Stock Market Today: S&P 500 Futures Slip As Higher Yields...",
-    "✗ 股市动态: Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?...",
-    "✗ 股市动态: Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?..."
+    "✓ 国际贸易: Trump hikes Canada auto tariffs to 35%...",
+    "✓ 国际贸易: Trump to hit Canadian cars and parts with 35% tariff...",
+    "✓ 股市动态: Nasdaq 100 and S&P500: Futures Break Support as Stock Market...",
+    "✗ 股市动态: Tilray Brands Inc. stock falls Thursday, underperforms marke...",
+    "✗ 股市动态: Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI C..."
   ],
-  "positive_count": 14,
-  "negative_count": 12,
-  "neutral_count": 34,
+  "positive_count": 20,
+  "negative_count": 9,
+  "neutral_count": 31,
   "analyzed_news_count": 60,
-  "analyzed_at": "2026-12-31T13:39:54.322225",
+  "analyzed_at": "2026-12-31T22:56:47.784660",
   "categories_distribution": {
-    "股市动态": 55,
-    "综合财经": 56,
-    "大宗商品": 4,
-    "货币政策": 8,
-    "经济数据": 5,
-    "外汇市场": 2,
+    "国际贸易": 6,
+    "股市动态": 63,
+    "大宗商品": 5,
+    "综合财经": 52,
+    "货币政策": 6,
+    "经济数据": 3,
     "数字货币": 1,
-    "国际贸易": 6
+    "外汇市场": 1
   },
   "ai_provider": "fallback_rules"
 }
