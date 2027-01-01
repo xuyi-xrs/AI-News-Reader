@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-31T08:24:22.567018",
+  "updated_at": "2027-01-01T08:47:28.419063",
   "analysis": [
     {
       "code": "159770",
       "name": "机器人ETF",
       "sentiment": {
-        "score": 87,
-        "sentiment": "强烈看多",
-        "emoji": "🚀"
+        "score": 67,
+        "sentiment": "看多",
+        "emoji": "📈"
       },
       "signal": {
-        "action": "建议买入",
-        "action_code": "buy",
-        "confidence": 75,
-        "buy_signals": 4,
-        "sell_signals": 0
+        "action": "建议持有",
+        "action_code": "hold",
+        "confidence": 60,
+        "buy_signals": 2,
+        "sell_signals": 1
       },
       "risks": [
         {
           "level": "medium",
-          "type": "情绪过热",
-          "description": "市场情绪过于乐观，需警惕情绪反转带来的风险"
+          "type": "估值风险",
+          "description": "价格突破布林带上轨，短期涨幅过大，注意回调风险"
         }
       ],
       "realtime": {
@@ -34,48 +34,32 @@
         "volume": 187050370,
         "amount": 172949258.81,
         "date": "2026-12-31",
-        "time": "15:35:00",
+        "time": "16:29:00",
         "change": 0.033,
         "change_percent": 3.67
       },
-      "indicators": {
-        "ma5": 0.921,
-        "ma10": 0.926,
-        "ma20": 0.91,
-        "rsi": 57.14,
-        "macd": {
-          "dif": 0.0229,
-          "dea": 0.0183,
-          "macd": 0.0091
-        },
-        "bollinger": {
-          "upper": 0.963,
-          "middle": 0.91,
-          "lower": 0.858
-        },
-        "volume_change": 31.01
-      }
+      "indicators": {}
     },
     {
       "code": "515860",
       "name": "信创ETF",
       "sentiment": {
-        "score": 55,
-        "sentiment": "偏多",
-        "emoji": "😊"
+        "score": 60,
+        "sentiment": "看多",
+        "emoji": "📈"
       },
       "signal": {
         "action": "建议持有",
         "action_code": "hold",
         "confidence": 60,
-        "buy_signals": 2,
-        "sell_signals": 2
+        "buy_signals": 1,
+        "sell_signals": 1
       },
       "risks": [
         {
           "level": "medium",
-          "type": "流动性风险",
-          "description": "成交量萎缩56.0%，市场观望情绪浓厚"
+          "type": "估值风险",
+          "description": "价格突破布林带上轨，短期涨幅过大，注意回调风险"
         }
       ],
       "realtime": {
@@ -93,30 +77,14 @@
         "change": 0.025,
         "change_percent": 1.62
       },
-      "indicators": {
-        "ma5": 1.551,
-        "ma10": 1.585,
-        "ma20": 1.621,
-        "rsi": 34.51,
-        "macd": {
-          "dif": -0.0259,
-          "dea": -0.0208,
-          "macd": -0.0104
-        },
-        "bollinger": {
-          "upper": 1.719,
-          "middle": 1.621,
-          "lower": 1.523
-        },
-        "volume_change": -56.05
-      }
+      "indicators": {}
     }
   ],
   "ai_analysis": null,
   "summary": {
     "total_etfs": 2,
-    "buy_count": 1,
-    "hold_count": 1,
+    "buy_count": 0,
+    "hold_count": 2,
     "sell_count": 0
   }
 }
