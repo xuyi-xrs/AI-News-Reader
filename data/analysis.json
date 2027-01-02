@@ -4,24 +4,24 @@
   "sentiment_emoji": "😐",
   "analysis_text": "当前全球经济新闻喜忧参半（积极21条，消极2条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
+    "✓ 综合财经: Trump and Eisenkot signal prolonged conflict as Iran retalia...",
+    "✓ 综合财经: Trump says the U.S. has launched airstrikes against Iran...",
     "✓ 综合财经: US spy chiefs outline Cuban drone programme as Trump pressed...",
-    "✓ 股市动态: Why Critical Metals Stock Rocketed 27% Higher This Week - Th...",
-    "✓ 股市动态: Why Rubrik Stock Surged 17.6% This Week - The Motley Fool...",
-    "✓ 综合财经: UK withdraws diplomats from Iran as fears rise of new US mil...",
-    "✓ 综合财经: Hakeem Jeffries calls for pause of advanced AI models..."
+    "✓ 综合财经: Hakeem Jeffries calls for pause of advanced AI models...",
+    "✓ 货币政策: If the Fed Hikes Again in January, Here's What History Says ..."
   ],
   "positive_count": 21,
   "negative_count": 2,
   "neutral_count": 37,
   "analyzed_news_count": 60,
-  "analyzed_at": "2027-01-01T22:59:50.301632",
+  "analyzed_at": "2027-01-02T04:00:33.710981",
   "categories_distribution": {
-    "股市动态": 58,
+    "股市动态": 56,
     "综合财经": 58,
-    "货币政策": 4,
-    "经济数据": 8,
+    "大宗商品": 4,
+    "货币政策": 5,
+    "经济数据": 7,
     "国际贸易": 4,
-    "大宗商品": 3,
     "数字货币": 1,
     "外汇市场": 1
   },
