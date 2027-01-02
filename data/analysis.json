@@ -1,29 +1,29 @@
 {
-  "temperature_score": 65.83,
+  "temperature_score": 69.17,
   "sentiment": "中性",
   "sentiment_emoji": "😐",
-  "analysis_text": "当前全球经济新闻喜忧参半（积极21条，消极2条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
+  "analysis_text": "当前全球经济新闻喜忧参半（积极25条，消极2条），市场情绪相对中性。经济数据有好有坏，建议保持均衡配置，关注市场变化，适时调整投资组合。",
   "key_factors": [
-    "✓ 综合财经: Trump and Eisenkot signal prolonged conflict as Iran retalia...",
-    "✓ 综合财经: Trump says the U.S. has launched airstrikes against Iran...",
-    "✓ 综合财经: US spy chiefs outline Cuban drone programme as Trump pressed...",
-    "✓ 综合财经: Hakeem Jeffries calls for pause of advanced AI models...",
-    "✓ 货币政策: If the Fed Hikes Again in January, Here's What History Says ..."
+    "✓ 综合财经: Trump says the U.S. has launched new airstrikes against Iran...",
+    "✓ 经济数据: Trump’s Iran strikes deepen rift with western allies...",
+    "✓ 综合财经: US and Israel launch strikes against Iran to reignite Middle...",
+    "✗ 股市动态: Stock market this week: all 7 Magnificent Seven stocks fall ...",
+    "✓ 综合财经: Attacks severely disrupt Gulf air travel..."
   ],
-  "positive_count": 21,
+  "positive_count": 25,
   "negative_count": 2,
-  "neutral_count": 37,
+  "neutral_count": 33,
   "analyzed_news_count": 60,
-  "analyzed_at": "2027-01-02T04:00:33.710981",
+  "analyzed_at": "2027-01-02T12:47:15.580364",
   "categories_distribution": {
-    "股市动态": 56,
-    "综合财经": 58,
-    "大宗商品": 4,
-    "货币政策": 5,
+    "综合财经": 62,
     "经济数据": 7,
+    "股市动态": 56,
+    "大宗商品": 5,
+    "外汇市场": 2,
     "国际贸易": 4,
-    "数字货币": 1,
-    "外汇市场": 1
+    "货币政策": 3,
+    "数字货币": 1
   },
   "ai_provider": "fallback_rules"
 }
